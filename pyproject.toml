@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "interproscan-lite"
+version = "0.1.0"
+description = "A lightweight Python version of InterProScan"
+readme = "README.md"
+requires-python = ">=3.12"
+license = "GPL-3.0-or-later"
+license-files = ["LICENSE"]
+dependencies = [
+    "click>=8.1",
+    "fingerprintscan>=3.598",
+    "pyhmmer>=0.12.3",
+    "tqdm>=4.66",
+    "treegrafter>=0.1.0",
+]
+
+[project.scripts]
+interproscan-lite = "interproscan_lite.cli:main"
