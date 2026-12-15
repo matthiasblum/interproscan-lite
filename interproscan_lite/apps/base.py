@@ -6,7 +6,8 @@ from typing import ClassVar
 
 from pyhmmer.easel import DigitalSequenceBlock
 
-from ..model import Match, Protein
+from ..model import Location, Match, Protein, Signature
+from ..tools.hmmer3 import Hit
 
 
 # sequence ID (MD5) -> matches
@@ -50,3 +51,35 @@ class Application(ABC):
         MD5.
         ``cpus`` is the number of threads or processes to use (1 or more).
         """
+
+
+def strip_version(accession: str) -> str:
+    # PF00001.25 -> PF00001
+    return accession.split(".")[0]
+
+
+def hit_to_match(hit: Hit, library: str, accession: str | None = None) -> Match:
+    """Build a Match from a hit, with one location per domain."""
+    accession = accession or hit.model_accession
+    match = Match(
+        model_accession=accession,
+        signature=Signature(accession, library),
+        evalue=hit.evalue,
+        score=hit.score,
+    )
+    for dom in hit.domains:
+        match.locations.append(
+            Location.continuous(
+                dom.ali_from,
+                dom.ali_to,
+                hmm_start=dom.hmm_from,
+                hmm_end=dom.hmm_to,
+                hmm_length=hit.hmm_length,
+                hmm_bounds=dom.hmm_bounds,
+                envelope_start=dom.env_from,
+                envelope_end=dom.env_to,
+                evalue=dom.i_evalue,
+                score=dom.score,
+            )
+        )
+    return match

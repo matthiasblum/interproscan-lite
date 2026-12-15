@@ -115,7 +115,7 @@ def _install(root: Path, databases: list[tuple[str, str]], quiet: bool, press: b
         sizes.append(int(headers["Content-Length"]))
 
     logger.info(
-        "downloading %d archive(s) (%s)",
+        "Downloading %d archive(s) (%s)",
         len(paths),
         tqdm.format_sizeof(sum(sizes), "B"),
     )
@@ -236,7 +236,7 @@ def _press(hmm: Path, update: Callable[[int], object] = lambda size: None):
     if all(Path(f"{hmm}{suffix}").exists() for suffix in suffixes):
         return
 
-    logger.info("%s: pressing", hmm)
+    logger.info("Pressing %s", hmm)
     Path(f"{hmm}.h3m").unlink(missing_ok=True)
     tmp = Path(f"{hmm}.tmp")
 

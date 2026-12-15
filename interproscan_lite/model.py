@@ -111,6 +111,7 @@ class Protein:
     md5: str
     sequence: str  # upper case
     xrefs: set[tuple[str, str]] = field(default_factory=set)  # (id, description)
+    matches: list[Match] = field(default_factory=list)
 
     def sorted_xrefs(self) -> list[tuple[str, str]]:
         """Cross-references sorted by ID, then by description."""
