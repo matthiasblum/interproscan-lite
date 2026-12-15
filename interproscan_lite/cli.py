@@ -32,7 +32,7 @@ def _formats(ctx, param, value: str) -> list[str]:
 
 
 def _output(ctx, param, value: Path | None) -> Path:
-    basename = ctx.params["input"].name.removesuffix(".gz")
+    basename = Path(ctx.params["input"].name.removesuffix(".gz")).stem
     if value.is_dir():
         if not os.access(value, os.W_OK):
             raise click.BadParameter(f"'{value}' is not writable")
@@ -114,6 +114,7 @@ def main(args: list[str] | None = None) -> int:
     "-i",
     "--input",
     required=True,
+    is_eager=True,
     type=click.Path(exists=True, dir_okay=False, path_type=Path),
     help="Protein sequences (FASTA, can be gzipped).",
 )

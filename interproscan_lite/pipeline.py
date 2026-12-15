@@ -71,7 +71,7 @@ def search(
     written = []
     for fmt in formats:
         ext, writer = FORMATS[fmt]
-        path = prefix.with_suffix(f".{ext}")
+        path = prefix.with_name(f"{prefix.name}.{ext}")
         writer(path, proteins, __version__, data.interpro_version)
         written.append(path)
         logger.info("wrote %s", path)

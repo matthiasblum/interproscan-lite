@@ -16,7 +16,7 @@ INTERPRO_FILES = ("databases.json", "entries.json", "goterms.json", "goterms.ipr
 
 def normalize(name: str) -> str:
     """Normalise a database name."""
-    return re.sub(r"-_\s", "", name).lower()
+    return re.sub(r"[-_\s]", "", name).lower()
 
 
 def version_key(version: str) -> tuple[int, int]:

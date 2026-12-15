@@ -21,18 +21,6 @@ def digitize(proteins: list[Protein]) -> DigitalSequenceBlock:
 
 
 @dataclass(slots=True)
-class Hit:
-    model_accession: str
-    model_name: str
-    hmm_length: int
-    seq_id: str
-    evalue: float
-    score: float
-    included: bool
-    domains: list[Domain] = field(default_factory=list)
-
-
-@dataclass(slots=True)
 class Domain:
     ali_from: int
     ali_to: int
@@ -46,6 +34,18 @@ class Domain:
     included: bool
     target_alignment: str | None = None
     hmm_alignment: str | None = None
+
+
+@dataclass(slots=True)
+class Hit:
+    model_accession: str
+    model_name: str
+    hmm_length: int
+    seq_id: str
+    evalue: float
+    score: float
+    included: bool
+    domains: list[Domain] = field(default_factory=list)
 
 
 def hmmsearch(

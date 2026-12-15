@@ -30,8 +30,13 @@ def read_fasta(path: Path) -> list[Protein]:
         if not header:
             return
 
-        sequence = "".join(chunks)
-        if len(sequence) > MAX_LENGTH:
+        # A stop codon at the end is not a residue
+        sequence = "".join(chunks).rstrip("*")
+        if "*" in sequence:
+            raise FastaError(
+                f"Sequence '{seq_id}' has a stop codon (*) at position {sequence.index('*') + 1}"
+            )
+        elif len(sequence) > MAX_LENGTH:
             raise FastaError(
                 f"Sequence '{seq_id}' is too long ({len(sequence)} residues, maximum: {MAX_LENGTH})"
             )
@@ -57,7 +62,7 @@ def read_fasta(path: Path) -> list[Protein]:
             flush()
             header = line[1:].strip()
             parts = header.split(maxsplit=1)
-            seq_id = parts[0]
+            seq_id = parts[0] if parts else ""
             seq_descr = parts[1] if len(parts) > 1 else ""
             chunks = []
             continue
@@ -69,7 +74,7 @@ def read_fasta(path: Path) -> list[Protein]:
             # before the first header, or in a record without a header
             continue
         elif not re.fullmatch(f"[{AMINO_ACIDS}*]+", seq):
-            bad = {c for c in seq if c not in AMINO_ACIDS}
+            bad = sorted(set(seq) - set(AMINO_ACIDS + "*"))
             raise FastaError(
                 f"Invalid character(s) found in the input FASTA file "
                 f"(line {lineno}, sequence '{seq_id}'): "

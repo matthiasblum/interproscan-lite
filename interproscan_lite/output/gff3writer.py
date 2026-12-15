@@ -44,7 +44,7 @@ def _line(seq_id: str, match: Match, loc: Location) -> str:
     else:
         go_xrefs = []
 
-    go_ids = {g.id for g in go_xrefs}
+    go_ids = sorted({g.id for g in go_xrefs})
 
     attributes = [f"Name={name}"]
     if alias:
