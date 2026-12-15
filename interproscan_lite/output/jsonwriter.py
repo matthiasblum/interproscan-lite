@@ -34,6 +34,7 @@ def _write_default(match: Match) -> dict:
 
 _WRITERS = {
     "ncbifam": _write_default,
+    "pfam": _write_default,
 }
 
 

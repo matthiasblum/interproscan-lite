@@ -1,10 +1,12 @@
 from ..datadir import normalize
 from .base import Application
 from .ncbifam import NCBIfam
+from .pfam import Pfam
 
 
 APPLICATIONS: dict[str, type[Application]] = {
-    normalize(app.name): app for app in (NCBIfam,)
+    normalize(app.name): app 
+    for app in (NCBIfam, Pfam)
 }
 
 
