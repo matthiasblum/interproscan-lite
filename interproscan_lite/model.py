@@ -56,6 +56,8 @@ class Location:
     envelope_end: int | None = None
     evalue: float | None = None
     score: float | None = None
+    level: str | None = None  # PROSITE patterns
+    alignment: str | None = None  # HAMAP, PROSITE
     fragments: list[Fragment] = field(default_factory=list)
     sites: list[Site] = field(default_factory=list)
     representative: bool = False

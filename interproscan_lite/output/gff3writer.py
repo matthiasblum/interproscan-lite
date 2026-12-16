@@ -80,6 +80,8 @@ def _line(seq_id: str, match: Match, loc: Location) -> str:
 
 
 def _score(match: Match, loc: Location):
+    if match.signature.library in ("HAMAP", "PROSITE profiles"):
+        return loc.score
     return loc.evalue
 
 

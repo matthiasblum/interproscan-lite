@@ -2,13 +2,15 @@ from ..datadir import normalize
 from .base import Application
 from .cath import CATHGene3D
 from .cdd import CDD
+from .hamap import HAMAP
 from .ncbifam import NCBIfam
 from .pfam import Pfam
 
 
 APPLICATIONS: dict[str, type[Application]] = {
-    normalize(app.name): app for app in (CATHGene3D, CDD, NCBIfam, Pfam)
-}
+    normalize(app.name): app 
+    for app in (CATHGene3D, CDD, HAMAP, NCBIfam, Pfam)
+}  # fmt: skip
 
 
 def resolve_applications(value: str | None) -> list[type[Application]]:

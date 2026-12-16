@@ -1,4 +1,5 @@
 import json
+from itertools import groupby
 from pathlib import Path
 
 from ..model import HMM_BOUNDS, Fragment, GoXRef, Match, Signature
@@ -62,9 +63,51 @@ def _write_default(match: Match) -> dict:
     }
 
 
+def _write_pftools(match: Match) -> dict:
+    return {
+        "signature": _signature(match.signature),
+        "model-ac": match.model_accession,
+        "source": match.source,
+        "locations": [
+            {
+                "start": loc.start,
+                "end": loc.end,
+                "representative": loc.representative,
+                # Patterns have a level, profiles a score
+                **({"level": loc.level} if loc.level else {"score": loc.score}),
+                "cigarAlignment": _cigar(loc.alignment),
+                "alignment": loc.alignment,
+                "location-fragments": _fragments(loc.fragments),
+            }
+            for loc in match.locations
+        ],
+    }
+
+
+def _cigar(alignment: str) -> str:
+    operations = []
+    for c in alignment:
+        if c == "-":
+            # Deletion
+            operations.append("D")
+        elif c.islower():
+            # Insertion
+            operations.append("I")
+        else:
+            operations.append("M")
+
+    cigar = []
+    for op, group in groupby(operations):
+        l = len(list(group))
+        cigar.append(f"{l}{op}")
+
+    return "".join(cigar)
+
+
 _WRITERS = {
     "cath-gene3d": _write_default,
     "cdd": _write_cdd,
+    "hamap": _write_pftools,
     "ncbifam": _write_default,
     "pfam": _write_default,
 }
