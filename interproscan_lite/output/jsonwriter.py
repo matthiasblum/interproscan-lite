@@ -63,6 +63,39 @@ def _write_default(match: Match) -> dict:
     }
 
 
+def _write_panther(match: Match) -> dict:
+    return {
+        "signature": _signature(match.signature),
+        "model-ac": match.tree_node.subfamily or match.model_accession,
+        "name": match.signature.description,
+        "evalue": match.evalue,
+        "score": match.score,
+        "proteinClass": match.tree_node.protein_class,
+        "graftPoint": match.tree_node.graft_point,
+        "ancestralNode": match.tree_node.id,
+        "paintRelease": match.tree_node.paint_release,
+        "goXRefs": _go_xrefs(match.tree_node.go_xrefs),
+        "source": match.source,
+        "locations": [
+            {
+                "start": loc.start,
+                "end": loc.end,
+                "representative": loc.representative,
+                "evalue": loc.evalue,
+                "score": loc.score,
+                "hmmStart": loc.hmm_start,
+                "hmmEnd": loc.hmm_end,
+                "hmmLength": loc.hmm_length,
+                "hmmBounds": HMM_BOUNDS.get(loc.hmm_bounds),
+                "envelopeStart": loc.envelope_start,
+                "envelopeEnd": loc.envelope_end,
+                "location-fragments": _fragments(loc.fragments),
+            }
+            for loc in match.locations
+        ],
+    }
+
+
 def _write_pftools(match: Match) -> dict:
     return {
         "signature": _signature(match.signature),
@@ -109,6 +142,7 @@ _WRITERS = {
     "cdd": _write_cdd,
     "hamap": _write_pftools,
     "ncbifam": _write_default,
+    "panther": _write_panther,
     "pfam": _write_default,
     "prosite patterns": _write_pftools,
     "prosite profiles": _write_pftools,

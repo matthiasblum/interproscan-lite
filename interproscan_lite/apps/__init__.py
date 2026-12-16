@@ -4,13 +4,14 @@ from .cath import CATHGene3D
 from .cdd import CDD
 from .hamap import HAMAP
 from .ncbifam import NCBIfam
+from .panther import PANTHER
 from .pfam import Pfam
 from .prosite import PROSITEPatterns, PROSITEProfiles
 
 
 APPLICATIONS: dict[str, type[Application]] = {
     normalize(app.name): app 
-    for app in (CATHGene3D, CDD, HAMAP, NCBIfam, Pfam,
+    for app in (CATHGene3D, CDD, HAMAP, NCBIfam, PANTHER, Pfam,
                 PROSITEPatterns, PROSITEProfiles)
 }  # fmt: skip
 

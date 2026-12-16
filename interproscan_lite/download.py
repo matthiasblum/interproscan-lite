@@ -2,6 +2,7 @@ import hashlib
 import json
 import logging
 import os
+import re
 import shutil
 import ssl
 import tarfile
@@ -13,6 +14,7 @@ from concurrent.futures import ThreadPoolExecutor
 from http.client import HTTPException, HTTPMessage
 from pathlib import Path
 from urllib.error import URLError
+from urllib.parse import urljoin
 from urllib.request import Request, urlopen
 
 from pyhmmer.hmmer import hmmpress
@@ -20,14 +22,16 @@ from pyhmmer.plan7 import HMM, HMMFile
 from tqdm import tqdm
 from tqdm.contrib.logging import logging_redirect_tqdm
 from tqdm.utils import CallbackIOWrapper
+from treegrafter import paint
 
-from .apps import APPLICATIONS
+from .apps import APPLICATIONS, panther
 from .datadir import DataDir, version_key, INTERPRO_FILES
 from .errors import DataError
 
 
 logger = logging.getLogger(__name__)
 URL = "https://g-a8b222.dd271.03c0.data.globus.org/pub/software/unix/iprscan/6/6.0"
+PAINT_URL = "https://data.pantherdb.org/ftp/downloads/paint"
 ATTEMPTS = 10
 CONNECTIONS = 8
 PART_SIZE = 4_000_000
@@ -65,10 +69,15 @@ def download(
         _install(
             root, list(dict.fromkeys(missing)), quiet, press
         )  # some applications share an archive
+
     for app in applications:
         files = data.app_files(app)  # check that nothing is missing
         if press and "hmm" in files:
             _press(files["hmm"])  # also the HMM files of earlier downloads
+
+    if panther.PANTHER in applications:
+        _download_paint(data.app_dir(panther.PANTHER))
+
     logger.info("InterPro %s: ready", interpro)
 
 
@@ -78,8 +87,8 @@ def _get_interpro_versions() -> list[str]:
     return sorted([str(v) for v in _versions], key=version_key)
 
 
-def _request(url_path: str, **options) -> tuple[HTTPMessage, bytes]:
-    url = f"{URL}/{url_path}"
+def _request(url: str, **options) -> tuple[HTTPMessage, bytes]:
+    url = urljoin(f"{URL}/", url)
     for attempt in range(ATTEMPTS):
         time.sleep(attempt)
         try:
@@ -227,6 +236,41 @@ def _download(url_path: str, size: int, output: Path, progress: tqdm):
     with output.open("rb") as fh:
         if hashlib.file_digest(fh, "md5").hexdigest() != md5:
             raise DataError(f"{url_path}: wrong MD5 checksum, try again")
+
+
+def _download_paint(directory: Path):
+    """Download the most recent PAINT release for a version of PANTHER, unless it was downloaded earlier
+    """
+    base_url = f"{PAINT_URL}/{directory.name}"
+    name = "PAINT_TreeGrafter_Annotations_TOTAL.txt.gz"
+
+    data = _request(f"{base_url}/")[1].decode()
+    releases = set(re.findall(r'href="(\d{4}-\d\d-\d\d)/"', data))
+    release = None
+    for release in sorted(releases, reverse=True):
+        output = directory / panther.PAINT_FILE.format(release)
+        if output.exists():
+            return
+
+        url = f"{base_url}/{release}/"
+        data = _request(url)[1].decode()
+        if f'href="{name}"' in data:
+            break
+    else:
+        logger.warning("no PAINT release with annotations in %s", base_url)
+
+    if not release:
+        logger.warning("no PAINT release with annotations in %s", base_url)
+        return
+
+    logger.info("downloading PAINT release %s", release)
+    url = f"{base_url}/{release}/{name}"
+    _, data = _request(url)
+    tmp = directory / f".{name}"
+    tmp.write_bytes(data)
+    # There is no checksum: check that it can be read
+    paint.read(tmp)
+    tmp.rename(output)
 
 
 def _press(hmm: Path, update: Callable[[int], object] = lambda size: None):

@@ -96,12 +96,26 @@ class Signature:
 
 
 @dataclass(slots=True)
+class TreeNode:
+    """Node of a PANTHER family tree a sequence was grafted to, and its annotations."""
+
+    id: str | None  # None if the sequence could not be grafted
+    subfamily: str | None = None
+    graft_point: str | None = None
+    protein_class: str | None = None
+    go_terms: tuple[str, ...] = ()  # GO IDs
+    go_xrefs: list[GoXRef] = field(default_factory=list)
+    paint_release: str | None = None  # date of the annotations, if not from InterPro
+
+
+@dataclass(slots=True)
 class Match:
     model_accession: str
     signature: Signature
     evalue: float | None = None
     score: float | None = None
     locations: list[Location] = field(default_factory=list)
+    tree_node: TreeNode | None = None  # PANTHER
 
     @property
     def source(self) -> str:
