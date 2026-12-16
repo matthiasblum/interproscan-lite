@@ -113,11 +113,13 @@ def download_command(datadir: Path, interpro: str, quiet: bool, press: bool):
     help="Data directory.",
 )
 @click.option(
+    "-a",
     "--applications",
     callback=_applications,
     help=f"Comma-separated applications: {', '.join(APPLICATIONS)}. [default: all]",
 )
 @click.option(
+    "-f",
     "--formats",
     callback=_formats,
     default=",".join(FORMATS).lower(),
@@ -130,6 +132,7 @@ def download_command(datadir: Path, interpro: str, quiet: bool, press: bool):
     help="InterPro release.  [default: most recent one in the data directory]",
 )
 @click.option(
+    "-c",
     "--cpus",
     default=0,
     type=click.IntRange(min=0),
