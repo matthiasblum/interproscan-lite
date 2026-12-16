@@ -121,7 +121,9 @@ def _consecutive_runs(positions: list[int]) -> list[list[int]]:
     return runs
 
 
-def _split_discontinuous(resolved: ResolvedHit, regions: DiscontinuousRegions) -> list[tuple[str, list[list[int]]]]:
+def _split_discontinuous(
+    resolved: ResolvedHit, regions: DiscontinuousRegions
+) -> list[tuple[str, list[list[int]]]]:
     """Split the hit of a discontinuous-domain model into its domains."""
     model = resolved.hit.label
     resolved_positions = set()
@@ -135,7 +137,7 @@ def _split_discontinuous(resolved: ResolvedHit, regions: DiscontinuousRegions) -
             residue = region.seq_start + offset
             if residue not in resolved_positions:
                 continue
-            
+
             domain = regions.domain_at(model, region.hmm_start + offset)
             domain_of_residue[residue] = domain
             if domain:
@@ -168,27 +170,32 @@ def _split_discontinuous(resolved: ResolvedHit, regions: DiscontinuousRegions) -
 
         length = sum(stop - start + 1 for start, stop in merged)
         if length >= MIN_DOMAIN_LENGTH:
-            results.append((domain, merged))        
+            results.append((domain, merged))
 
     return results
 
 
 def assign_superfamilies(
-    resolved: list[ResolvedHit], 
-    families: dict[str, str], 
-    regions: DiscontinuousRegions
+    resolved: list[ResolvedHit], families: dict[str, str], regions: DiscontinuousRegions
 ) -> list[Assignment]:
     assignments = []
     for hit in resolved:
         model = hit.hit.label
         if not model.startswith("dc_"):
             domain = model.split("-")[0]
-            assignments.append(Assignment(domain, families.get(domain, "-"), hit, hit.resolved))
+            assignments.append(
+                Assignment(domain, families.get(domain, "-"), hit, hit.resolved)
+            )
             continue
 
         for domain, domain_regions in _split_discontinuous(hit, regions):
             assignments.append(
-                Assignment(domain, families.get(domain, "-"), hit, [tuple(r) for r in domain_regions])
+                Assignment(
+                    domain,
+                    families.get(domain, "-"),
+                    hit,
+                    [tuple(r) for r in domain_regions],
+                )
             )
 
     return assignments
@@ -229,7 +236,9 @@ def _to_matches(assignments: list[Assignment], library: str) -> list[Match]:
         match = matches.get(a.domain_id)
         if match is None:
             signature = Signature(f"G3DSA:{a.superfamily}", library)
-            matches[a.domain_id] = Match(a.domain_id, signature, raw_hit.evalue, raw_hit.score, [location])
+            matches[a.domain_id] = Match(
+                a.domain_id, signature, raw_hit.evalue, raw_hit.score, [location]
+            )
         else:
             match.locations.append(location)
 

@@ -3,7 +3,10 @@ from pathlib import Path
 from ..model import Location, Match, Protein
 
 
-_DOMAIN_LIBRARIES = {"CATH-Gene3D",}
+_DOMAIN_LIBRARIES = {
+    "CATH-Gene3D",
+    "CDD",
+}
 
 
 def write_gff3(

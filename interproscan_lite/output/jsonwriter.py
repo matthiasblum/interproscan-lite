@@ -5,6 +5,36 @@ from ..model import HMM_BOUNDS, Fragment, GoXRef, Match, Signature
 from ..sequences import Protein
 
 
+def _write_cdd(match: Match) -> dict:
+    return {
+        "signature": _signature(match.signature),
+        "model-ac": match.model_accession,
+        "source": match.source,
+        "locations": [
+            {
+                "start": loc.start,
+                "end": loc.end,
+                "representative": loc.representative,
+                "evalue": loc.evalue,
+                "score": loc.score,
+                "location-fragments": _fragments(loc.fragments),
+                "sites": [
+                    {
+                        "description": site.description,
+                        "numLocations": len(site.locations),
+                        "siteLocations": [
+                            {"residue": s.residue, "start": s.start, "end": s.end}
+                            for s in site.locations
+                        ],
+                    }
+                    for site in loc.sites
+                ],
+            }
+            for loc in match.locations
+        ],
+    }
+
+
 def _write_default(match: Match) -> dict:
     return {
         "signature": _signature(match.signature),
@@ -34,6 +64,7 @@ def _write_default(match: Match) -> dict:
 
 _WRITERS = {
     "cath-gene3d": _write_default,
+    "cdd": _write_cdd,
     "ncbifam": _write_default,
     "pfam": _write_default,
 }

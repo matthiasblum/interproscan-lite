@@ -1,12 +1,13 @@
 from ..datadir import normalize
-from .cath import CATHGene3D
 from .base import Application
+from .cath import CATHGene3D
+from .cdd import CDD
 from .ncbifam import NCBIfam
 from .pfam import Pfam
 
 
 APPLICATIONS: dict[str, type[Application]] = {
-    normalize(app.name): app for app in (CATHGene3D, NCBIfam, Pfam)
+    normalize(app.name): app for app in (CATHGene3D, CDD, NCBIfam, Pfam)
 }
 
 

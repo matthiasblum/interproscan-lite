@@ -3,8 +3,10 @@ import hashlib
 import logging
 import re
 import zlib
-from collections.abc import Iterator
+from collections.abc import Iterable, Generator
+from contextlib import contextmanager
 from pathlib import Path
+from tempfile import NamedTemporaryFile
 
 from .errors import FastaError
 from .model import Protein
@@ -103,10 +105,20 @@ def read_fasta(path: Path) -> list[Protein]:
     return list(proteins.values())
 
 
-def _lines(path: Path) -> Iterator[str]:
+def _lines(path: Path) -> Generator[str]:
     try:
         with open_text(path) as fh:
             yield from fh
     except (EOFError, UnicodeDecodeError, gzip.BadGzipFile, zlib.error) as exc:
         # damaged, or not a text file
         raise FastaError(f"cannot read {path}: {exc}") from exc
+
+
+@contextmanager
+def write_fasta(sequences: Iterable[tuple[str, str]]) -> Generator[Path]:
+    """Temporary FASTA file of (name, sequence) pairs."""
+    with NamedTemporaryFile("wt", suffix=".faa", encoding="utf-8") as fh:
+        for name, sequence in sequences:
+            fh.write(f">{name}\n{sequence}\n")
+        fh.flush()
+        yield Path(fh.name)
