@@ -8,6 +8,7 @@ _DOMAIN_LIBRARIES = {
     "CDD",
     "PROSITE profiles",
 }
+_MOTIF_LIBRARIES = {"PRINTS", "PROSITE patterns"}
 
 
 def write_gff3(
@@ -90,10 +91,12 @@ def _feature_type(match: Match) -> str:
     library = match.signature.library
     if library in _DOMAIN_LIBRARIES:
         return "polypeptide_domain"
-    if library in ("NCBIFAM", "Pfam"):
+    elif library in ("NCBIFAM", "Pfam"):
         if match.signature.type.upper() in ("DOMAIN", "REPEAT"):
             return "polypeptide_domain"
         else:
             return "polypeptide_region"
+    elif library in _MOTIF_LIBRARIES:
+        return "polypeptide_motif"
 
     return "polypeptide_region"

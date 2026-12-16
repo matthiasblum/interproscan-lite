@@ -117,6 +117,28 @@ def _write_pftools(match: Match) -> dict:
     }
 
 
+def _write_prints(match: Match) -> dict:
+    return {
+        "signature": _signature(match.signature),
+        "model-ac": match.model_accession,
+        "evalue": match.evalue,
+        "graphscan": match.graphscan,
+        "source": match.source,
+        "locations": [
+            {
+                "start": loc.start,
+                "end": loc.end,
+                "representative": loc.representative,
+                "pvalue": loc.pvalue,
+                "score": loc.score,
+                "motifNumber": loc.motif_number,
+                "location-fragments": _fragments(loc.fragments),
+            }
+            for loc in match.locations
+        ],
+    }
+
+
 def _cigar(alignment: str) -> str:
     operations = []
     for c in alignment:
@@ -144,6 +166,8 @@ _WRITERS = {
     "ncbifam": _write_default,
     "panther": _write_panther,
     "pfam": _write_default,
+    "pirsf": _write_default,
+    "prints": _write_prints,
     "prosite patterns": _write_pftools,
     "prosite profiles": _write_pftools,
 }

@@ -6,13 +6,15 @@ from .hamap import HAMAP
 from .ncbifam import NCBIfam
 from .panther import PANTHER
 from .pfam import Pfam
+from .pirsf import PIRSF
+from .prints import PRINTS
 from .prosite import PROSITEPatterns, PROSITEProfiles
 
 
 APPLICATIONS: dict[str, type[Application]] = {
     normalize(app.name): app 
     for app in (CATHGene3D, CDD, HAMAP, NCBIfam, PANTHER, Pfam,
-                PROSITEPatterns, PROSITEProfiles)
+                PIRSF, PRINTS, PROSITEPatterns, PROSITEProfiles)
 }  # fmt: skip
 
 

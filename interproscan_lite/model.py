@@ -58,6 +58,8 @@ class Location:
     score: float | None = None
     level: str | None = None  # PROSITE patterns
     alignment: str | None = None  # HAMAP, PROSITE
+    pvalue: float | None = None  # PRINTS
+    motif_number: int | None = None  # PRINTS
     fragments: list[Fragment] = field(default_factory=list)
     sites: list[Site] = field(default_factory=list)
     representative: bool = False
@@ -116,6 +118,7 @@ class Match:
     score: float | None = None
     locations: list[Location] = field(default_factory=list)
     tree_node: TreeNode | None = None  # PANTHER
+    graphscan: str | None = None  # PRINTS
 
     @property
     def source(self) -> str:
