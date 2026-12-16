@@ -6,15 +6,16 @@ from pathlib import Path
 
 from fingerprintscan import Database, Hit
 
-from ..model import Location, Match, Signature, TreeNode, hmm_bounds
+from ..model import Location, Match, Signature
 from ..utils import open_text
-from .base import Application, MatchesBySequence
+from .base import Application
+
 
 # Sequences are scanned in several processes, each with its own database:
 # threads would not help, because Database.scan() holds the GIL
 _database: Database | None = None
 
-# Hardcoded in fingerPRINTScan (PathFinder.cc): its tables 2 and 3, 
+# Hardcoded in fingerPRINTScan (PathFinder.cc): its tables 2 and 3,
 # the latter with the positions of the motifs,
 # only show the ten best fingerprints. The Python package returns all of them.
 MAX_HITS = 10
@@ -70,7 +71,9 @@ def parse_hierarchy(path: Path) -> dict[str, HierarchyEntry]:
                 continue
 
             relatives = fields[4] if len(fields) > 4 else ""
-            entry = HierarchyEntry(float(fields[2]), int(fields[3]), is_domain=relatives == "*")
+            entry = HierarchyEntry(
+                float(fields[2]), int(fields[3]), is_domain=relatives == "*"
+            )
             if relatives and not entry.is_domain:
                 entry.relatives = tuple(relatives.split(","))
 
@@ -80,11 +83,19 @@ def parse_hierarchy(path: Path) -> dict[str, HierarchyEntry]:
 
 
 def _scan(sequence: str) -> list[Hit]:
-    hits = _database.scan(sequence, evalue=0.0001, distance=10, num_sequences=257043, num_residues=84355444)
+    hits = _database.scan(
+        sequence,
+        evalue=0.0001,
+        distance=10,
+        num_sequences=257043,
+        num_residues=84355444,
+    )
     return hits[:MAX_HITS]
 
 
-def postprocess(hits: list[Hit], hierarchy: dict[str, HierarchyEntry], library: str) -> list[Match]:
+def postprocess(
+    hits: list[Hit], hierarchy: dict[str, HierarchyEntry], library: str
+) -> list[Match]:
     matches = []
     for hit in _select([h for h in hits if h.significant], hierarchy):
         match = Match(
@@ -124,7 +135,7 @@ def _select(hits: list[Hit], hierarchy: dict[str, HierarchyEntry]) -> list[Hit]:
                 continue
             elif len(entry.relatives) < len(allowed):
                 allowed = set(entry.relatives)
-        
+
         selected.append(hit)
 
     return selected

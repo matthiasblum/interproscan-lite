@@ -28,7 +28,7 @@ class PIRSF(Application):
 def parse_dat(path: Path) -> tuple[dict[str, list[float]], dict[str, str]]:
     """Return model statistics (meanL, stdL, minS, meanS, stdS) and child->parent."""
     values = re.compile(r"\d+\.?\d*\s+\d+\.?\d*\s+\d+\.?\d*\s+\d+\.?\d*\s+\d+\.?\d*")
-    children = re.compile(r"^>PIRSF\d+\schild:\s(.+)$")    
+    children = re.compile(r"^>PIRSF\d+\schild:\s(.+)$")
     models = {}
     subfamilies = {}
     accession = None
@@ -75,7 +75,10 @@ def postprocess(
                 _ratio(loc) > LENGTH_RATIO_THRESHOLD
                 and ovl >= OVERLAP_THRESHOLD
                 and m.score >= min_s
-                and (ld < LENGTH_DEVIATION_THRESHOLD * std_l or ld < MINIMUM_LENGTH_DEVIATION)
+                and (
+                    ld < LENGTH_DEVIATION_THRESHOLD * std_l
+                    or ld < MINIMUM_LENGTH_DEVIATION
+                )
             )
 
         family = _best([m for m in families if family_ok(m)])
@@ -86,7 +89,7 @@ def postprocess(
                 return False
             elif not any(f.model_accession == parent for f in families):
                 return False
-            
+
             min_s = models[m.model_accession][2]
             return _ratio(m.locations[0]) > LENGTH_RATIO_THRESHOLD and m.score >= min_s
 

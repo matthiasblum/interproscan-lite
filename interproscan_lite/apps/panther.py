@@ -28,8 +28,8 @@ class PANTHER(Application):
             paths = paint.parent.glob(PAINT_FILE.format("????-??-??"))
             if paths:
                 paint = sorted(paths)[-1]
-                release = paint.name.removesuffix(".txt.gz")[-10:]            
-        
+                release = paint.name.removesuffix(".txt.gz")[-10:]
+
         grafter = TreeGrafter(
             self.files["hmm"],
             self.files["msf"],

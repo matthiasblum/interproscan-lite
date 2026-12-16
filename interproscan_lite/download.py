@@ -239,8 +239,7 @@ def _download(url_path: str, size: int, output: Path, progress: tqdm):
 
 
 def _download_paint(directory: Path):
-    """Download the most recent PAINT release for a version of PANTHER, unless it was downloaded earlier
-    """
+    """Download the most recent PAINT release for a version of PANTHER, unless it was downloaded earlier"""
     base_url = f"{PAINT_URL}/{directory.name}"
     name = "PAINT_TreeGrafter_Annotations_TOTAL.txt.gz"
 
