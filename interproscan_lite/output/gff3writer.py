@@ -3,6 +3,9 @@ from pathlib import Path
 from ..model import Location, Match, Protein
 
 
+_DOMAIN_LIBRARIES = {"CATH-Gene3D",}
+
+
 def write_gff3(
     path: Path, proteins: list[Protein], software_version: str, interpro_version: str
 ):
@@ -79,9 +82,12 @@ def _score(match: Match, loc: Location):
 
 def _feature_type(match: Match) -> str:
     library = match.signature.library
+    if library in _DOMAIN_LIBRARIES:
+        return "polypeptide_domain"
     if library in ("NCBIFAM", "Pfam"):
         if match.signature.type.upper() in ("DOMAIN", "REPEAT"):
             return "polypeptide_domain"
         else:
             return "polypeptide_region"
+
     return "polypeptide_region"

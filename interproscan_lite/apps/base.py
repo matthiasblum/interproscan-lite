@@ -7,7 +7,7 @@ from typing import ClassVar
 from pyhmmer.easel import DigitalSequenceBlock
 
 from ..model import Location, Match, Protein, Signature
-from ..tools.hmmer3 import Hit
+from .hmmer3 import Hit
 
 
 # sequence ID (MD5) -> matches

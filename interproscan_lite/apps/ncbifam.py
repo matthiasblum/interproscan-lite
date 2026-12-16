@@ -1,5 +1,5 @@
-from ..tools.hmmer3 import Hit, hmmsearch
 from .base import Application, MatchesBySequence, strip_version, hit_to_match
+from .hmmer3 import Hit, hmmsearch
 
 
 class NCBIfam(Application):

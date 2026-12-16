@@ -7,6 +7,7 @@ import click
 from . import __version__
 from .apps import APPLICATIONS, Application, resolve_applications
 from .download import download
+from .errors import DataError, FastaError
 from .output import FORMATS
 from .pipeline import search
 
@@ -95,20 +96,6 @@ def download_command(datadir: Path, interpro: str, quiet: bool, press: bool):
     download(datadir, interpro, quiet, press)
 
 
-def main(args: list[str] | None = None) -> int:
-    try:
-        return cli.main(args, prog_name="interproscan-lite", standalone_mode=False) or 0
-    except click.Abort:  # Ctrl-C
-        click.echo("Interrupted", err=True)
-        return 130
-    except click.ClickException as exc:
-        exc.show()
-        return exc.exit_code
-    except Exception as exc:
-        click.echo(f"Error: {exc}", err=True)
-        return 1
-
-
 @cli.command("search")
 @click.option(
     "-i",
@@ -170,3 +157,17 @@ def search_command(
 ):
     _log(logging.WARNING if quiet else logging.INFO)
     search(input, datadir, applications, formats, output, interpro, cpus, quiet)
+
+
+def main(args: list[str] | None = None) -> int:
+    try:
+        return cli.main(args, prog_name="interproscan-lite", standalone_mode=False) or 0
+    except click.Abort:  # Ctrl-C
+        click.echo("Interrupted", err=True)
+        return 130
+    except click.ClickException as exc:
+        exc.show()
+        return exc.exit_code
+    except (DataError, FastaError) as exc:
+        click.echo(f"Error: {exc}", err=True)
+        return 1

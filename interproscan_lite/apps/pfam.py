@@ -1,8 +1,8 @@
 from pathlib import Path
 
 from ..model import Fragment, Location, Match, Signature
-from ..tools.hmmer3 import Hit, hmmsearch
 from ..utils import decode, open_binary
+from .hmmer3 import Hit, hmmsearch
 from .base import Application, MatchesBySequence, strip_version
 
 
@@ -16,7 +16,9 @@ class Pfam(Application):
 
     def run(self, proteins, sequences, cpus):
         nested = parse_dat(self.files["dat"])
-        hits = hmmsearch(self.hmm_path(), sequences, cpus=cpus, Z=61295632, bit_cutoffs="gathering")
+        hits = hmmsearch(
+            self.hmm_path(), sequences, cpus=cpus, Z=61295632, bit_cutoffs="gathering"
+        )
         return postprocess(hits, nested)
 
 
@@ -40,11 +42,13 @@ def parse_dat(path: Path) -> dict[str, list[str]]:
     nested = {}
     for acc, names in nested_names.items():
         nested[acc] = list({name2acc[n] for n in names if n in name2acc})
-    
+
     return nested
 
 
-def postprocess(hits: dict[str, list[Hit]], nested: dict[str, list[str]]) -> MatchesBySequence:
+def postprocess(
+    hits: dict[str, list[Hit]], nested: dict[str, list[str]]
+) -> MatchesBySequence:
     results: MatchesBySequence = {}
 
     for seq_id, seq_hits in hits.items():
@@ -67,7 +71,9 @@ def postprocess(hits: dict[str, list[Hit]], nested: dict[str, list[str]]) -> Mat
                         evalue=dom.i_evalue,
                         score=dom.score,
                     )
-                    candidates.append(Match(acc, signature, hit.evalue, hit.score, [location]))
+                    candidates.append(
+                        Match(acc, signature, hit.evalue, hit.score, [location])
+                    )
 
         accepted = []
         for match in sorted(candidates, key=_sort_key):
@@ -101,7 +107,9 @@ def _overlapping(a: Location, b: Location) -> bool:
 
 
 def _enclosed(a: Location, b: Location) -> bool:
-    return (a.start <= b.start and a.end >= b.end) or (b.start <= a.start and b.end >= a.end)
+    return (a.start <= b.start and a.end >= b.end) or (
+        b.start <= a.start and b.end >= a.end
+    )
 
 
 def _build_fragments(matches: list[Match], nested: dict[str, list[str]]) -> list[Match]:
@@ -112,7 +120,9 @@ def _build_fragments(matches: list[Match], nested: dict[str, list[str]]) -> list
         if nested_models:
             others = []
             for o in matches:
-                if o.model_accession in nested_models and _enclosed(o.locations[0], location):
+                if o.model_accession in nested_models and _enclosed(
+                    o.locations[0], location
+                ):
                     others.append((o.locations[0].start, o.locations[0].end))
 
             fragments = []
@@ -122,12 +132,12 @@ def _build_fragments(matches: list[Match], nested: dict[str, list[str]]) -> list
                     status = "NC_TERMINAL_DISC" if fragments else "C_TERMINAL_DISC"
                     fragments.append(Fragment(start, other_start - 1, status))
                     start = other_end + 1
-            
+
             if fragments:
                 fragments.append(Fragment(start, location.end, "N_TERMINAL_DISC"))
             else:
                 fragments.append(Fragment(location.start, location.end, "CONTINUOUS"))
-            
+
             location.fragments = fragments
 
         if match.model_accession in aggregated:

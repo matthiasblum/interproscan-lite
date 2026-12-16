@@ -9,7 +9,7 @@ from .datadir import DataDir
 from .domains import select_domains
 from .output import FORMATS
 from .sequences import read_fasta
-from .tools.hmmer3 import digitize
+from .apps.hmmer3 import digitize
 from .xrefs import XRefs
 
 
