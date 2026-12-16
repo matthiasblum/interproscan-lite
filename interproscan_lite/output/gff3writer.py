@@ -6,6 +6,7 @@ from ..model import Location, Match, Protein
 _DOMAIN_LIBRARIES = {
     "CATH-Gene3D",
     "CDD",
+    "PROSITE profiles",
 }
 
 

@@ -11,13 +11,19 @@ logger = logging.getLogger(__name__)
 
 
 def pfsearch(
-    profiles: list[Path], proteins: list[Protein], library: str, cpus: int
+    profiles: list[Path],
+    proteins: list[Protein],
+    library: str,
+    cpus: int,
+    level: int = 0,
 ) -> dict[str, list[Match]]:
     program = find_program("pfsearchV3")
 
     def search(profile: Path) -> str:
         # One thread per profile is faster than one profile at a time with all threads
-        proc = run_command(program, "-f", "-o", "7", "-t", "1", profile, fasta)
+        proc = run_command(
+            program, "-f", "-o", "7", "-L", str(level), "-t", "1", profile, fasta
+        )
         return proc.stdout
 
     with (

@@ -110,6 +110,8 @@ _WRITERS = {
     "hamap": _write_pftools,
     "ncbifam": _write_default,
     "pfam": _write_default,
+    "prosite patterns": _write_pftools,
+    "prosite profiles": _write_pftools,
 }
 
 
