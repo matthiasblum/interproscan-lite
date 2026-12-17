@@ -127,24 +127,18 @@ def _to_matches(
                 )
             )
 
-    # (PSSM-ID, site title) -> residues, e.g. "D54"
-    residues = {}
-    for _, _, annot_type, title, positions, _, _, pssm_id in sites:
+    # One line per site and location
+    for _, _, annot_type, title, residues, _, _, pssm_id in sites:
         if annot_type == "Specific" and pssm_id in matches:
-            obj = residues.setdefault((pssm_id, title), set())
-            obj.update(set(positions.split(",")))
+            locations = []
+            for r in residues.split(","):  # e.g. "D54"
+                position = int(r[1:])
+                locations.append(SiteLocation(r[0], position, position))
 
-    for (pssm_id, title), pssm_residues in residues.items():
-        locations = []
-        for r in sorted(pssm_residues, key=lambda r: int(r[1:])):
-            residue = r[0]
-            position = int(r[1:])
-            locations.append(SiteLocation(residue, position, position))
-
-        site = Site(title, locations)
-        for location in matches[pssm_id].locations:
-            if location.start <= site.start and site.end <= location.end:
-                location.sites.append(site)
-                break
+            site = Site(title, locations)
+            for location in matches[pssm_id].locations:
+                if location.start <= site.start and site.end <= location.end:
+                    location.sites.append(site)
+                    break
 
     return list(matches.values())
