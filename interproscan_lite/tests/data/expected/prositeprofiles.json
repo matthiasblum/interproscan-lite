@@ -1,0 +1,328 @@
+{
+ "0001C5D32DCCB8E03267C370872E1694": [
+  {
+   "model_accession": "PS51051",
+   "signature": {
+    "accession": "PS51051",
+    "library": "PROSITE profiles"
+   },
+   "locations": [
+    {
+     "start": 185,
+     "end": 229,
+     "score": 16.86,
+     "alignment": "VTCDDHYYGFGCNKFCRPRDDFFGHYACDQNGNKTCMEGWMGPDC",
+     "fragments": [
+      {
+       "start": 185,
+       "end": 229,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  }
+ ],
+ "1371FF7D11AED80AFB34C09CC829E975": [
+  {
+   "model_accession": "PS51257",
+   "signature": {
+    "accession": "PS51257",
+    "library": "PROSITE profiles"
+   },
+   "locations": [
+    {
+     "start": 1,
+     "end": 20,
+     "score": 5.0,
+     "alignment": "MAIKNTLTG---------------SGLLVLLTLAC",
+     "fragments": [
+      {
+       "start": 1,
+       "end": 20,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  }
+ ],
+ "2C904DF8CE4B5A46F6734734D0C669C9": [
+  {
+   "model_accession": "PS51257",
+   "signature": {
+    "accession": "PS51257",
+    "library": "PROSITE profiles"
+   },
+   "locations": [
+    {
+     "start": 1,
+     "end": 29,
+     "score": 6.0,
+     "alignment": "MVRTRVLFCLFISFFATV------QSSATLISTSC",
+     "fragments": [
+      {
+       "start": 1,
+       "end": 29,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  }
+ ],
+ "37E2478E1C4FF80C9FF25A2D1BB42446": [
+  {
+   "model_accession": "PS50005",
+   "signature": {
+    "accession": "PS50005",
+    "library": "PROSITE profiles"
+   },
+   "locations": [
+    {
+     "start": 491,
+     "end": 524,
+     "score": 9.086,
+     "alignment": "AEGWRLLGVTHAENDDDQQAIAAMMRAQEADPTN",
+     "fragments": [
+      {
+       "start": 491,
+       "end": 524,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 590,
+     "end": 623,
+     "score": 12.24,
+     "alignment": "ADVHIVLGVLYNLSREFDRAITSFQTALQLKPND",
+     "fragments": [
+      {
+       "start": 590,
+       "end": 623,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 624,
+     "end": 657,
+     "score": 9.234,
+     "alignment": "YSLWNKLGATQANSVQSADAISAYQQALDLKPNY",
+     "fragments": [
+      {
+       "start": 624,
+       "end": 657,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 658,
+     "end": 691,
+     "score": 11.48,
+     "alignment": "VRAWANMGISYANQGMYKESIPYYVRALAMNPKA",
+     "fragments": [
+      {
+       "start": 658,
+       "end": 691,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  }
+ ],
+ "84706F0EE2A4D23AE4050036E62DAC5D": [
+  {
+   "model_accession": "PS51051",
+   "signature": {
+    "accession": "PS51051",
+    "library": "PROSITE profiles"
+   },
+   "locations": [
+    {
+     "start": 185,
+     "end": 229,
+     "score": 16.67,
+     "alignment": "VTCDDYYYGFGCNKFCRPRDDFFGHYACDQNGNKTCMEGWMGPEC",
+     "fragments": [
+      {
+       "start": 185,
+       "end": 229,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  }
+ ],
+ "A0ED3D44336B943126CC1E29C2BE57D6": [
+  {
+   "model_accession": "PS50005",
+   "signature": {
+    "accession": "PS50005",
+    "library": "PROSITE profiles"
+   },
+   "locations": [
+    {
+     "start": 369,
+     "end": 402,
+     "score": 8.85,
+     "alignment": "MEAWQYLGTTQAENEQELLAISALRRCLELKPDN",
+     "fragments": [
+      {
+       "start": 369,
+       "end": 402,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 488,
+     "end": 521,
+     "score": 11.15,
+     "alignment": "PDVQCGLGVLFNLSGEYDKAVDCFTAALSVRPND",
+     "fragments": [
+      {
+       "start": 488,
+       "end": 521,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 522,
+     "end": 555,
+     "score": 10.06,
+     "alignment": "YLLWNKLGATLANGNQSEEAVAAYRRALELQPGY",
+     "fragments": [
+      {
+       "start": 522,
+       "end": 555,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  }
+ ],
+ "E144A5C53A9A5EA745B9E066433859A1": [
+  {
+   "model_accession": "PS50088",
+   "signature": {
+    "accession": "PS50088",
+    "library": "PROSITE profiles"
+   },
+   "locations": [
+    {
+     "start": 1628,
+     "end": 1660,
+     "score": 13.09,
+     "alignment": "TGETPLHLAARFSRPTAARRLLEAGANPNQPDR",
+     "fragments": [
+      {
+       "start": 1628,
+       "end": 1660,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 1661,
+     "end": 1682,
+     "score": 8.576,
+     "alignment": "AGRTPLHTAVAADAREVCQLLL-----------",
+     "fragments": [
+      {
+       "start": 1661,
+       "end": 1682,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 1695,
+     "end": 1727,
+     "score": 11.22,
+     "alignment": "DGTTPLMLAARLAVEDLVEELIAARADVGARDK",
+     "fragments": [
+      {
+       "start": 1695,
+       "end": 1727,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 1728,
+     "end": 1760,
+     "score": 12.72,
+     "alignment": "RGKTALHWAAAVNNARAARSLLQAGADKDAQDS",
+     "fragments": [
+      {
+       "start": 1728,
+       "end": 1760,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 1761,
+     "end": 1793,
+     "score": 11.03,
+     "alignment": "REQTPLFLAAREGAVEVAQLLLELGAARGLRDQ",
+     "fragments": [
+      {
+       "start": 1761,
+       "end": 1793,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  }
+ ],
+ "E3CA42C1029FAEB031FE9B49E9744670": [
+  {
+   "model_accession": "PS51051",
+   "signature": {
+    "accession": "PS51051",
+    "library": "PROSITE profiles"
+   },
+   "locations": [
+    {
+     "start": 185,
+     "end": 229,
+     "score": 16.75,
+     "alignment": "VTCDDHYYGFGCNKFCRPRDDFFGHYACDQNGNKTCMEGWMGPEC",
+     "fragments": [
+      {
+       "start": 185,
+       "end": 229,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  }
+ ]
+}

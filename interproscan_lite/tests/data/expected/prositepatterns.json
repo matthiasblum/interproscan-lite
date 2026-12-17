@@ -1,0 +1,6191 @@
+{
+ "0001C5D32DCCB8E03267C370872E1694": [
+  {
+   "model_accession": "PS00010",
+   "signature": {
+    "accession": "PS00010",
+    "library": "PROSITE patterns"
+   },
+   "locations": [
+    {
+     "start": 389,
+     "end": 400,
+     "level": "STRONG",
+     "alignment": "CqDlvngFkCvC",
+     "fragments": [
+      {
+       "start": 389,
+       "end": 400,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 427,
+     "end": 438,
+     "level": "STRONG",
+     "alignment": "CkNliasYyCdC",
+     "fragments": [
+      {
+       "start": 427,
+       "end": 438,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 464,
+     "end": 475,
+     "level": "STRONG",
+     "alignment": "CrDlvngYrCiC",
+     "fragments": [
+      {
+       "start": 464,
+       "end": 475,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 502,
+     "end": 513,
+     "level": "STRONG",
+     "alignment": "CqNeinrFqClC",
+     "fragments": [
+      {
+       "start": 502,
+       "end": 513,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 540,
+     "end": 551,
+     "level": "STRONG",
+     "alignment": "CyNrasdYfCkC",
+     "fragments": [
+      {
+       "start": 540,
+       "end": 551,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 644,
+     "end": 655,
+     "level": "STRONG",
+     "alignment": "CiDgvnsYkCiC",
+     "fragments": [
+      {
+       "start": 644,
+       "end": 655,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 682,
+     "end": 693,
+     "level": "STRONG",
+     "alignment": "CrDlvndFyCdC",
+     "fragments": [
+      {
+       "start": 682,
+       "end": 693,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 720,
+     "end": 731,
+     "level": "STRONG",
+     "alignment": "CyDevdtFkCmC",
+     "fragments": [
+      {
+       "start": 720,
+       "end": 731,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 797,
+     "end": 808,
+     "level": "STRONG",
+     "alignment": "CvDgdnwYrCeC",
+     "fragments": [
+      {
+       "start": 797,
+       "end": 808,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 835,
+     "end": 846,
+     "level": "STRONG",
+     "alignment": "CvDeingYqCiC",
+     "fragments": [
+      {
+       "start": 835,
+       "end": 846,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  },
+  {
+   "model_accession": "PS00022",
+   "signature": {
+    "accession": "PS00022",
+    "library": "PROSITE patterns"
+   },
+   "locations": [
+    {
+     "start": 251,
+     "end": 262,
+     "level": "STRONG",
+     "alignment": "CrCqyGwqGLyC",
+     "fragments": [
+      {
+       "start": 251,
+       "end": 262,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 282,
+     "end": 293,
+     "level": "STRONG",
+     "alignment": "ClCetNwgGQlC",
+     "fragments": [
+      {
+       "start": 282,
+       "end": 293,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 322,
+     "end": 333,
+     "level": "STRONG",
+     "alignment": "CsCpeGysGPnC",
+     "fragments": [
+      {
+       "start": 322,
+       "end": 333,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 360,
+     "end": 371,
+     "level": "STRONG",
+     "alignment": "CeCspGwtGPtC",
+     "fragments": [
+      {
+       "start": 360,
+       "end": 371,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 398,
+     "end": 409,
+     "level": "STRONG",
+     "alignment": "CvCppQwtGKtC",
+     "fragments": [
+      {
+       "start": 398,
+       "end": 409,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 436,
+     "end": 447,
+     "level": "STRONG",
+     "alignment": "CdClpGwmGQnC",
+     "fragments": [
+      {
+       "start": 436,
+       "end": 447,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 473,
+     "end": 484,
+     "level": "STRONG",
+     "alignment": "CiCppGyaGDhC",
+     "fragments": [
+      {
+       "start": 473,
+       "end": 484,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 511,
+     "end": 522,
+     "level": "STRONG",
+     "alignment": "ClCptGfsGNlC",
+     "fragments": [
+      {
+       "start": 511,
+       "end": 522,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 549,
+     "end": 560,
+     "level": "STRONG",
+     "alignment": "CkCpeDyeGKnC",
+     "fragments": [
+      {
+       "start": 549,
+       "end": 560,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 615,
+     "end": 626,
+     "level": "STRONG",
+     "alignment": "CdCnkGftGTyC",
+     "fragments": [
+      {
+       "start": 615,
+       "end": 626,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 653,
+     "end": 664,
+     "level": "STRONG",
+     "alignment": "CiCsdGweGAhC",
+     "fragments": [
+      {
+       "start": 653,
+       "end": 664,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 691,
+     "end": 702,
+     "level": "STRONG",
+     "alignment": "CdCknGwkGKtC",
+     "fragments": [
+      {
+       "start": 691,
+       "end": 702,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 729,
+     "end": 740,
+     "level": "STRONG",
+     "alignment": "CmCpgGweGTtC",
+     "fragments": [
+      {
+       "start": 729,
+       "end": 740,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 768,
+     "end": 779,
+     "level": "STRONG",
+     "alignment": "CvCkeGweGPiC",
+     "fragments": [
+      {
+       "start": 768,
+       "end": 779,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 806,
+     "end": 817,
+     "level": "STRONG",
+     "alignment": "CeCapGfaGPdC",
+     "fragments": [
+      {
+       "start": 806,
+       "end": 817,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 844,
+     "end": 855,
+     "level": "STRONG",
+     "alignment": "CiCppGhsGAkC",
+     "fragments": [
+      {
+       "start": 844,
+       "end": 855,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  },
+  {
+   "model_accession": "PS01186",
+   "signature": {
+    "accession": "PS01186",
+    "library": "PROSITE patterns"
+   },
+   "locations": [
+    {
+     "start": 251,
+     "end": 265,
+     "level": "STRONG",
+     "alignment": "CrCqyGWqglycdkC",
+     "fragments": [
+      {
+       "start": 251,
+       "end": 265,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 322,
+     "end": 333,
+     "level": "STRONG",
+     "alignment": "CsCpeGYsgpnC",
+     "fragments": [
+      {
+       "start": 322,
+       "end": 333,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 360,
+     "end": 371,
+     "level": "STRONG",
+     "alignment": "CeCspGWtgptC",
+     "fragments": [
+      {
+       "start": 360,
+       "end": 371,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 436,
+     "end": 447,
+     "level": "STRONG",
+     "alignment": "CdClpGWmgqnC",
+     "fragments": [
+      {
+       "start": 436,
+       "end": 447,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 473,
+     "end": 484,
+     "level": "STRONG",
+     "alignment": "CiCppGYagdhC",
+     "fragments": [
+      {
+       "start": 473,
+       "end": 484,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 511,
+     "end": 522,
+     "level": "STRONG",
+     "alignment": "ClCptGFsgnlC",
+     "fragments": [
+      {
+       "start": 511,
+       "end": 522,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 615,
+     "end": 626,
+     "level": "STRONG",
+     "alignment": "CdCnkGFtgtyC",
+     "fragments": [
+      {
+       "start": 615,
+       "end": 626,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 653,
+     "end": 664,
+     "level": "STRONG",
+     "alignment": "CiCsdGWegahC",
+     "fragments": [
+      {
+       "start": 653,
+       "end": 664,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 691,
+     "end": 702,
+     "level": "STRONG",
+     "alignment": "CdCknGWkgktC",
+     "fragments": [
+      {
+       "start": 691,
+       "end": 702,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 729,
+     "end": 740,
+     "level": "STRONG",
+     "alignment": "CmCpgGWegttC",
+     "fragments": [
+      {
+       "start": 729,
+       "end": 740,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 768,
+     "end": 779,
+     "level": "STRONG",
+     "alignment": "CvCkeGWegpiC",
+     "fragments": [
+      {
+       "start": 768,
+       "end": 779,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 806,
+     "end": 817,
+     "level": "STRONG",
+     "alignment": "CeCapGFagpdC",
+     "fragments": [
+      {
+       "start": 806,
+       "end": 817,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  },
+  {
+   "model_accession": "PS01187",
+   "signature": {
+    "accession": "PS01187",
+    "library": "PROSITE patterns"
+   },
+   "locations": [
+    {
+     "start": 374,
+     "end": 398,
+     "level": "STRONG",
+     "alignment": "NiDDCspnnCshggtCqDlvngFkC",
+     "fragments": [
+      {
+       "start": 374,
+       "end": 398,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 412,
+     "end": 436,
+     "level": "STRONG",
+     "alignment": "DaNECeakpCvnarsCkNliasYyC",
+     "fragments": [
+      {
+       "start": 412,
+       "end": 436,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 450,
+     "end": 473,
+     "level": "STRONG",
+     "alignment": "NiNDClgqCqndasCrDlvngYrC",
+     "fragments": [
+      {
+       "start": 450,
+       "end": 473,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 487,
+     "end": 511,
+     "level": "STRONG",
+     "alignment": "DiDECasnpClngghCqNeinrFqC",
+     "fragments": [
+      {
+       "start": 487,
+       "end": 511,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 629,
+     "end": 653,
+     "level": "STRONG",
+     "alignment": "NiNDCesnpCknggtCiDgvnsYkC",
+     "fragments": [
+      {
+       "start": 629,
+       "end": 653,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 667,
+     "end": 691,
+     "level": "STRONG",
+     "alignment": "NiNDCsqnpChyggtCrDlvndFyC",
+     "fragments": [
+      {
+       "start": 667,
+       "end": 691,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 782,
+     "end": 806,
+     "level": "STRONG",
+     "alignment": "NtNDCsphpCynsgtCvDgdnwYrC",
+     "fragments": [
+      {
+       "start": 782,
+       "end": 806,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 820,
+     "end": 844,
+     "level": "STRONG",
+     "alignment": "NiNECqsspCafgatCvDeingYqC",
+     "fragments": [
+      {
+       "start": 820,
+       "end": 844,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  }
+ ],
+ "04A129E51F351B91B6373645AFDBCC58": [
+  {
+   "model_accession": "PS00579",
+   "signature": {
+    "accession": "PS00579",
+    "library": "PROSITE patterns"
+   },
+   "locations": [
+    {
+     "start": 39,
+     "end": 53,
+     "level": "STRONG",
+     "alignment": "NTARLNkTKKEVARL",
+     "fragments": [
+      {
+       "start": 39,
+       "end": 53,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  }
+ ],
+ "085765ECA087B15479A7D9554D7DECAF": [
+  {
+   "model_accession": "PS00518",
+   "signature": {
+    "accession": "PS00518",
+    "library": "PROSITE patterns"
+   },
+   "locations": [
+    {
+     "start": 72,
+     "end": 81,
+     "level": "STRONG",
+     "alignment": "ClHtLCsgCL",
+     "fragments": [
+      {
+       "start": 72,
+       "end": 81,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  }
+ ],
+ "095BD0B9A87F787DFD7088079EB1D3F5": [
+  {
+   "model_accession": "PS00817",
+   "signature": {
+    "accession": "PS00817",
+    "library": "PROSITE patterns"
+   },
+   "locations": [
+    {
+     "start": 23,
+     "end": 50,
+     "level": "STRONG",
+     "alignment": "PappaCDlRVLsKllrdshvlhsrlsqC",
+     "fragments": [
+      {
+       "start": 23,
+       "end": 50,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  }
+ ],
+ "10BFD190BC1C845B75939C3D21797971": [
+  {
+   "model_accession": "PS00279",
+   "signature": {
+    "accession": "PS00279",
+    "library": "PROSITE patterns"
+   },
+   "locations": [
+    {
+     "start": 330,
+     "end": 341,
+     "level": "STRONG",
+     "alignment": "YakfindYGTHY",
+     "fragments": [
+      {
+       "start": 330,
+       "end": 341,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  },
+  {
+   "model_accession": "PS01209",
+   "signature": {
+    "accession": "PS01209",
+    "library": "PROSITE patterns"
+   },
+   "locations": [
+    {
+     "start": 108,
+     "end": 130,
+     "level": "STRONG",
+     "alignment": "CLkrhlvCNgdqDCldgsDEDdC",
+     "fragments": [
+      {
+       "start": 108,
+       "end": 130,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  }
+ ],
+ "117CEB1BE3E5D12924288368B4213376": [
+  {
+   "model_accession": "PS00018",
+   "signature": {
+    "accession": "PS00018",
+    "library": "PROSITE patterns"
+   },
+   "locations": [
+    {
+     "start": 832,
+     "end": 844,
+     "level": "STRONG",
+     "alignment": "DKDGNGYISfrEF",
+     "fragments": [
+      {
+       "start": 832,
+       "end": 844,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 868,
+     "end": 880,
+     "level": "STRONG",
+     "alignment": "DLDGNGFLSkeEF",
+     "fragments": [
+      {
+       "start": 868,
+       "end": 880,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  }
+ ],
+ "12415F40DE17BE7EEE2829E07EB9423C": [
+  {
+   "model_accession": "PS00018",
+   "signature": {
+    "accession": "PS00018",
+    "library": "PROSITE patterns"
+   },
+   "locations": [
+    {
+     "start": 28,
+     "end": 40,
+     "level": "STRONG",
+     "alignment": "DVDRDGFVSkdDI",
+     "fragments": [
+      {
+       "start": 28,
+       "end": 40,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  }
+ ],
+ "12BD6BE40E31D877D8A3BB2D5CB65F40": [
+  {
+   "model_accession": "PS00036",
+   "signature": {
+    "accession": "PS00036",
+    "library": "PROSITE patterns"
+   },
+   "locations": [
+    {
+     "start": 257,
+     "end": 272,
+     "level": "STRONG",
+     "alignment": "RkrmRNRiAASKcRKR",
+     "fragments": [
+      {
+       "start": 257,
+       "end": 272,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  }
+ ],
+ "3A438AB37C86712A49D9CAAD549CA6B6": [
+  {
+   "model_accession": "PS01132",
+   "signature": {
+    "accession": "PS01132",
+    "library": "PROSITE patterns"
+   },
+   "locations": [
+    {
+     "start": 113,
+     "end": 125,
+     "level": "STRONG",
+     "alignment": "LLTEPpMNPtkNR",
+     "fragments": [
+      {
+       "start": 113,
+       "end": 125,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  }
+ ],
+ "427B0012F5464BDD5B2C4F015A5CB648": [
+  {
+   "model_accession": "PS00107",
+   "signature": {
+    "accession": "PS00107",
+    "library": "PROSITE patterns"
+   },
+   "locations": [
+    {
+     "start": 724,
+     "end": 751,
+     "level": "STRONG",
+     "alignment": "LGSGAFGTVYkGiwvpegetvkipVAIK",
+     "fragments": [
+      {
+       "start": 724,
+       "end": 751,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  },
+  {
+   "model_accession": "PS00109",
+   "signature": {
+    "accession": "PS00109",
+    "library": "PROSITE patterns"
+   },
+   "locations": [
+    {
+     "start": 839,
+     "end": 851,
+     "level": "STRONG",
+     "alignment": "LVHrDLAARNVLV",
+     "fragments": [
+      {
+       "start": 839,
+       "end": 851,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  }
+ ],
+ "45105391F0F72787DBEB5BA6B8EE3184": [
+  {
+   "model_accession": "PS00053",
+   "signature": {
+    "accession": "PS00053",
+    "library": "PROSITE patterns"
+   },
+   "locations": [
+    {
+     "start": 100,
+     "end": 117,
+     "level": "STRONG",
+     "alignment": "GiaIVSTSkGLMsdraAR",
+     "fragments": [
+      {
+       "start": 100,
+       "end": 117,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  }
+ ],
+ "48AB71842F2E858E651CCA640E8E9A71": [
+  {
+   "model_accession": "PS00482",
+   "signature": {
+    "accession": "PS00482",
+    "library": "PROSITE patterns"
+   },
+   "locations": [
+    {
+     "start": 56,
+     "end": 64,
+     "level": "STRONG",
+     "alignment": "DVHVHLReP",
+     "fragments": [
+      {
+       "start": 56,
+       "end": 64,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  },
+  {
+   "model_accession": "PS00483",
+   "signature": {
+    "accession": "PS00483",
+    "library": "PROSITE patterns"
+   },
+   "locations": [
+    {
+     "start": 301,
+     "end": 312,
+     "level": "STRONG",
+     "alignment": "ATDhAPHaaeeK",
+     "fragments": [
+      {
+       "start": 301,
+       "end": 312,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  }
+ ],
+ "581FA790C6CF5C710B0DD735833153AD": [
+  {
+   "model_accession": "PS00010",
+   "signature": {
+    "accession": "PS00010",
+    "library": "PROSITE patterns"
+   },
+   "locations": [
+    {
+     "start": 191,
+     "end": 202,
+     "level": "STRONG",
+     "alignment": "CtDlvndYaCtC",
+     "fragments": [
+      {
+       "start": 191,
+       "end": 202,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 229,
+     "end": 240,
+     "level": "STRONG",
+     "alignment": "CvDgvngYvCnC",
+     "fragments": [
+      {
+       "start": 229,
+       "end": 240,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 267,
+     "end": 278,
+     "level": "STRONG",
+     "alignment": "CvDgvnmFeCtC",
+     "fragments": [
+      {
+       "start": 267,
+       "end": 278,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 305,
+     "end": 316,
+     "level": "STRONG",
+     "alignment": "CiDgingYtCsC",
+     "fragments": [
+      {
+       "start": 305,
+       "end": 316,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 343,
+     "end": 354,
+     "level": "STRONG",
+     "alignment": "CvDlvnaYmCvC",
+     "fragments": [
+      {
+       "start": 343,
+       "end": 354,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 381,
+     "end": 392,
+     "level": "STRONG",
+     "alignment": "CiDgvngYmCdC",
+     "fragments": [
+      {
+       "start": 381,
+       "end": 392,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 419,
+     "end": 430,
+     "level": "STRONG",
+     "alignment": "CvDgvngYvCiC",
+     "fragments": [
+      {
+       "start": 419,
+       "end": 430,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 457,
+     "end": 468,
+     "level": "STRONG",
+     "alignment": "CvDgvngFvCtC",
+     "fragments": [
+      {
+       "start": 457,
+       "end": 468,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 495,
+     "end": 506,
+     "level": "STRONG",
+     "alignment": "CtDlvngYiCtC",
+     "fragments": [
+      {
+       "start": 495,
+       "end": 506,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 533,
+     "end": 544,
+     "level": "STRONG",
+     "alignment": "CtDqvngYvCtC",
+     "fragments": [
+      {
+       "start": 533,
+       "end": 544,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 571,
+     "end": 582,
+     "level": "STRONG",
+     "alignment": "CnDqvngYvCvC",
+     "fragments": [
+      {
+       "start": 571,
+       "end": 582,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 609,
+     "end": 620,
+     "level": "STRONG",
+     "alignment": "CmDvvngFvCtC",
+     "fragments": [
+      {
+       "start": 609,
+       "end": 620,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 647,
+     "end": 658,
+     "level": "STRONG",
+     "alignment": "CvDqvnsYvCfC",
+     "fragments": [
+      {
+       "start": 647,
+       "end": 658,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 685,
+     "end": 696,
+     "level": "STRONG",
+     "alignment": "CiDrvdsYeCvC",
+     "fragments": [
+      {
+       "start": 685,
+       "end": 696,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 723,
+     "end": 734,
+     "level": "STRONG",
+     "alignment": "CvDgvngYvCnC",
+     "fragments": [
+      {
+       "start": 723,
+       "end": 734,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 799,
+     "end": 810,
+     "level": "STRONG",
+     "alignment": "CtDtingYiCaC",
+     "fragments": [
+      {
+       "start": 799,
+       "end": 810,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 837,
+     "end": 848,
+     "level": "STRONG",
+     "alignment": "CvDgvngFvCqC",
+     "fragments": [
+      {
+       "start": 837,
+       "end": 848,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 875,
+     "end": 886,
+     "level": "STRONG",
+     "alignment": "CvNvgadYvCeC",
+     "fragments": [
+      {
+       "start": 875,
+       "end": 886,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 913,
+     "end": 924,
+     "level": "STRONG",
+     "alignment": "CiDgiagYtCqC",
+     "fragments": [
+      {
+       "start": 913,
+       "end": 924,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  },
+  {
+   "model_accession": "PS00022",
+   "signature": {
+    "accession": "PS00022",
+    "library": "PROSITE patterns"
+   },
+   "locations": [
+    {
+     "start": 43,
+     "end": 54,
+     "level": "STRONG",
+     "alignment": "CqCpmGydGQnC",
+     "fragments": [
+      {
+       "start": 43,
+       "end": 54,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 200,
+     "end": 211,
+     "level": "STRONG",
+     "alignment": "CtCppGftGRnC",
+     "fragments": [
+      {
+       "start": 200,
+       "end": 211,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 238,
+     "end": 249,
+     "level": "STRONG",
+     "alignment": "CnCvpGfdGDeC",
+     "fragments": [
+      {
+       "start": 238,
+       "end": 249,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 276,
+     "end": 287,
+     "level": "STRONG",
+     "alignment": "CtClaGftGVrC",
+     "fragments": [
+      {
+       "start": 276,
+       "end": 287,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 314,
+     "end": 325,
+     "level": "STRONG",
+     "alignment": "CsCplGfsGDnC",
+     "fragments": [
+      {
+       "start": 314,
+       "end": 325,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 352,
+     "end": 363,
+     "level": "STRONG",
+     "alignment": "CvCapGwtGPtC",
+     "fragments": [
+      {
+       "start": 352,
+       "end": 363,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 390,
+     "end": 401,
+     "level": "STRONG",
+     "alignment": "CdCqpGytGThC",
+     "fragments": [
+      {
+       "start": 390,
+       "end": 401,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 428,
+     "end": 439,
+     "level": "STRONG",
+     "alignment": "CiCapGfdGLnC",
+     "fragments": [
+      {
+       "start": 428,
+       "end": 439,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 466,
+     "end": 477,
+     "level": "STRONG",
+     "alignment": "CtCsaGytGVlC",
+     "fragments": [
+      {
+       "start": 466,
+       "end": 477,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 504,
+     "end": 515,
+     "level": "STRONG",
+     "alignment": "CtCaaGfeGTnC",
+     "fragments": [
+      {
+       "start": 504,
+       "end": 515,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 542,
+     "end": 553,
+     "level": "STRONG",
+     "alignment": "CtCvpGytGVlC",
+     "fragments": [
+      {
+       "start": 542,
+       "end": 553,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 618,
+     "end": 629,
+     "level": "STRONG",
+     "alignment": "CtClpGweGTnC",
+     "fragments": [
+      {
+       "start": 618,
+       "end": 629,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 656,
+     "end": 667,
+     "level": "STRONG",
+     "alignment": "CfClpGftGIhC",
+     "fragments": [
+      {
+       "start": 656,
+       "end": 667,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 732,
+     "end": 743,
+     "level": "STRONG",
+     "alignment": "CnCapGytGDnC",
+     "fragments": [
+      {
+       "start": 732,
+       "end": 743,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 770,
+     "end": 781,
+     "level": "STRONG",
+     "alignment": "CqCvaGytGViC",
+     "fragments": [
+      {
+       "start": 770,
+       "end": 781,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 808,
+     "end": 819,
+     "level": "STRONG",
+     "alignment": "CaCvpGftGSnC",
+     "fragments": [
+      {
+       "start": 808,
+       "end": 819,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 846,
+     "end": 857,
+     "level": "STRONG",
+     "alignment": "CqCppNysGTyC",
+     "fragments": [
+      {
+       "start": 846,
+       "end": 857,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 884,
+     "end": 895,
+     "level": "STRONG",
+     "alignment": "CeCvpGyaGQnC",
+     "fragments": [
+      {
+       "start": 884,
+       "end": 895,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 922,
+     "end": 933,
+     "level": "STRONG",
+     "alignment": "CqCrlGyiGVnC",
+     "fragments": [
+      {
+       "start": 922,
+       "end": 933,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  },
+  {
+   "model_accession": "PS00577",
+   "signature": {
+    "accession": "PS00577",
+    "library": "PROSITE patterns"
+   },
+   "locations": [
+    {
+     "start": 1039,
+     "end": 1053,
+     "level": "STRONG",
+     "alignment": "DikKSnmVGqDkWTR",
+     "fragments": [
+      {
+       "start": 1039,
+       "end": 1053,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  },
+  {
+   "model_accession": "PS01186",
+   "signature": {
+    "accession": "PS01186",
+    "library": "PROSITE patterns"
+   },
+   "locations": [
+    {
+     "start": 43,
+     "end": 54,
+     "level": "STRONG",
+     "alignment": "CqCpmGYdgqnC",
+     "fragments": [
+      {
+       "start": 43,
+       "end": 54,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 200,
+     "end": 211,
+     "level": "STRONG",
+     "alignment": "CtCppGFtgrnC",
+     "fragments": [
+      {
+       "start": 200,
+       "end": 211,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 238,
+     "end": 249,
+     "level": "STRONG",
+     "alignment": "CnCvpGFdgdeC",
+     "fragments": [
+      {
+       "start": 238,
+       "end": 249,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 276,
+     "end": 287,
+     "level": "STRONG",
+     "alignment": "CtClaGFtgvrC",
+     "fragments": [
+      {
+       "start": 276,
+       "end": 287,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 314,
+     "end": 325,
+     "level": "STRONG",
+     "alignment": "CsCplGFsgdnC",
+     "fragments": [
+      {
+       "start": 314,
+       "end": 325,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 352,
+     "end": 363,
+     "level": "STRONG",
+     "alignment": "CvCapGWtgptC",
+     "fragments": [
+      {
+       "start": 352,
+       "end": 363,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 390,
+     "end": 401,
+     "level": "STRONG",
+     "alignment": "CdCqpGYtgthC",
+     "fragments": [
+      {
+       "start": 390,
+       "end": 401,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 428,
+     "end": 439,
+     "level": "STRONG",
+     "alignment": "CiCapGFdglnC",
+     "fragments": [
+      {
+       "start": 428,
+       "end": 439,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 466,
+     "end": 477,
+     "level": "STRONG",
+     "alignment": "CtCsaGYtgvlC",
+     "fragments": [
+      {
+       "start": 466,
+       "end": 477,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 504,
+     "end": 515,
+     "level": "STRONG",
+     "alignment": "CtCaaGFegtnC",
+     "fragments": [
+      {
+       "start": 504,
+       "end": 515,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 542,
+     "end": 553,
+     "level": "STRONG",
+     "alignment": "CtCvpGYtgvlC",
+     "fragments": [
+      {
+       "start": 542,
+       "end": 553,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 618,
+     "end": 629,
+     "level": "STRONG",
+     "alignment": "CtClpGWegtnC",
+     "fragments": [
+      {
+       "start": 618,
+       "end": 629,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 656,
+     "end": 667,
+     "level": "STRONG",
+     "alignment": "CfClpGFtgihC",
+     "fragments": [
+      {
+       "start": 656,
+       "end": 667,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 694,
+     "end": 705,
+     "level": "STRONG",
+     "alignment": "CvCaaGYtavrC",
+     "fragments": [
+      {
+       "start": 694,
+       "end": 705,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 732,
+     "end": 743,
+     "level": "STRONG",
+     "alignment": "CnCapGYtgdnC",
+     "fragments": [
+      {
+       "start": 732,
+       "end": 743,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 770,
+     "end": 781,
+     "level": "STRONG",
+     "alignment": "CqCvaGYtgviC",
+     "fragments": [
+      {
+       "start": 770,
+       "end": 781,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 808,
+     "end": 819,
+     "level": "STRONG",
+     "alignment": "CaCvpGFtgsnC",
+     "fragments": [
+      {
+       "start": 808,
+       "end": 819,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 884,
+     "end": 895,
+     "level": "STRONG",
+     "alignment": "CeCvpGYagqnC",
+     "fragments": [
+      {
+       "start": 884,
+       "end": 895,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 922,
+     "end": 933,
+     "level": "STRONG",
+     "alignment": "CqCrlGYigvnC",
+     "fragments": [
+      {
+       "start": 922,
+       "end": 933,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  },
+  {
+   "model_accession": "PS01187",
+   "signature": {
+    "accession": "PS01187",
+    "library": "PROSITE patterns"
+   },
+   "locations": [
+    {
+     "start": 176,
+     "end": 200,
+     "level": "STRONG",
+     "alignment": "DgDDCdpnlCqngaaCtDlvndYaC",
+     "fragments": [
+      {
+       "start": 176,
+       "end": 200,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 214,
+     "end": 238,
+     "level": "STRONG",
+     "alignment": "DiDECasdpCqnggaCvDgvngYvC",
+     "fragments": [
+      {
+       "start": 214,
+       "end": 238,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 245,
+     "end": 276,
+     "level": "STRONG",
+     "alignment": "DgDECenninecasspClnggiCvDgvnmFeC",
+     "fragments": [
+      {
+       "start": 245,
+       "end": 276,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 290,
+     "end": 314,
+     "level": "STRONG",
+     "alignment": "NiDECasapCqnggiCiDgingYtC",
+     "fragments": [
+      {
+       "start": 290,
+       "end": 314,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 328,
+     "end": 352,
+     "level": "STRONG",
+     "alignment": "NdDECssipClnggtCvDlvnaYmC",
+     "fragments": [
+      {
+       "start": 328,
+       "end": 352,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 366,
+     "end": 390,
+     "level": "STRONG",
+     "alignment": "NiDECasapCqnggvCiDgvngYmC",
+     "fragments": [
+      {
+       "start": 366,
+       "end": 390,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 404,
+     "end": 428,
+     "level": "STRONG",
+     "alignment": "DiDECarppCqnggdCvDgvngYvC",
+     "fragments": [
+      {
+       "start": 404,
+       "end": 428,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 442,
+     "end": 466,
+     "level": "STRONG",
+     "alignment": "NiDECasrpCqngavCvDgvngFvC",
+     "fragments": [
+      {
+       "start": 442,
+       "end": 466,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 480,
+     "end": 504,
+     "level": "STRONG",
+     "alignment": "DiNECasmpClnggvCtDlvngYiC",
+     "fragments": [
+      {
+       "start": 480,
+       "end": 504,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 518,
+     "end": 542,
+     "level": "STRONG",
+     "alignment": "DtDECasfpCqngatCtDqvngYvC",
+     "fragments": [
+      {
+       "start": 518,
+       "end": 542,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 556,
+     "end": 580,
+     "level": "STRONG",
+     "alignment": "DiNECasfpClnggtCnDqvngYvC",
+     "fragments": [
+      {
+       "start": 556,
+       "end": 580,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 594,
+     "end": 618,
+     "level": "STRONG",
+     "alignment": "DrDECasapClnggaCmDvvngFvC",
+     "fragments": [
+      {
+       "start": 594,
+       "end": 618,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 632,
+     "end": 656,
+     "level": "STRONG",
+     "alignment": "NtDECasspCmngglCvDqvnsYvC",
+     "fragments": [
+      {
+       "start": 632,
+       "end": 656,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 670,
+     "end": 694,
+     "level": "STRONG",
+     "alignment": "EiDECasspClnggqCiDrvdsYeC",
+     "fragments": [
+      {
+       "start": 670,
+       "end": 694,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 708,
+     "end": 732,
+     "level": "STRONG",
+     "alignment": "NiDECasapCqnggvCvDgvngYvC",
+     "fragments": [
+      {
+       "start": 708,
+       "end": 732,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 784,
+     "end": 808,
+     "level": "STRONG",
+     "alignment": "DiDECasapCqnggvCtDtingYiC",
+     "fragments": [
+      {
+       "start": 784,
+       "end": 808,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 822,
+     "end": 846,
+     "level": "STRONG",
+     "alignment": "NiDECasdpClnggiCvDgvngFvC",
+     "fragments": [
+      {
+       "start": 822,
+       "end": 846,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 898,
+     "end": 922,
+     "level": "STRONG",
+     "alignment": "DiNECaslpCqngglCiDgiagYtC",
+     "fragments": [
+      {
+       "start": 898,
+       "end": 922,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  }
+ ],
+ "663F987304BDCA488BE65E4C67F256B6": [
+  {
+   "model_accession": "PS01209",
+   "signature": {
+    "accession": "PS01209",
+    "library": "PROSITE patterns"
+   },
+   "locations": [
+    {
+     "start": 1263,
+     "end": 1288,
+     "level": "STRONG",
+     "alignment": "CIpvawrCDgftECedhSDElncpvC",
+     "fragments": [
+      {
+       "start": 1263,
+       "end": 1288,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 1300,
+     "end": 1322,
+     "level": "STRONG",
+     "alignment": "CIdgalrCNgdaNCqdkSDEknC",
+     "fragments": [
+      {
+       "start": 1300,
+       "end": 1322,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 1338,
+     "end": 1360,
+     "level": "STRONG",
+     "alignment": "CIgkhkkCDhnvDCsdkSDEldC",
+     "fragments": [
+      {
+       "start": 1338,
+       "end": 1360,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  }
+ ],
+ "6A1824AF6F5E142831D213F1B827420A": [
+  {
+   "model_accession": "PS00010",
+   "signature": {
+    "accession": "PS00010",
+    "library": "PROSITE patterns"
+   },
+   "locations": [
+    {
+     "start": 162,
+     "end": 173,
+     "level": "STRONG",
+     "alignment": "CqDgingYsCfC",
+     "fragments": [
+      {
+       "start": 162,
+       "end": 173,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 200,
+     "end": 211,
+     "level": "STRONG",
+     "alignment": "ClNeigrYtCvC",
+     "fragments": [
+      {
+       "start": 200,
+       "end": 211,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 238,
+     "end": 249,
+     "level": "STRONG",
+     "alignment": "CqDapggYsCdC",
+     "fragments": [
+      {
+       "start": 238,
+       "end": 249,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 276,
+     "end": 287,
+     "level": "STRONG",
+     "alignment": "CvDgrnsYhCdC",
+     "fragments": [
+      {
+       "start": 276,
+       "end": 287,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 315,
+     "end": 326,
+     "level": "STRONG",
+     "alignment": "CeDtvdsYiChC",
+     "fragments": [
+      {
+       "start": 315,
+       "end": 326,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 411,
+     "end": 422,
+     "level": "STRONG",
+     "alignment": "CeNlpgnYaChC",
+     "fragments": [
+      {
+       "start": 411,
+       "end": 422,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 686,
+     "end": 697,
+     "level": "STRONG",
+     "alignment": "CiNlwqgYqCeC",
+     "fragments": [
+      {
+       "start": 686,
+       "end": 697,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 1153,
+     "end": 1164,
+     "level": "STRONG",
+     "alignment": "CeDsyssYrCaC",
+     "fragments": [
+      {
+       "start": 1153,
+       "end": 1164,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 1190,
+     "end": 1201,
+     "level": "STRONG",
+     "alignment": "CsDgvaaYhCrC",
+     "fragments": [
+      {
+       "start": 1190,
+       "end": 1201,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 1311,
+     "end": 1322,
+     "level": "STRONG",
+     "alignment": "CrDlvnrFlCiC",
+     "fragments": [
+      {
+       "start": 1311,
+       "end": 1322,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  },
+  {
+   "model_accession": "PS00022",
+   "signature": {
+    "accession": "PS00022",
+    "library": "PROSITE patterns"
+   },
+   "locations": [
+    {
+     "start": 95,
+     "end": 106,
+     "level": "STRONG",
+     "alignment": "CqCppGysGLnC",
+     "fragments": [
+      {
+       "start": 95,
+       "end": 106,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 133,
+     "end": 144,
+     "level": "STRONG",
+     "alignment": "CiCppGyaGRfC",
+     "fragments": [
+      {
+       "start": 133,
+       "end": 144,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 171,
+     "end": 182,
+     "level": "STRONG",
+     "alignment": "CfCvpGyqGRhC",
+     "fragments": [
+      {
+       "start": 171,
+       "end": 182,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 209,
+     "end": 220,
+     "level": "STRONG",
+     "alignment": "CvCpqEfsGVnC",
+     "fragments": [
+      {
+       "start": 209,
+       "end": 220,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 247,
+     "end": 258,
+     "level": "STRONG",
+     "alignment": "CdCapGflGEhC",
+     "fragments": [
+      {
+       "start": 247,
+       "end": 258,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 324,
+     "end": 335,
+     "level": "STRONG",
+     "alignment": "ChCrpGytGAlC",
+     "fragments": [
+      {
+       "start": 324,
+       "end": 335,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 382,
+     "end": 393,
+     "level": "STRONG",
+     "alignment": "CiCqpGftGIhC",
+     "fragments": [
+      {
+       "start": 382,
+       "end": 393,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 468,
+     "end": 479,
+     "level": "STRONG",
+     "alignment": "CqClsGyaGPlC",
+     "fragments": [
+      {
+       "start": 468,
+       "end": 479,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 695,
+     "end": 706,
+     "level": "STRONG",
+     "alignment": "CeCdrPytGSnC",
+     "fragments": [
+      {
+       "start": 695,
+       "end": 706,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 910,
+     "end": 921,
+     "level": "STRONG",
+     "alignment": "CsCptNtaGRaC",
+     "fragments": [
+      {
+       "start": 910,
+       "end": 921,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 1162,
+     "end": 1173,
+     "level": "STRONG",
+     "alignment": "CaClsGwsGThC",
+     "fragments": [
+      {
+       "start": 1162,
+       "end": 1173,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 1199,
+     "end": 1210,
+     "level": "STRONG",
+     "alignment": "CrCepGytGVnC",
+     "fragments": [
+      {
+       "start": 1199,
+       "end": 1210,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 1237,
+     "end": 1248,
+     "level": "STRONG",
+     "alignment": "ClCfgNftGRfC",
+     "fragments": [
+      {
+       "start": 1237,
+       "end": 1248,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 1282,
+     "end": 1293,
+     "level": "STRONG",
+     "alignment": "CmCwpGftGEwC",
+     "fragments": [
+      {
+       "start": 1282,
+       "end": 1293,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 1320,
+     "end": 1331,
+     "level": "STRONG",
+     "alignment": "CiCdvAfaGErC",
+     "fragments": [
+      {
+       "start": 1320,
+       "end": 1331,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  },
+  {
+   "model_accession": "PS01186",
+   "signature": {
+    "accession": "PS01186",
+    "library": "PROSITE patterns"
+   },
+   "locations": [
+    {
+     "start": 95,
+     "end": 106,
+     "level": "STRONG",
+     "alignment": "CqCppGYsglnC",
+     "fragments": [
+      {
+       "start": 95,
+       "end": 106,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 133,
+     "end": 144,
+     "level": "STRONG",
+     "alignment": "CiCppGYagrfC",
+     "fragments": [
+      {
+       "start": 133,
+       "end": 144,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 171,
+     "end": 182,
+     "level": "STRONG",
+     "alignment": "CfCvpGYqgrhC",
+     "fragments": [
+      {
+       "start": 171,
+       "end": 182,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 247,
+     "end": 258,
+     "level": "STRONG",
+     "alignment": "CdCapGFlgehC",
+     "fragments": [
+      {
+       "start": 247,
+       "end": 258,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 324,
+     "end": 335,
+     "level": "STRONG",
+     "alignment": "ChCrpGYtgalC",
+     "fragments": [
+      {
+       "start": 324,
+       "end": 335,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 382,
+     "end": 393,
+     "level": "STRONG",
+     "alignment": "CiCqpGFtgihC",
+     "fragments": [
+      {
+       "start": 382,
+       "end": 393,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 468,
+     "end": 479,
+     "level": "STRONG",
+     "alignment": "CqClsGYagplC",
+     "fragments": [
+      {
+       "start": 468,
+       "end": 479,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 695,
+     "end": 706,
+     "level": "STRONG",
+     "alignment": "CeCdrPYtgsnC",
+     "fragments": [
+      {
+       "start": 695,
+       "end": 706,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 1162,
+     "end": 1173,
+     "level": "STRONG",
+     "alignment": "CaClsGWsgthC",
+     "fragments": [
+      {
+       "start": 1162,
+       "end": 1173,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 1199,
+     "end": 1210,
+     "level": "STRONG",
+     "alignment": "CrCepGYtgvnC",
+     "fragments": [
+      {
+       "start": 1199,
+       "end": 1210,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 1282,
+     "end": 1293,
+     "level": "STRONG",
+     "alignment": "CmCwpGFtgewC",
+     "fragments": [
+      {
+       "start": 1282,
+       "end": 1293,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  },
+  {
+   "model_accession": "PS01187",
+   "signature": {
+    "accession": "PS01187",
+    "library": "PROSITE patterns"
+   },
+   "locations": [
+    {
+     "start": 147,
+     "end": 171,
+     "level": "STRONG",
+     "alignment": "DhNECasspChngamCqDgingYsC",
+     "fragments": [
+      {
+       "start": 147,
+       "end": 171,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 185,
+     "end": 209,
+     "level": "STRONG",
+     "alignment": "EvDECvsdpCkneavClNeigrYtC",
+     "fragments": [
+      {
+       "start": 185,
+       "end": 209,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 223,
+     "end": 247,
+     "level": "STRONG",
+     "alignment": "EiDECrsqpClhgatCqDapggYsC",
+     "fragments": [
+      {
+       "start": 223,
+       "end": 247,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 396,
+     "end": 420,
+     "level": "STRONG",
+     "alignment": "DvDECllhpClnggtCeNlpgnYaC",
+     "fragments": [
+      {
+       "start": 396,
+       "end": 420,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 1176,
+     "end": 1199,
+     "level": "STRONG",
+     "alignment": "NiDECfsspCihgnCsDgvaaYhC",
+     "fragments": [
+      {
+       "start": 1176,
+       "end": 1199,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 1296,
+     "end": 1320,
+     "level": "STRONG",
+     "alignment": "DiNECasdpCingglCrDlvnrFlC",
+     "fragments": [
+      {
+       "start": 1296,
+       "end": 1320,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  }
+ ],
+ "74F33A9CEB75CBB63207F0535AB94E8F": [
+  {
+   "model_accession": "PS00018",
+   "signature": {
+    "accession": "PS00018",
+    "library": "PROSITE patterns"
+   },
+   "locations": [
+    {
+     "start": 172,
+     "end": 184,
+     "level": "STRONG",
+     "alignment": "DIDKDGHLDrdEF",
+     "fragments": [
+      {
+       "start": 172,
+       "end": 184,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  }
+ ],
+ "7B01A2068B813D3C4583DBC25C56745A": [
+  {
+   "model_accession": "PS01199",
+   "signature": {
+    "accession": "PS01199",
+    "library": "PROSITE patterns"
+   },
+   "locations": [
+    {
+     "start": 122,
+     "end": 140,
+     "level": "STRONG",
+     "alignment": "MaqVgrLGrvLGPKGlMPN",
+     "fragments": [
+      {
+       "start": 122,
+       "end": 140,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  }
+ ],
+ "7D6BF96D39AAC21E108AAED1BF236E22": [
+  {
+   "model_accession": "PS01278",
+   "signature": {
+    "accession": "PS01278",
+    "library": "PROSITE patterns"
+   },
+   "locations": [
+    {
+     "start": 174,
+     "end": 194,
+     "level": "STRONG",
+     "alignment": "VnViyGCnerCTYCvVpsvrG",
+     "fragments": [
+      {
+       "start": 174,
+       "end": 194,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  }
+ ],
+ "7D8F426E5859A8964CEB31D076C1FB2F": [
+  {
+   "model_accession": "PS00678",
+   "signature": {
+    "accession": "PS00678",
+    "library": "PROSITE patterns"
+   },
+   "locations": [
+    {
+     "start": 445,
+     "end": 459,
+     "level": "STRONG",
+     "alignment": "TGGGtaDrRLKIWNV",
+     "fragments": [
+      {
+       "start": 445,
+       "end": 459,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  }
+ ],
+ "7DD43312CD29A262ACDC0517230BC5CA": [
+  {
+   "model_accession": "PS00280",
+   "signature": {
+    "accession": "PS00280",
+    "library": "PROSITE patterns"
+   },
+   "locations": [
+    {
+     "start": 319,
+     "end": 337,
+     "level": "STRONG",
+     "alignment": "FfyGGCggnrnnFdteeyC",
+     "fragments": [
+      {
+       "start": 319,
+       "end": 337,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  },
+  {
+   "model_accession": "PS00319",
+   "signature": {
+    "accession": "PS00319",
+    "library": "PROSITE patterns"
+   },
+   "locations": [
+    {
+     "start": 181,
+     "end": 188,
+     "level": "STRONG",
+     "alignment": "GVEFVCCP",
+     "fragments": [
+      {
+       "start": 181,
+       "end": 188,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  },
+  {
+   "model_accession": "PS00320",
+   "signature": {
+    "accession": "PS00320",
+    "library": "PROSITE patterns"
+   },
+   "locations": [
+    {
+     "start": 756,
+     "end": 763,
+     "level": "STRONG",
+     "alignment": "GYENPTYK",
+     "fragments": [
+      {
+       "start": 756,
+       "end": 763,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  }
+ ],
+ "84706F0EE2A4D23AE4050036E62DAC5D": [
+  {
+   "model_accession": "PS00010",
+   "signature": {
+    "accession": "PS00010",
+    "library": "PROSITE patterns"
+   },
+   "locations": [
+    {
+     "start": 389,
+     "end": 400,
+     "level": "STRONG",
+     "alignment": "CqDlvngFkCvC",
+     "fragments": [
+      {
+       "start": 389,
+       "end": 400,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 427,
+     "end": 438,
+     "level": "STRONG",
+     "alignment": "CkNliasYyCdC",
+     "fragments": [
+      {
+       "start": 427,
+       "end": 438,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 464,
+     "end": 475,
+     "level": "STRONG",
+     "alignment": "CrDlvngYrCiC",
+     "fragments": [
+      {
+       "start": 464,
+       "end": 475,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 502,
+     "end": 513,
+     "level": "STRONG",
+     "alignment": "CqNeinrFqClC",
+     "fragments": [
+      {
+       "start": 502,
+       "end": 513,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 540,
+     "end": 551,
+     "level": "STRONG",
+     "alignment": "CyNrasdYfCkC",
+     "fragments": [
+      {
+       "start": 540,
+       "end": 551,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 644,
+     "end": 655,
+     "level": "STRONG",
+     "alignment": "CiDgvnsYkCiC",
+     "fragments": [
+      {
+       "start": 644,
+       "end": 655,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 682,
+     "end": 693,
+     "level": "STRONG",
+     "alignment": "CrDlvndFyCdC",
+     "fragments": [
+      {
+       "start": 682,
+       "end": 693,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 720,
+     "end": 731,
+     "level": "STRONG",
+     "alignment": "CyDegdaFkCmC",
+     "fragments": [
+      {
+       "start": 720,
+       "end": 731,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 797,
+     "end": 808,
+     "level": "STRONG",
+     "alignment": "CvDgdnwYrCeC",
+     "fragments": [
+      {
+       "start": 797,
+       "end": 808,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 835,
+     "end": 846,
+     "level": "STRONG",
+     "alignment": "CvDeingYrCvC",
+     "fragments": [
+      {
+       "start": 835,
+       "end": 846,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  },
+  {
+   "model_accession": "PS00022",
+   "signature": {
+    "accession": "PS00022",
+    "library": "PROSITE patterns"
+   },
+   "locations": [
+    {
+     "start": 251,
+     "end": 262,
+     "level": "STRONG",
+     "alignment": "CrCqyGwqGLyC",
+     "fragments": [
+      {
+       "start": 251,
+       "end": 262,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 282,
+     "end": 293,
+     "level": "STRONG",
+     "alignment": "ClCetNwgGQlC",
+     "fragments": [
+      {
+       "start": 282,
+       "end": 293,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 322,
+     "end": 333,
+     "level": "STRONG",
+     "alignment": "CsCpeGysGPnC",
+     "fragments": [
+      {
+       "start": 322,
+       "end": 333,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 360,
+     "end": 371,
+     "level": "STRONG",
+     "alignment": "CeCspGwtGPtC",
+     "fragments": [
+      {
+       "start": 360,
+       "end": 371,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 398,
+     "end": 409,
+     "level": "STRONG",
+     "alignment": "CvCppQwtGKtC",
+     "fragments": [
+      {
+       "start": 398,
+       "end": 409,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 436,
+     "end": 447,
+     "level": "STRONG",
+     "alignment": "CdClpGwmGQnC",
+     "fragments": [
+      {
+       "start": 436,
+       "end": 447,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 473,
+     "end": 484,
+     "level": "STRONG",
+     "alignment": "CiCppGyaGDhC",
+     "fragments": [
+      {
+       "start": 473,
+       "end": 484,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 511,
+     "end": 522,
+     "level": "STRONG",
+     "alignment": "ClCptGfsGNlC",
+     "fragments": [
+      {
+       "start": 511,
+       "end": 522,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 549,
+     "end": 560,
+     "level": "STRONG",
+     "alignment": "CkCpeDyeGKnC",
+     "fragments": [
+      {
+       "start": 549,
+       "end": 560,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 615,
+     "end": 626,
+     "level": "STRONG",
+     "alignment": "CdCnkGftGTyC",
+     "fragments": [
+      {
+       "start": 615,
+       "end": 626,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 653,
+     "end": 664,
+     "level": "STRONG",
+     "alignment": "CiCsdGweGAyC",
+     "fragments": [
+      {
+       "start": 653,
+       "end": 664,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 691,
+     "end": 702,
+     "level": "STRONG",
+     "alignment": "CdCknGwkGKtC",
+     "fragments": [
+      {
+       "start": 691,
+       "end": 702,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 729,
+     "end": 740,
+     "level": "STRONG",
+     "alignment": "CmCpgGweGTtC",
+     "fragments": [
+      {
+       "start": 729,
+       "end": 740,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 768,
+     "end": 779,
+     "level": "STRONG",
+     "alignment": "CvCkeGweGPiC",
+     "fragments": [
+      {
+       "start": 768,
+       "end": 779,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 806,
+     "end": 817,
+     "level": "STRONG",
+     "alignment": "CeCapGfaGPdC",
+     "fragments": [
+      {
+       "start": 806,
+       "end": 817,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 844,
+     "end": 855,
+     "level": "STRONG",
+     "alignment": "CvCppGhsGAkC",
+     "fragments": [
+      {
+       "start": 844,
+       "end": 855,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  },
+  {
+   "model_accession": "PS01186",
+   "signature": {
+    "accession": "PS01186",
+    "library": "PROSITE patterns"
+   },
+   "locations": [
+    {
+     "start": 251,
+     "end": 265,
+     "level": "STRONG",
+     "alignment": "CrCqyGWqglycdkC",
+     "fragments": [
+      {
+       "start": 251,
+       "end": 265,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 322,
+     "end": 333,
+     "level": "STRONG",
+     "alignment": "CsCpeGYsgpnC",
+     "fragments": [
+      {
+       "start": 322,
+       "end": 333,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 360,
+     "end": 371,
+     "level": "STRONG",
+     "alignment": "CeCspGWtgptC",
+     "fragments": [
+      {
+       "start": 360,
+       "end": 371,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 436,
+     "end": 447,
+     "level": "STRONG",
+     "alignment": "CdClpGWmgqnC",
+     "fragments": [
+      {
+       "start": 436,
+       "end": 447,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 473,
+     "end": 484,
+     "level": "STRONG",
+     "alignment": "CiCppGYagdhC",
+     "fragments": [
+      {
+       "start": 473,
+       "end": 484,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 511,
+     "end": 522,
+     "level": "STRONG",
+     "alignment": "ClCptGFsgnlC",
+     "fragments": [
+      {
+       "start": 511,
+       "end": 522,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 615,
+     "end": 626,
+     "level": "STRONG",
+     "alignment": "CdCnkGFtgtyC",
+     "fragments": [
+      {
+       "start": 615,
+       "end": 626,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 653,
+     "end": 664,
+     "level": "STRONG",
+     "alignment": "CiCsdGWegayC",
+     "fragments": [
+      {
+       "start": 653,
+       "end": 664,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 691,
+     "end": 702,
+     "level": "STRONG",
+     "alignment": "CdCknGWkgktC",
+     "fragments": [
+      {
+       "start": 691,
+       "end": 702,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 729,
+     "end": 740,
+     "level": "STRONG",
+     "alignment": "CmCpgGWegttC",
+     "fragments": [
+      {
+       "start": 729,
+       "end": 740,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 768,
+     "end": 779,
+     "level": "STRONG",
+     "alignment": "CvCkeGWegpiC",
+     "fragments": [
+      {
+       "start": 768,
+       "end": 779,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 806,
+     "end": 817,
+     "level": "STRONG",
+     "alignment": "CeCapGFagpdC",
+     "fragments": [
+      {
+       "start": 806,
+       "end": 817,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  },
+  {
+   "model_accession": "PS01187",
+   "signature": {
+    "accession": "PS01187",
+    "library": "PROSITE patterns"
+   },
+   "locations": [
+    {
+     "start": 374,
+     "end": 398,
+     "level": "STRONG",
+     "alignment": "NiDDCspnnCshggtCqDlvngFkC",
+     "fragments": [
+      {
+       "start": 374,
+       "end": 398,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 412,
+     "end": 436,
+     "level": "STRONG",
+     "alignment": "DaNECeakpCvnaksCkNliasYyC",
+     "fragments": [
+      {
+       "start": 412,
+       "end": 436,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 450,
+     "end": 473,
+     "level": "STRONG",
+     "alignment": "NiNDClgqCqndasCrDlvngYrC",
+     "fragments": [
+      {
+       "start": 450,
+       "end": 473,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 487,
+     "end": 511,
+     "level": "STRONG",
+     "alignment": "DiDECasnpClngghCqNeinrFqC",
+     "fragments": [
+      {
+       "start": 487,
+       "end": 511,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 629,
+     "end": 653,
+     "level": "STRONG",
+     "alignment": "NiNDCesnpCrnggtCiDgvnsYkC",
+     "fragments": [
+      {
+       "start": 629,
+       "end": 653,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 667,
+     "end": 691,
+     "level": "STRONG",
+     "alignment": "NiNDCsqnpChnggtCrDlvndFyC",
+     "fragments": [
+      {
+       "start": 667,
+       "end": 691,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 782,
+     "end": 806,
+     "level": "STRONG",
+     "alignment": "NtNDCsphpCynsgtCvDgdnwYrC",
+     "fragments": [
+      {
+       "start": 782,
+       "end": 806,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 820,
+     "end": 844,
+     "level": "STRONG",
+     "alignment": "NiNECqsspCafgatCvDeingYrC",
+     "fragments": [
+      {
+       "start": 820,
+       "end": 844,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  }
+ ],
+ "8DBACEB581459F7A4059F983F65F1730": [
+  {
+   "model_accession": "PS00964",
+   "signature": {
+    "accession": "PS00964",
+    "library": "PROSITE patterns"
+   },
+   "locations": [
+    {
+     "start": 277,
+     "end": 287,
+     "level": "STRONG",
+     "alignment": "YRMKKKDEGSY",
+     "fragments": [
+      {
+       "start": 277,
+       "end": 287,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  }
+ ],
+ "9284C31A2C98181DBAB8E5EB857E909E": [
+  {
+   "model_accession": "PS01278",
+   "signature": {
+    "accession": "PS01278",
+    "library": "PROSITE patterns"
+   },
+   "locations": [
+    {
+     "start": 226,
+     "end": 246,
+     "level": "STRONG",
+     "alignment": "IsImrGCdnmCTYCvVpftrG",
+     "fragments": [
+      {
+       "start": 226,
+       "end": 246,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  }
+ ],
+ "99D03B567DBCDD7FB0DD21FB40D5D283": [
+  {
+   "model_accession": "PS00107",
+   "signature": {
+    "accession": "PS00107",
+    "library": "PROSITE patterns"
+   },
+   "locations": [
+    {
+     "start": 718,
+     "end": 745,
+     "level": "STRONG",
+     "alignment": "LGSGAFGTVYkGlwipegekvkipVAIK",
+     "fragments": [
+      {
+       "start": 718,
+       "end": 745,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  },
+  {
+   "model_accession": "PS00109",
+   "signature": {
+    "accession": "PS00109",
+    "library": "PROSITE patterns"
+   },
+   "locations": [
+    {
+     "start": 833,
+     "end": 845,
+     "level": "STRONG",
+     "alignment": "LVHrDLAARNVLV",
+     "fragments": [
+      {
+       "start": 833,
+       "end": 845,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  }
+ ],
+ "9F091040FF08DC9AC416E9618B0333E6": [
+  {
+   "model_accession": "PS01278",
+   "signature": {
+    "accession": "PS01278",
+    "library": "PROSITE patterns"
+   },
+   "locations": [
+    {
+     "start": 174,
+     "end": 194,
+     "level": "STRONG",
+     "alignment": "VnViyGCnerCTYCvVpsvrG",
+     "fragments": [
+      {
+       "start": 174,
+       "end": 194,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  }
+ ],
+ "A81FE97993D84B8FF01976C1FCDC40CE": [
+  {
+   "model_accession": "PS01281",
+   "signature": {
+    "accession": "PS01281",
+    "library": "PROSITE patterns"
+   },
+   "locations": [
+    {
+     "start": 346,
+     "end": 369,
+     "level": "STRONG",
+     "alignment": "AGQmTGveGYvESAASGLVAGINA",
+     "fragments": [
+      {
+       "start": 346,
+       "end": 369,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  }
+ ],
+ "BF1AEE51EC60FE4D7D623238885525A2": [
+  {
+   "model_accession": "PS01210",
+   "signature": {
+    "accession": "PS01210",
+    "library": "PROSITE patterns"
+   },
+   "locations": [
+    {
+     "start": 41,
+     "end": 48,
+     "level": "STRONG",
+     "alignment": "FEDVIAEP",
+     "fragments": [
+      {
+       "start": 41,
+       "end": 48,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  }
+ ],
+ "C133DFCE69F606F20865E9008199F852": [
+  {
+   "model_accession": "PS00348",
+   "signature": {
+    "accession": "PS00348",
+    "library": "PROSITE patterns"
+   },
+   "locations": [
+    {
+     "start": 237,
+     "end": 249,
+     "level": "STRONG",
+     "alignment": "MCNSSCMGGMNRR",
+     "fragments": [
+      {
+       "start": 237,
+       "end": 249,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  }
+ ],
+ "C829A904D79573F38AE42A12AB84D19A": [
+  {
+   "model_accession": "PS01285",
+   "signature": {
+    "accession": "PS01285",
+    "library": "PROSITE patterns"
+   },
+   "locations": [
+    {
+     "start": 298,
+     "end": 331,
+     "level": "STRONG",
+     "alignment": "SWasgdssnnhkpreWLeIDlgekkkItgIrTTG",
+     "fragments": [
+      {
+       "start": 298,
+       "end": 331,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  }
+ ],
+ "CD605FFD34020EF48057DDB0A2762612": [
+  {
+   "model_accession": "PS00301",
+   "signature": {
+    "accession": "PS00301",
+    "library": "PROSITE patterns"
+   },
+   "locations": [
+    {
+     "start": 51,
+     "end": 66,
+     "level": "STRONG",
+     "alignment": "DNapeEKaRGITIntS",
+     "fragments": [
+      {
+       "start": 51,
+       "end": 66,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  }
+ ],
+ "D3FF1918D21E36F9FDD97ABDF3652092": [
+  {
+   "model_accession": "PS00178",
+   "signature": {
+    "accession": "PS00178",
+    "library": "PROSITE patterns"
+   },
+   "locations": [
+    {
+     "start": 123,
+     "end": 134,
+     "level": "STRONG",
+     "alignment": "PnvAKpMHVGHL",
+     "fragments": [
+      {
+       "start": 123,
+       "end": 134,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  }
+ ],
+ "D660115260CD44AC16A7F28C9627208C": [
+  {
+   "model_accession": "PS01358",
+   "signature": {
+    "accession": "PS01358",
+    "library": "PROSITE patterns"
+   },
+   "locations": [
+    {
+     "start": 303,
+     "end": 322,
+     "level": "STRONG",
+     "alignment": "WkCtsCnemNpplpshCnrC",
+     "fragments": [
+      {
+       "start": 303,
+       "end": 322,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  }
+ ],
+ "D7AF07C2063E5C78CAFF9BD8FF728E3B": [
+  {
+   "model_accession": "PS00652",
+   "signature": {
+    "accession": "PS00652",
+    "library": "PROSITE patterns"
+   },
+   "locations": [
+    {
+     "start": 35,
+     "end": 69,
+     "level": "STRONG",
+     "alignment": "CtqerhYehlgrCCsrCepgkylsskCtptsDSVC",
+     "fragments": [
+      {
+       "start": 35,
+       "end": 69,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  }
+ ],
+ "DD2023415F9444DE876AEDA6AF37E478": [
+  {
+   "model_accession": "PS00348",
+   "signature": {
+    "accession": "PS00348",
+    "library": "PROSITE patterns"
+   },
+   "locations": [
+    {
+     "start": 257,
+     "end": 269,
+     "level": "STRONG",
+     "alignment": "MCNSSCVGGMNRR",
+     "fragments": [
+      {
+       "start": 257,
+       "end": 269,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  }
+ ],
+ "DE8E35BDD5CA4FB55F9ACFC9425F05E9": [
+  {
+   "model_accession": "PS00018",
+   "signature": {
+    "accession": "PS00018",
+    "library": "PROSITE patterns"
+   },
+   "locations": [
+    {
+     "start": 173,
+     "end": 185,
+     "level": "STRONG",
+     "alignment": "DIDHDGMLDrdEF",
+     "fragments": [
+      {
+       "start": 173,
+       "end": 185,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 236,
+     "end": 248,
+     "level": "STRONG",
+     "alignment": "DKDMDGFVSglEV",
+     "fragments": [
+      {
+       "start": 236,
+       "end": 248,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  }
+ ],
+ "E144A5C53A9A5EA745B9E066433859A1": [
+  {
+   "model_accession": "PS00010",
+   "signature": {
+    "accession": "PS00010",
+    "library": "PROSITE patterns"
+   },
+   "locations": [
+    {
+     "start": 208,
+     "end": 219,
+     "level": "STRONG",
+     "alignment": "ChNtlgsYqClC",
+     "fragments": [
+      {
+       "start": 208,
+       "end": 219,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 288,
+     "end": 299,
+     "level": "STRONG",
+     "alignment": "ClDgldtYtClC",
+     "fragments": [
+      {
+       "start": 288,
+       "end": 299,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 329,
+     "end": 340,
+     "level": "STRONG",
+     "alignment": "CqNtagsFhCvC",
+     "fragments": [
+      {
+       "start": 329,
+       "end": 340,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 367,
+     "end": 378,
+     "level": "STRONG",
+     "alignment": "CiDrvgsFsClC",
+     "fragments": [
+      {
+       "start": 367,
+       "end": 378,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 449,
+     "end": 460,
+     "level": "STRONG",
+     "alignment": "CiNtpgsFnClC",
+     "fragments": [
+      {
+       "start": 449,
+       "end": 460,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 487,
+     "end": 498,
+     "level": "STRONG",
+     "alignment": "ClDllatFhClC",
+     "fragments": [
+      {
+       "start": 487,
+       "end": 498,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 525,
+     "end": 536,
+     "level": "STRONG",
+     "alignment": "ChDllngFqClC",
+     "fragments": [
+      {
+       "start": 525,
+       "end": 536,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 563,
+     "end": 574,
+     "level": "STRONG",
+     "alignment": "CrDqpgaFyCeC",
+     "fragments": [
+      {
+       "start": 563,
+       "end": 574,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 601,
+     "end": 612,
+     "level": "STRONG",
+     "alignment": "ClDlpgaFfClC",
+     "fragments": [
+      {
+       "start": 601,
+       "end": 612,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 779,
+     "end": 790,
+     "level": "STRONG",
+     "alignment": "CvNkpgtFfClC",
+     "fragments": [
+      {
+       "start": 779,
+       "end": 790,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 903,
+     "end": 914,
+     "level": "STRONG",
+     "alignment": "CiDtgssYfCrC",
+     "fragments": [
+      {
+       "start": 903,
+       "end": 914,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  },
+  {
+   "model_accession": "PS00022",
+   "signature": {
+    "accession": "PS00022",
+    "library": "PROSITE patterns"
+   },
+   "locations": [
+    {
+     "start": 48,
+     "end": 59,
+     "level": "STRONG",
+     "alignment": "CqCapGflGEtC",
+     "fragments": [
+      {
+       "start": 48,
+       "end": 59,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 100,
+     "end": 111,
+     "level": "STRONG",
+     "alignment": "CtCpsGftGDrC",
+     "fragments": [
+      {
+       "start": 100,
+       "end": 111,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 140,
+     "end": 151,
+     "level": "STRONG",
+     "alignment": "CsCepGwtGEqC",
+     "fragments": [
+      {
+       "start": 140,
+       "end": 151,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 177,
+     "end": 188,
+     "level": "STRONG",
+     "alignment": "CrCppGfeGHtC",
+     "fragments": [
+      {
+       "start": 177,
+       "end": 188,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 217,
+     "end": 228,
+     "level": "STRONG",
+     "alignment": "ClCpvGqeGPqC",
+     "fragments": [
+      {
+       "start": 217,
+       "end": 228,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 259,
+     "end": 270,
+     "level": "STRONG",
+     "alignment": "ClCppGftGLdC",
+     "fragments": [
+      {
+       "start": 259,
+       "end": 270,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 297,
+     "end": 308,
+     "level": "STRONG",
+     "alignment": "ClCpkTwkGWdC",
+     "fragments": [
+      {
+       "start": 297,
+       "end": 308,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 338,
+     "end": 349,
+     "level": "STRONG",
+     "alignment": "CvCvsGwgGAgC",
+     "fragments": [
+      {
+       "start": 338,
+       "end": 349,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 376,
+     "end": 387,
+     "level": "STRONG",
+     "alignment": "ClCppGrtGLlC",
+     "fragments": [
+      {
+       "start": 376,
+       "end": 387,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 415,
+     "end": 426,
+     "level": "STRONG",
+     "alignment": "CiCqpGysGStC",
+     "fragments": [
+      {
+       "start": 415,
+       "end": 426,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 458,
+     "end": 469,
+     "level": "STRONG",
+     "alignment": "ClClpGytGSrC",
+     "fragments": [
+      {
+       "start": 458,
+       "end": 469,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 496,
+     "end": 507,
+     "level": "STRONG",
+     "alignment": "ClCppGleGRlC",
+     "fragments": [
+      {
+       "start": 496,
+       "end": 507,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 534,
+     "end": 545,
+     "level": "STRONG",
+     "alignment": "ClClpGftGArC",
+     "fragments": [
+      {
+       "start": 534,
+       "end": 545,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 572,
+     "end": 583,
+     "level": "STRONG",
+     "alignment": "CeClpGfeGPhC",
+     "fragments": [
+      {
+       "start": 572,
+       "end": 583,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 610,
+     "end": 621,
+     "level": "STRONG",
+     "alignment": "ClCrpGftGQlC",
+     "fragments": [
+      {
+       "start": 610,
+       "end": 621,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 674,
+     "end": 685,
+     "level": "STRONG",
+     "alignment": "CvCdeGwtGPeC",
+     "fragments": [
+      {
+       "start": 674,
+       "end": 685,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 712,
+     "end": 723,
+     "level": "STRONG",
+     "alignment": "CtCpaGymGLtC",
+     "fragments": [
+      {
+       "start": 712,
+       "end": 723,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 750,
+     "end": 761,
+     "level": "STRONG",
+     "alignment": "CtClpShtGRhC",
+     "fragments": [
+      {
+       "start": 750,
+       "end": 761,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 788,
+     "end": 799,
+     "level": "STRONG",
+     "alignment": "ClCatGfqGLhC",
+     "fragments": [
+      {
+       "start": 788,
+       "end": 799,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 827,
+     "end": 838,
+     "level": "STRONG",
+     "alignment": "ClCspGytGSsC",
+     "fragments": [
+      {
+       "start": 827,
+       "end": 838,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 865,
+     "end": 876,
+     "level": "STRONG",
+     "alignment": "ClClqGwtGAlC",
+     "fragments": [
+      {
+       "start": 865,
+       "end": 876,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 912,
+     "end": 923,
+     "level": "STRONG",
+     "alignment": "CrCppGfqGKlC",
+     "fragments": [
+      {
+       "start": 912,
+       "end": 923,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 950,
+     "end": 961,
+     "level": "STRONG",
+     "alignment": "CqCapGyeGQnC",
+     "fragments": [
+      {
+       "start": 950,
+       "end": 961,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 988,
+     "end": 999,
+     "level": "STRONG",
+     "alignment": "CaCppGfvGLrC",
+     "fragments": [
+      {
+       "start": 988,
+       "end": 999,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 1028,
+     "end": 1039,
+     "level": "STRONG",
+     "alignment": "CqClpGhtGQrC",
+     "fragments": [
+      {
+       "start": 1028,
+       "end": 1039,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 1069,
+     "end": 1080,
+     "level": "STRONG",
+     "alignment": "ChCpkGfeGPtC",
+     "fragments": [
+      {
+       "start": 1069,
+       "end": 1080,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 1110,
+     "end": 1121,
+     "level": "STRONG",
+     "alignment": "CaClsGfgGPdC",
+     "fragments": [
+      {
+       "start": 1110,
+       "end": 1121,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 1155,
+     "end": 1166,
+     "level": "STRONG",
+     "alignment": "CtCppDspGPrC",
+     "fragments": [
+      {
+       "start": 1155,
+       "end": 1166,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  },
+  {
+   "model_accession": "PS01186",
+   "signature": {
+    "accession": "PS01186",
+    "library": "PROSITE patterns"
+   },
+   "locations": [
+    {
+     "start": 48,
+     "end": 59,
+     "level": "STRONG",
+     "alignment": "CqCapGFlgetC",
+     "fragments": [
+      {
+       "start": 48,
+       "end": 59,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 100,
+     "end": 111,
+     "level": "STRONG",
+     "alignment": "CtCpsGFtgdrC",
+     "fragments": [
+      {
+       "start": 100,
+       "end": 111,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 140,
+     "end": 151,
+     "level": "STRONG",
+     "alignment": "CsCepGWtgeqC",
+     "fragments": [
+      {
+       "start": 140,
+       "end": 151,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 177,
+     "end": 188,
+     "level": "STRONG",
+     "alignment": "CrCppGFeghtC",
+     "fragments": [
+      {
+       "start": 177,
+       "end": 188,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 259,
+     "end": 270,
+     "level": "STRONG",
+     "alignment": "ClCppGFtgldC",
+     "fragments": [
+      {
+       "start": 259,
+       "end": 270,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 338,
+     "end": 349,
+     "level": "STRONG",
+     "alignment": "CvCvsGWggagC",
+     "fragments": [
+      {
+       "start": 338,
+       "end": 349,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 415,
+     "end": 426,
+     "level": "STRONG",
+     "alignment": "CiCqpGYsgstC",
+     "fragments": [
+      {
+       "start": 415,
+       "end": 426,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 458,
+     "end": 469,
+     "level": "STRONG",
+     "alignment": "ClClpGYtgsrC",
+     "fragments": [
+      {
+       "start": 458,
+       "end": 469,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 534,
+     "end": 545,
+     "level": "STRONG",
+     "alignment": "ClClpGFtgarC",
+     "fragments": [
+      {
+       "start": 534,
+       "end": 545,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 572,
+     "end": 583,
+     "level": "STRONG",
+     "alignment": "CeClpGFegphC",
+     "fragments": [
+      {
+       "start": 572,
+       "end": 583,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 610,
+     "end": 621,
+     "level": "STRONG",
+     "alignment": "ClCrpGFtgqlC",
+     "fragments": [
+      {
+       "start": 610,
+       "end": 621,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 674,
+     "end": 685,
+     "level": "STRONG",
+     "alignment": "CvCdeGWtgpeC",
+     "fragments": [
+      {
+       "start": 674,
+       "end": 685,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 712,
+     "end": 723,
+     "level": "STRONG",
+     "alignment": "CtCpaGYmgltC",
+     "fragments": [
+      {
+       "start": 712,
+       "end": 723,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 788,
+     "end": 799,
+     "level": "STRONG",
+     "alignment": "ClCatGFqglhC",
+     "fragments": [
+      {
+       "start": 788,
+       "end": 799,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 827,
+     "end": 838,
+     "level": "STRONG",
+     "alignment": "ClCspGYtgssC",
+     "fragments": [
+      {
+       "start": 827,
+       "end": 838,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 865,
+     "end": 876,
+     "level": "STRONG",
+     "alignment": "ClClqGWtgalC",
+     "fragments": [
+      {
+       "start": 865,
+       "end": 876,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 912,
+     "end": 923,
+     "level": "STRONG",
+     "alignment": "CrCppGFqgklC",
+     "fragments": [
+      {
+       "start": 912,
+       "end": 923,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 950,
+     "end": 961,
+     "level": "STRONG",
+     "alignment": "CqCapGYegqnC",
+     "fragments": [
+      {
+       "start": 950,
+       "end": 961,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 988,
+     "end": 999,
+     "level": "STRONG",
+     "alignment": "CaCppGFvglrC",
+     "fragments": [
+      {
+       "start": 988,
+       "end": 999,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 1069,
+     "end": 1080,
+     "level": "STRONG",
+     "alignment": "ChCpkGFegptC",
+     "fragments": [
+      {
+       "start": 1069,
+       "end": 1080,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 1110,
+     "end": 1121,
+     "level": "STRONG",
+     "alignment": "CaClsGFggpdC",
+     "fragments": [
+      {
+       "start": 1110,
+       "end": 1121,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  },
+  {
+   "model_accession": "PS01187",
+   "signature": {
+    "accession": "PS01187",
+    "library": "PROSITE patterns"
+   },
+   "locations": [
+    {
+     "start": 191,
+     "end": 217,
+     "level": "STRONG",
+     "alignment": "DiNECflepgpCpqgtsChNtlgsYqC",
+     "fragments": [
+      {
+       "start": 191,
+       "end": 217,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 273,
+     "end": 297,
+     "level": "STRONG",
+     "alignment": "NpDDCvrhqCqngatClDgldtYtC",
+     "fragments": [
+      {
+       "start": 273,
+       "end": 297,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 311,
+     "end": 338,
+     "level": "STRONG",
+     "alignment": "DiDECeargpprCrnggtCqNtagsFhC",
+     "fragments": [
+      {
+       "start": 311,
+       "end": 338,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 352,
+     "end": 376,
+     "level": "STRONG",
+     "alignment": "NlDDCaaatCapgstCiDrvgsFsC",
+     "fragments": [
+      {
+       "start": 352,
+       "end": 376,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 429,
+     "end": 458,
+     "level": "STRONG",
+     "alignment": "DlDECqmaqqgpspCehggsCiNtpgsFnC",
+     "fragments": [
+      {
+       "start": 429,
+       "end": 458,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 472,
+     "end": 496,
+     "level": "STRONG",
+     "alignment": "DhNEClsqpChpgstClDllatFhC",
+     "fragments": [
+      {
+       "start": 472,
+       "end": 496,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 510,
+     "end": 534,
+     "level": "STRONG",
+     "alignment": "EvNECtsnpClnqaaChDllngFqC",
+     "fragments": [
+      {
+       "start": 510,
+       "end": 534,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 548,
+     "end": 572,
+     "level": "STRONG",
+     "alignment": "DmDECsstpCanggrCrDqpgaFyC",
+     "fragments": [
+      {
+       "start": 548,
+       "end": 572,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 586,
+     "end": 610,
+     "level": "STRONG",
+     "alignment": "EvDEClsdpCpvgasClDlpgaFfC",
+     "fragments": [
+      {
+       "start": 586,
+       "end": 610,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  }
+ ],
+ "E2249E84895920A5D2BAA7C76C2A2E41": [
+  {
+   "model_accession": "PS01159",
+   "signature": {
+    "accession": "PS01159",
+    "library": "PROSITE patterns"
+   },
+   "locations": [
+    {
+     "start": 130,
+     "end": 155,
+     "level": "STRONG",
+     "alignment": "WemtftatgqrYFlnhiekiTTWQDP",
+     "fragments": [
+      {
+       "start": 130,
+       "end": 155,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  }
+ ],
+ "E3A756C09456AABF02D289F081AA1FEB": [
+  {
+   "model_accession": "PS01278",
+   "signature": {
+    "accession": "PS01278",
+    "library": "PROSITE patterns"
+   },
+   "locations": [
+    {
+     "start": 150,
+     "end": 170,
+     "level": "STRONG",
+     "alignment": "LpVmrGCnnhCAFCvVpvtrG",
+     "fragments": [
+      {
+       "start": 150,
+       "end": 170,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  }
+ ],
+ "E3BF58CFA4245D3C4FB974A14D27D975": [
+  {
+   "model_accession": "PS00243",
+   "signature": {
+    "accession": "PS00243",
+    "library": "PROSITE patterns"
+   },
+   "locations": [
+    {
+     "start": 521,
+     "end": 534,
+     "level": "STRONG",
+     "alignment": "CsQrGeClCgqCvC",
+     "fragments": [
+      {
+       "start": 521,
+       "end": 534,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 562,
+     "end": 575,
+     "level": "STRONG",
+     "alignment": "CsGhGqCsCgdClC",
+     "fragments": [
+      {
+       "start": 562,
+       "end": 575,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 601,
+     "end": 614,
+     "level": "STRONG",
+     "alignment": "CsGrGkCeCgsCvC",
+     "fragments": [
+      {
+       "start": 601,
+       "end": 614,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  }
+ ],
+ "E3CA42C1029FAEB031FE9B49E9744670": [
+  {
+   "model_accession": "PS00010",
+   "signature": {
+    "accession": "PS00010",
+    "library": "PROSITE patterns"
+   },
+   "locations": [
+    {
+     "start": 389,
+     "end": 400,
+     "level": "STRONG",
+     "alignment": "CqDlvngFkCvC",
+     "fragments": [
+      {
+       "start": 389,
+       "end": 400,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 427,
+     "end": 438,
+     "level": "STRONG",
+     "alignment": "CkNliasYyCdC",
+     "fragments": [
+      {
+       "start": 427,
+       "end": 438,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 464,
+     "end": 475,
+     "level": "STRONG",
+     "alignment": "CrDlvngYrCiC",
+     "fragments": [
+      {
+       "start": 464,
+       "end": 475,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 502,
+     "end": 513,
+     "level": "STRONG",
+     "alignment": "CqNeinrFqClC",
+     "fragments": [
+      {
+       "start": 502,
+       "end": 513,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 540,
+     "end": 551,
+     "level": "STRONG",
+     "alignment": "CyNrasdYfCkC",
+     "fragments": [
+      {
+       "start": 540,
+       "end": 551,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 644,
+     "end": 655,
+     "level": "STRONG",
+     "alignment": "CiDgvnsYkCiC",
+     "fragments": [
+      {
+       "start": 644,
+       "end": 655,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 682,
+     "end": 693,
+     "level": "STRONG",
+     "alignment": "CrDlvndFyCdC",
+     "fragments": [
+      {
+       "start": 682,
+       "end": 693,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 720,
+     "end": 731,
+     "level": "STRONG",
+     "alignment": "CyDevdtFkCmC",
+     "fragments": [
+      {
+       "start": 720,
+       "end": 731,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 797,
+     "end": 808,
+     "level": "STRONG",
+     "alignment": "CvDgdnwYrCeC",
+     "fragments": [
+      {
+       "start": 797,
+       "end": 808,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 835,
+     "end": 846,
+     "level": "STRONG",
+     "alignment": "CvDeingYqCiC",
+     "fragments": [
+      {
+       "start": 835,
+       "end": 846,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  },
+  {
+   "model_accession": "PS00022",
+   "signature": {
+    "accession": "PS00022",
+    "library": "PROSITE patterns"
+   },
+   "locations": [
+    {
+     "start": 251,
+     "end": 262,
+     "level": "STRONG",
+     "alignment": "CrCqyGwqGLyC",
+     "fragments": [
+      {
+       "start": 251,
+       "end": 262,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 282,
+     "end": 293,
+     "level": "STRONG",
+     "alignment": "ClCetNwgGQlC",
+     "fragments": [
+      {
+       "start": 282,
+       "end": 293,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 322,
+     "end": 333,
+     "level": "STRONG",
+     "alignment": "CsCpeGysGPnC",
+     "fragments": [
+      {
+       "start": 322,
+       "end": 333,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 360,
+     "end": 371,
+     "level": "STRONG",
+     "alignment": "CeCspGwtGPtC",
+     "fragments": [
+      {
+       "start": 360,
+       "end": 371,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 398,
+     "end": 409,
+     "level": "STRONG",
+     "alignment": "CvCppQwtGKtC",
+     "fragments": [
+      {
+       "start": 398,
+       "end": 409,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 436,
+     "end": 447,
+     "level": "STRONG",
+     "alignment": "CdClpGwmGQnC",
+     "fragments": [
+      {
+       "start": 436,
+       "end": 447,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 473,
+     "end": 484,
+     "level": "STRONG",
+     "alignment": "CiCppGyaGDhC",
+     "fragments": [
+      {
+       "start": 473,
+       "end": 484,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 511,
+     "end": 522,
+     "level": "STRONG",
+     "alignment": "ClCptGfsGNlC",
+     "fragments": [
+      {
+       "start": 511,
+       "end": 522,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 549,
+     "end": 560,
+     "level": "STRONG",
+     "alignment": "CkCpeDyeGKnC",
+     "fragments": [
+      {
+       "start": 549,
+       "end": 560,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 615,
+     "end": 626,
+     "level": "STRONG",
+     "alignment": "CdCnkGftGTyC",
+     "fragments": [
+      {
+       "start": 615,
+       "end": 626,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 653,
+     "end": 664,
+     "level": "STRONG",
+     "alignment": "CiCsdGweGAhC",
+     "fragments": [
+      {
+       "start": 653,
+       "end": 664,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 691,
+     "end": 702,
+     "level": "STRONG",
+     "alignment": "CdCknGwkGKtC",
+     "fragments": [
+      {
+       "start": 691,
+       "end": 702,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 729,
+     "end": 740,
+     "level": "STRONG",
+     "alignment": "CmCpgGweGTtC",
+     "fragments": [
+      {
+       "start": 729,
+       "end": 740,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 768,
+     "end": 779,
+     "level": "STRONG",
+     "alignment": "CvCkeGweGPiC",
+     "fragments": [
+      {
+       "start": 768,
+       "end": 779,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 806,
+     "end": 817,
+     "level": "STRONG",
+     "alignment": "CeCapGfaGPdC",
+     "fragments": [
+      {
+       "start": 806,
+       "end": 817,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 844,
+     "end": 855,
+     "level": "STRONG",
+     "alignment": "CiCppGhsGAkC",
+     "fragments": [
+      {
+       "start": 844,
+       "end": 855,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  },
+  {
+   "model_accession": "PS01186",
+   "signature": {
+    "accession": "PS01186",
+    "library": "PROSITE patterns"
+   },
+   "locations": [
+    {
+     "start": 251,
+     "end": 265,
+     "level": "STRONG",
+     "alignment": "CrCqyGWqglycdkC",
+     "fragments": [
+      {
+       "start": 251,
+       "end": 265,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 322,
+     "end": 333,
+     "level": "STRONG",
+     "alignment": "CsCpeGYsgpnC",
+     "fragments": [
+      {
+       "start": 322,
+       "end": 333,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 360,
+     "end": 371,
+     "level": "STRONG",
+     "alignment": "CeCspGWtgptC",
+     "fragments": [
+      {
+       "start": 360,
+       "end": 371,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 436,
+     "end": 447,
+     "level": "STRONG",
+     "alignment": "CdClpGWmgqnC",
+     "fragments": [
+      {
+       "start": 436,
+       "end": 447,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 473,
+     "end": 484,
+     "level": "STRONG",
+     "alignment": "CiCppGYagdhC",
+     "fragments": [
+      {
+       "start": 473,
+       "end": 484,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 511,
+     "end": 522,
+     "level": "STRONG",
+     "alignment": "ClCptGFsgnlC",
+     "fragments": [
+      {
+       "start": 511,
+       "end": 522,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 615,
+     "end": 626,
+     "level": "STRONG",
+     "alignment": "CdCnkGFtgtyC",
+     "fragments": [
+      {
+       "start": 615,
+       "end": 626,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 653,
+     "end": 664,
+     "level": "STRONG",
+     "alignment": "CiCsdGWegahC",
+     "fragments": [
+      {
+       "start": 653,
+       "end": 664,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 691,
+     "end": 702,
+     "level": "STRONG",
+     "alignment": "CdCknGWkgktC",
+     "fragments": [
+      {
+       "start": 691,
+       "end": 702,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 729,
+     "end": 740,
+     "level": "STRONG",
+     "alignment": "CmCpgGWegttC",
+     "fragments": [
+      {
+       "start": 729,
+       "end": 740,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 768,
+     "end": 779,
+     "level": "STRONG",
+     "alignment": "CvCkeGWegpiC",
+     "fragments": [
+      {
+       "start": 768,
+       "end": 779,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 806,
+     "end": 817,
+     "level": "STRONG",
+     "alignment": "CeCapGFagpdC",
+     "fragments": [
+      {
+       "start": 806,
+       "end": 817,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  },
+  {
+   "model_accession": "PS01187",
+   "signature": {
+    "accession": "PS01187",
+    "library": "PROSITE patterns"
+   },
+   "locations": [
+    {
+     "start": 374,
+     "end": 398,
+     "level": "STRONG",
+     "alignment": "NiDDCspnnCshggtCqDlvngFkC",
+     "fragments": [
+      {
+       "start": 374,
+       "end": 398,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 412,
+     "end": 436,
+     "level": "STRONG",
+     "alignment": "DaNECeakpCvnarsCkNliasYyC",
+     "fragments": [
+      {
+       "start": 412,
+       "end": 436,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 450,
+     "end": 473,
+     "level": "STRONG",
+     "alignment": "NiNDClgqCqndasCrDlvngYrC",
+     "fragments": [
+      {
+       "start": 450,
+       "end": 473,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 487,
+     "end": 511,
+     "level": "STRONG",
+     "alignment": "DiDECasnpClngghCqNeinrFqC",
+     "fragments": [
+      {
+       "start": 487,
+       "end": 511,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 629,
+     "end": 653,
+     "level": "STRONG",
+     "alignment": "NiNDCegnpCtnggtCiDgvnsYkC",
+     "fragments": [
+      {
+       "start": 629,
+       "end": 653,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 667,
+     "end": 691,
+     "level": "STRONG",
+     "alignment": "NiNDCsqnpChyggtCrDlvndFyC",
+     "fragments": [
+      {
+       "start": 667,
+       "end": 691,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 782,
+     "end": 806,
+     "level": "STRONG",
+     "alignment": "NtNDCsphpCynsgtCvDgdnwYrC",
+     "fragments": [
+      {
+       "start": 782,
+       "end": 806,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 820,
+     "end": 844,
+     "level": "STRONG",
+     "alignment": "NiNECqsspCafgatCvDeingYqC",
+     "fragments": [
+      {
+       "start": 820,
+       "end": 844,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  }
+ ],
+ "E40F752DEDF675E2F7C99142EBB2607A": [
+  {
+   "model_accession": "PS00518",
+   "signature": {
+    "accession": "PS00518",
+    "library": "PROSITE patterns"
+   },
+   "locations": [
+    {
+     "start": 39,
+     "end": 48,
+     "level": "STRONG",
+     "alignment": "CdHiFCkfCM",
+     "fragments": [
+      {
+       "start": 39,
+       "end": 48,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  }
+ ],
+ "E77F82C0B73547794A175E6003EFB6C1": [
+  {
+   "model_accession": "PS00475",
+   "signature": {
+    "accession": "PS00475",
+    "library": "PROSITE patterns"
+   },
+   "locations": [
+    {
+     "start": 109,
+     "end": 139,
+     "level": "STRONG",
+     "alignment": "KIVLsGtIerpVtVkglkVTkgAraaIeaaG",
+     "fragments": [
+      {
+       "start": 109,
+       "end": 139,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  }
+ ],
+ "ED56C66BBDE5F484A728318575909D57": [
+  {
+   "model_accession": "PS00979",
+   "signature": {
+    "accession": "PS00979",
+    "library": "PROSITE patterns"
+   },
+   "locations": [
+    {
+     "start": 153,
+     "end": 171,
+     "level": "STRONG",
+     "alignment": "VaNLLgLFyIPQVSyASSS",
+     "fragments": [
+      {
+       "start": 153,
+       "end": 171,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  },
+  {
+   "model_accession": "PS00980",
+   "signature": {
+    "accession": "PS00980",
+    "library": "PROSITE patterns"
+   },
+   "locations": [
+    {
+     "start": 561,
+     "end": 585,
+     "level": "STRONG",
+     "alignment": "CCFeCveCpdgeYsdetDasACnkC",
+     "fragments": [
+      {
+       "start": 561,
+       "end": 585,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  },
+  {
+   "model_accession": "PS00981",
+   "signature": {
+    "accession": "PS00981",
+    "library": "PROSITE patterns"
+   },
+   "locations": [
+    {
+     "start": 801,
+     "end": 811,
+     "level": "STRONG",
+     "alignment": "FNEAKfITFSM",
+     "fragments": [
+      {
+       "start": 801,
+       "end": 811,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  }
+ ],
+ "EE9CDDCA84C66D7FB465CC609FD0DCCD": [
+  {
+   "model_accession": "PS00010",
+   "signature": {
+    "accession": "PS00010",
+    "library": "PROSITE patterns"
+   },
+   "locations": [
+    {
+     "start": 563,
+     "end": 574,
+     "level": "STRONG",
+     "alignment": "ClNtlgsYkCsC",
+     "fragments": [
+      {
+       "start": 563,
+       "end": 574,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 718,
+     "end": 729,
+     "level": "STRONG",
+     "alignment": "CvNtfgsYeCqC",
+     "fragments": [
+      {
+       "start": 718,
+       "end": 729,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  },
+  {
+   "model_accession": "PS01186",
+   "signature": {
+    "accession": "PS01186",
+    "library": "PROSITE patterns"
+   },
+   "locations": [
+    {
+     "start": 572,
+     "end": 587,
+     "level": "STRONG",
+     "alignment": "CsCdpGYelapdkrrC",
+     "fragments": [
+      {
+       "start": 572,
+       "end": 587,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 727,
+     "end": 742,
+     "level": "STRONG",
+     "alignment": "CqCrsGFvlhdnkhdC",
+     "fragments": [
+      {
+       "start": 727,
+       "end": 742,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  },
+  {
+   "model_accession": "PS01187",
+   "signature": {
+    "accession": "PS01187",
+    "library": "PROSITE patterns"
+   },
+   "locations": [
+    {
+     "start": 547,
+     "end": 572,
+     "level": "STRONG",
+     "alignment": "EvDECsrpnrggCeqrClNtlgsYkC",
+     "fragments": [
+      {
+       "start": 547,
+       "end": 572,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 703,
+     "end": 727,
+     "level": "STRONG",
+     "alignment": "DkDECskdnggCqqdCvNtfgsYeC",
+     "fragments": [
+      {
+       "start": 703,
+       "end": 727,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  }
+ ],
+ "F0DB1E67B606FB36ED12C81A42533D6A": [
+  {
+   "model_accession": "PS00280",
+   "signature": {
+    "accession": "PS00280",
+    "library": "PROSITE patterns"
+   },
+   "locations": [
+    {
+     "start": 319,
+     "end": 337,
+     "level": "STRONG",
+     "alignment": "FfyGGCggnrnnFdteeyC",
+     "fragments": [
+      {
+       "start": 319,
+       "end": 337,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  },
+  {
+   "model_accession": "PS00319",
+   "signature": {
+    "accession": "PS00319",
+    "library": "PROSITE patterns"
+   },
+   "locations": [
+    {
+     "start": 181,
+     "end": 188,
+     "level": "STRONG",
+     "alignment": "GVEFVCCP",
+     "fragments": [
+      {
+       "start": 181,
+       "end": 188,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  },
+  {
+   "model_accession": "PS00320",
+   "signature": {
+    "accession": "PS00320",
+    "library": "PROSITE patterns"
+   },
+   "locations": [
+    {
+     "start": 756,
+     "end": 763,
+     "level": "STRONG",
+     "alignment": "GYENPTYK",
+     "fragments": [
+      {
+       "start": 756,
+       "end": 763,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  }
+ ],
+ "FDFE55320E02AF4874417E464D822185": [
+  {
+   "model_accession": "PS01353",
+   "signature": {
+    "accession": "PS01353",
+    "library": "PROSITE patterns"
+   },
+   "locations": [
+    {
+     "start": 404,
+     "end": 457,
+     "level": "STRONG",
+     "alignment": "NlvgkSdaavltipacdfqathpvmdlkafpkdnmlwVeWttPresvkkYiLeW",
+     "fragments": [
+      {
+       "start": 404,
+       "end": 457,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  }
+ ]
+}
