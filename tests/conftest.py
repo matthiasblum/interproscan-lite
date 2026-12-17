@@ -15,7 +15,7 @@ def pytest_addoption(parser):
     parser.addoption(
         "--update-expected",
         action="store_true",
-        help="write the matches of the applications to data/expected",
+        help="write the expected results to data/expected",
     )
 
 
