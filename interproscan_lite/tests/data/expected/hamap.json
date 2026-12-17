@@ -1,0 +1,665 @@
+{
+ "04A129E51F351B91B6373645AFDBCC58": [
+  {
+   "model_accession": "MF_00374",
+   "signature": {
+    "accession": "MF_00374",
+    "library": "HAMAP"
+   },
+   "locations": [
+    {
+     "start": 1,
+     "end": 60,
+     "score": 17.21,
+     "alignment": "MKA--KEIRE-MGADEIR--RKIDDSTQEMFNLRFQHATGQLENTARLNKTKKEVARLKTILKEV",
+     "fragments": [
+      {
+       "start": 1,
+       "end": 60,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  }
+ ],
+ "04D4D234159E48BCF74B05FADF6A222D": [
+  {
+   "model_accession": "MF_01612",
+   "signature": {
+    "accession": "MF_01612",
+    "library": "HAMAP"
+   },
+   "locations": [
+    {
+     "start": 5,
+     "end": 359,
+     "score": 54.87,
+     "alignment": "IPEDLMERAYQGKCTKEDALQLLEV---PPFELFRFADELRDLAVGDTVTYVVNRNINFTSRCVGTCGFCAFRTNNG----KVLSIEEIMEKVRDAEKANATEVCIQGGLLPEVGLDFYQGIAEAIKAEFPEMHIHSFSPMEVYHASRISEIPVKEALRRLKRSGLDTMPGTAAEILSDRVRKIICPSKLKTAEWVEVVRQAHAAGIPTTATMMYGHVETREERIDHMLIIRDIQKETGGITEFVPLPFMPYNNPVGEKmIREGRYATPGLEDLKIYAVSRILFHGHVDNIQASWVKLGKKLAQFSLHCGTNDLGGTLMEESISRSAGACHGEMITVDELEWMIHGAGRIPKERTTLYRRVE",
+     "fragments": [
+      {
+       "start": 5,
+       "end": 359,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  }
+ ],
+ "0D59D160D94887A6F7505DB963FB6D30": [
+  {
+   "model_accession": "MF_01612",
+   "signature": {
+    "accession": "MF_01612",
+    "library": "HAMAP"
+   },
+   "locations": [
+    {
+     "start": 1,
+     "end": 359,
+     "score": 54.86,
+     "alignment": "MDPNKFRE---KEISKKEALELFEDN-EIIFELFKFADSLRREEVGDIVTYVVNRNINFTNICVGNCRFCAFRANENDKHAYFLDIDEIAKRAVEAKKFGCTEVCIQGGLHPKIDTYYQAEILKAVHEAtkpYGDIHIHAFSPMEVYFGAENAGLDIKEALKILKENGLNSMPGTAAEILDDDIRAELCPNKIKTKEWIYIIKEAHKLGIPTTATMMYGHIEEYKHWVNHLFIIKEIQEETNGFTEFVPLSFMHKYAPIYKE-GKAKAGATGIEDLKVFAVSRIIFKGLIKNIQASWVKLGKKMVQVALRCGANDVGGTLIEESISRSAGAEHGVYMSVEEIRDMIKRVGLIPKERTTLYKILE",
+     "fragments": [
+      {
+       "start": 1,
+       "end": 359,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  }
+ ],
+ "24F10239B96271062F9631FA00152D1B": [
+  {
+   "model_accession": "MF_00173",
+   "signature": {
+    "accession": "MF_00173",
+    "library": "HAMAP"
+   },
+   "locations": [
+    {
+     "start": 1,
+     "end": 155,
+     "score": 60.48,
+     "alignment": "-MrnstKQEDLVKAFKALLKEEKFSSQSEIVQALQDEGFEnINQSKVSRMLTKFGAVRTRNAKMEMVYCLPAE-LGVP-TTSSPLKNLVLDVDYNDAVIVIHTSPGAAQLIARLLDSLGKSeGILGTIAGDDTIFTTPARGFSVKQLYEAILVLFEQE",
+     "fragments": [
+      {
+       "start": 1,
+       "end": 155,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  }
+ ],
+ "2CA51DEA657FD1ACD23EE3969FE9F5B6": [
+  {
+   "model_accession": "MF_01612",
+   "signature": {
+    "accession": "MF_01612",
+    "library": "HAMAP"
+   },
+   "locations": [
+    {
+     "start": 8,
+     "end": 366,
+     "score": 46.27,
+     "alignment": "LREILDDVLAGHRLTEEEAVRLLATRDRGVWEIAAAANELRERKVGNVVTYVRNQNINVTNLCVNACGFCGFSRKPGDADAFFYGETAVRGKAREARERGVTEVCTVSGLHPEFDVQSYAEIYSWIRDEVPGVHIHASNPMEVAYAARRSGISTREVMELMRGAGLSTLCGTAAEILVDDVRRVICPDKIDTGSWARIIREAHGLGIRSTATIMYGHCESEADRARHLNILREIQDETHGFTEFVPLSFIHKNTPLYR-AGLARAGATGREDLLMFAVARLFLDN-FDHIQASWVKVGTKMAEMALLSGADDLGGTLFEESISREAGARDTDYLDPAEMRRMAEDLGRVLRQRTTTYALLP",
+     "fragments": [
+      {
+       "start": 8,
+       "end": 366,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  }
+ ],
+ "43617C6492F15B692066A7E301101847": [
+  {
+   "model_accession": "MF_01611",
+   "signature": {
+    "accession": "MF_01611",
+    "library": "HAMAP"
+   },
+   "locations": [
+    {
+     "start": 75,
+     "end": 406,
+     "score": 50.88,
+     "alignment": "ITYSKSVFVPLTRLCRDKCHYCTFVTVPGKlrraghGMFMSPDEVLDIARKGAALGCKEALITLGDKPEDRwPEAREWLDAHGYDDTIAYVRAVSIRILeETGLLPHLNPGVMTWTDFQRLKPVAPSMGMMLETTATRlwsePGGPHHGSPDKEPAVRLRVLEDAGRSSVPFTSGILIGIGETYEERAESLFALRRVSRSYHGIQELIIQNFRAKPDTAMRGMPDAELDELVAAVAVARHIMGPSACLQAPPNLVD-AEYERLIGAGIDDWGGVSPLTIDHVNPERPWPQIDELAATSRAAGFELRERLCVYPEFVRrgepWLDPRLRPHVAA",
+     "fragments": [
+      {
+       "start": 75,
+       "end": 406,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  },
+  {
+   "model_accession": "MF_01612",
+   "signature": {
+    "accession": "MF_01612",
+    "library": "HAMAP"
+   },
+   "locations": [
+    {
+     "start": 485,
+     "end": 845,
+     "score": 48.57,
+     "alignment": "VRAALATAADDpTKLTDDEALALLHAEGPALDALCGIADDVRRSVVGDDVTYIVTRNINFTNVCYTGCRFCAFAQRRTDADAYTLSLDQVADRAQQAWEVGAVEVCMQGGIHPDLPGTAYFDIARAVKERVPGMHVHAFSPMEVVNGATRTGLSIREWLTAAKEAGLDSVPGTAAEILDDEVRWILTKGKLPAATWIEVIETAHELGIRSSSTMMYGHVDQPRHWLGHLRTLAGIQRRTGGFTEFVTLPFIHTNAPVYL-AGIARPGPTLRDNRAVTAMARLLLHPHIPNIQTSWVKLGTEGAAEMLRSGANDLGGTLMEETISRMAGSSYGSYKSVKDLIAVADAAGRPAKPRTTLYGPVP",
+     "fragments": [
+      {
+       "start": 485,
+       "end": 845,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  }
+ ],
+ "448225A33DA6F9379C50BF88502DBDD1": [
+  {
+   "model_accession": "MF_01612",
+   "signature": {
+    "accession": "MF_01612",
+    "library": "HAMAP"
+   },
+   "locations": [
+    {
+     "start": 2,
+     "end": 356,
+     "score": 54.17,
+     "alignment": "IPDEIKERAYQGTTTKEDALTLLEI---EPFELFELADQIRAKAVGDNVTYIVNRNINFTDICIGTCGFCAFKDKKG----YLLSIDQIKDKIKEAHVSGATEVCIQGGLLPNVKIDLYIDILKAVKSDYPHIHTHCFSPMEVNHAAKASGLSVEETLKTLKANGLNTMPGTAAEILVDKVRNIICPDKLTRQEWIDTVTLAHKLGIQTTATMMYGHVDTWEDRIEHILTIRRIQKDTGGFSEFVPLSFMPYNNPIGEKmMEEGRFMNTGIDDLKIYAIARILLNTHINNIQTSWVKLGKKLAQMALYCGANDMGGTLMEESISSSAGASSGEAISAEELEWIIRATDRKPVQRDTLYRSIR",
+     "fragments": [
+      {
+       "start": 2,
+       "end": 356,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  }
+ ],
+ "45105391F0F72787DBEB5BA6B8EE3184": [
+  {
+   "model_accession": "MF_01302_B",
+   "signature": {
+    "accession": "MF_01302_B",
+    "library": "HAMAP"
+   },
+   "locations": [
+    {
+     "start": 2,
+     "end": 130,
+     "score": 31.21,
+     "alignment": "SMQDPISDMLTRVRNGQAANKVAVKMPSSKLKVAIAALLKAEGYIVDFAV-EGEAKPELEVTLKYF-QAKPVIEQLKRVSRPGLRVYKKKDELPSVMGGLGIAIVSTSKGLMSDRAARKAGLGGEIICYVA",
+     "fragments": [
+      {
+       "start": 2,
+       "end": 130,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  }
+ ],
+ "4AC814C8ABDEC1EE6B97FE3CC18A3689": [
+  {
+   "model_accession": "MF_01612",
+   "signature": {
+    "accession": "MF_01612",
+    "library": "HAMAP"
+   },
+   "locations": [
+    {
+     "start": 5,
+     "end": 359,
+     "score": 54.33,
+     "alignment": "IPEDLIERAHRGKTTKEDALLLLEV---PPFELFRFADELRDLAAGDTVTYVVNRNINFTSRCTGSCGFCAFRTDDG----KVLSIEEIMEKVREAEKANATEVCIQGGLLPDVGLDFYQGIVEAIKAEFPEMHVHSFSPMEVYHASRISEIPVKESLRRLKRSGLDTMPGTAAEILSDRVRKIICPAKLNTAEWIEVVTQAHAAGIPTTATMMYGHVETPEERINHMLTIREIQKETGGITEFVPLPFMPYNNPVGEKmIKEGRYATPGLEDLKVYAVSRILFHGHVDNIQASWVKLGKKFAQFSLHCGVNDLGGTLMEESISRSAGACHGEMITVDELEWMIHGAGRIPKERTTLYREAH",
+     "fragments": [
+      {
+       "start": 5,
+       "end": 359,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  }
+ ],
+ "4CF6A596879D42C39129301C669E4974": [
+  {
+   "model_accession": "MF_01611",
+   "signature": {
+    "accession": "MF_01611",
+    "library": "HAMAP"
+   },
+   "locations": [
+    {
+     "start": 91,
+     "end": 423,
+     "score": 49.11,
+     "alignment": "ITYSRKVFIPVTHLCRDSCHYCTFVTAPDMlrtqgaGMYLEPNEILNLARRGSELGCKEALFTLGDRPEDRwAQARDWLAERGYDSTLSYLRAMAIRVLeETGLLPHLNPGVMSWSELSRLKPVAPSMGMMLETTSRRlfetKGLAHYGSLDKDPTVRLRVLTDAGRLSIPFTTGLLVGIGETLAERADTLHEIRKSNKEFGHVQEVIVQNFRAKEHTAMAAVPDARIEDYLATVAVARLVLGPAMRIQAPPNLVSREECLALVTAGVDDWGGVSPLTPDHVNPERPWPALHELAAVTAEAGYTLVQRLTAQPKYVQagaaWIDPRVRGHVVA",
+     "fragments": [
+      {
+       "start": 91,
+       "end": 423,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  },
+  {
+   "model_accession": "MF_01612",
+   "signature": {
+    "accession": "MF_01612",
+    "library": "HAMAP"
+   },
+   "locations": [
+    {
+     "start": 503,
+     "end": 862,
+     "score": 50.67,
+     "alignment": "LAALRSAERDPAGCTDDEYLALATADGPALEAVTALADSLRRDVVGDDVTFVVNRNINFTNICYTGCRFCAFAQRKGDTDAYSLSREEVAERAWEAHVQGATEVCMQGGIDPELPVTGYVDLVRAVKTRVPSMHVHAFSPMEIANGVAKSGFSIREWLISLREAGLDTIPGTAAEILDDEVRWVLTKGKLPTSMWIEIVTTAHEVGLRSSSTMMYGHVDGPRHWVAHLQVLRDIQDRTGGFTEFVPLPFVHQNSPLYL-AGAARPGPTHRDNRAVHALARIMLHGRISHIQTSWVKLGVERTQAMLNGGANDLGGTLMEETISRMAGSEYGSAKTVAELIAIAEGIGRTARQRTTTYALRG",
+     "fragments": [
+      {
+       "start": 503,
+       "end": 862,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  }
+ ],
+ "5AEDC69C59082159C383338A6E6B29AC": [
+  {
+   "model_accession": "MF_01612",
+   "signature": {
+    "accession": "MF_01612",
+    "library": "HAMAP"
+   },
+   "locations": [
+    {
+     "start": 6,
+     "end": 390,
+     "score": 51.44,
+     "alignment": "AIAKLEEILTNNGISAQQALALLTTALPlattsdpqeplppLLRALQTASDRLRQQQVGDTVTYVINRNINFTNICEQHCAFCAFRRDATASDAYWLNIETILSKVAEAVAQGATEICMQGGLNPAAKeggssLRYYQFLVREIKTAFPQIHLHAFSPQEIQFIAREDGCSYAQVIAALHEVGVDSMPGTAAEVLVDAVRSKICPEKIRTATWLEIVETAHRLGVWTTSTMLCGHIETPADQMAHLQHLQQLQQKalehdyPARITEFILLPYVGELAPKAMRQWVGHHQPRLLPTLVLTAVARLFLGQWIVNHQPSWVKLGLRGATMALNWGCNDLGGTLMEEHITSVAGAQGGTGVSPEDLVAAIHSLGRTPQQRTTLYNPVG",
+     "fragments": [
+      {
+       "start": 6,
+       "end": 390,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  }
+ ],
+ "5E8F15FC47B9AB884041DED2DAAB1FD3": [
+  {
+   "model_accession": "MF_01612",
+   "signature": {
+    "accession": "MF_01612",
+    "library": "HAMAP"
+   },
+   "locations": [
+    {
+     "start": 5,
+     "end": 359,
+     "score": 54.27,
+     "alignment": "IPEDLIERAYQGKSTKEDGLLLLEV---PPFELFRFADELRSLTAGDTVTYVVNRNINFTSRCVGTCGFCAFRTNDG----KVLSIEEIMEKVREAEKAKATEVCIQGGLLPDVGLDFYQEIAESIKAEFPEMHIHAFSPMEVYHASHISGIKVSEALSKLKRSGLDTMPGTAAEILSDRVRKIICPSKLRTAEWIEVVTQAHAAGIPTTATMMYGHVETPEERIEHILTIREIQKETGGITEFVPLPFMPYNNPVGEKiIREGRYATPGLDDLKIYAISRILLHGHVDNIQASWVKLGKKLSQFALQCGANDLGGTLMEESISRLAGAPNGESISVEELEWMIYGAGRVPKERTTLYKGVR",
+     "fragments": [
+      {
+       "start": 5,
+       "end": 359,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  }
+ ],
+ "98CD69C65ECED953DC9FFCB989F1F424": [
+  {
+   "model_accession": "MF_00446",
+   "signature": {
+    "accession": "MF_00446",
+    "library": "HAMAP"
+   },
+   "locations": [
+    {
+     "start": 1,
+     "end": 120,
+     "score": 71.32,
+     "alignment": "MQRIMLRAKLHRVTVTQADLNYEGSCGIDQDLLDAADMKEFEKIELYNVNNGERFSTYIIKGERGSGEISLNGAAARRAHLGDQLIICTYAPMTDEEIATYKPKVILVNEKNGIKEIKKV-------",
+     "fragments": [
+      {
+       "start": 1,
+       "end": 120,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  }
+ ],
+ "AB3C540CEF51E498F53CF250D2AAA612": [
+  {
+   "model_accession": "MF_01612",
+   "signature": {
+    "accession": "MF_01612",
+    "library": "HAMAP"
+   },
+   "locations": [
+    {
+     "start": 4,
+     "end": 343,
+     "score": 52.88,
+     "alignment": "IRMLM------VMLALDDLLK-------NPYETFRIADELRRELVGDTVTYVVNRNINFTDICINDCKFCSFRNRKK----YLLSLDEIKQKVEEAVEFGCTELCIQGGLLPDADLDFYLSILQAVRDVDKKIHIHAFSPMEVVHAARNSGMTVEEVLKELKKEGLGSMPGTAAEILDDSIRALICPRKLKTAEWVEVIKTAHRVGIPTTATIMYGHIDTWEHRINHLLLIKKIQQETGGITELIPLPFMSKNNELGRYaKG-----SSGFDDLLMIAIARILLYPEIKNIQASWVKMGQKLAQAALHVGANDLGGTLMEENISKSAGATSGEFMHPEELRELIKIAGRVPKQRDTLYNILD",
+     "fragments": [
+      {
+       "start": 4,
+       "end": 343,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  }
+ ],
+ "AC3483AA727CE415BE1D04F6E07731E0": [
+  {
+   "model_accession": "MF_01612",
+   "signature": {
+    "accession": "MF_01612",
+    "library": "HAMAP"
+   },
+   "locations": [
+    {
+     "start": 6,
+     "end": 365,
+     "score": 54.17,
+     "alignment": "RTKKILQKAMDEPITKEEALYLMGVTGRDLQALMIAADMVREAEAGDRITYIENWNINFTNICSGQCGFCAFKRDAADGDSYYLETERILEIAAEAIEKGARELCIQGGLYPGLDTYFYEDLIRAIKSEFPDVHLHSFSPMEVYYGAQNAELTVEEALKILKRAGLGSMPGTAAEILDDDVRAVICPTKLSTGEWVEVIETAHRVGIPTTCTMMYGHIDGPEHRVEHMDILRRIQEKTGGFTEFVPLPFMHPHAPIYRE-GLAMPGATGADDLKVYAISRLMFRGLIENIQASWVKLGFKFAQVALLSGANDIGGTLGEENISKSAGASHGVRTEPEEIIRVVRDIGRIPARRDTLYREIE",
+     "fragments": [
+      {
+       "start": 6,
+       "end": 365,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  }
+ ],
+ "B5BA84349BD3ADFACB3C4217FF6FE5A1": [
+  {
+   "model_accession": "MF_01611",
+   "signature": {
+    "accession": "MF_01611",
+    "library": "HAMAP"
+   },
+   "locations": [
+    {
+     "start": 69,
+     "end": 400,
+     "score": 50.41,
+     "alignment": "ITYSKSVFIPLTRLCRDKCHYCTFVTVPGKlrraghGMFMSPDEVLDIARKGAALGCKEALITLGDKPEDRwPEAREWLDAHGYDDTIAYVRAISIRILeETGLLPHLNPGVMSWTDFQRLKPVAPSMGMMLETTATRlwsePGGPHHGSPDKEPAVRLRVLEDAGRSSVPFTSGILIGIGETYEERAESLFALRKISRAYHGIQELIIQNFRAKPDTAMRGMPDAELDELIATVAVARHIMGPRACLQAPPNLVD-SEYGRLIGAGIDDWGGVSPLTIDHVNPERPWPQIDLLREQSAQAGFELRERLCVYPEFVQrgepWLDPRLLPHVRA",
+     "fragments": [
+      {
+       "start": 69,
+       "end": 400,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  },
+  {
+   "model_accession": "MF_01612",
+   "signature": {
+    "accession": "MF_01612",
+    "library": "HAMAP"
+   },
+   "locations": [
+    {
+     "start": 475,
+     "end": 839,
+     "score": 48.7,
+     "alignment": "IDTDVRQALAtaandPTRLTDAEALALLHADGPALDALTRIADDVRKAAVGDDVTYIVTRNINFTNVCYTGCRFCAFAQRRTDADAYTLSLEQVADRAQQAWDVGAVEVCMQGGIHPDLPGTAYFDIAKAVKERVPGMHVHAFSPMEVVNGATRTGLSIREWLTAAKEAGLDSIPGTAAEILDDEVRWVLTKGKLPTATWIEVITTAHELGIRSSSTMMYGHVDQPRHWLGHFRTLARIQQQTGGFTEFVTLPFIHTNAPVYL-AGIARPGPTTRDNRAVMAMARLLLHPHIPNIQTSWVKLGTEGAAEMLRSGANDLGGTLMEETISRMAGSSYGSYKSVKDLIAVAEAAGRPAKPRTTLYGEVP",
+     "fragments": [
+      {
+       "start": 475,
+       "end": 839,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  }
+ ],
+ "D50400559D434606ADEF3596B7C69598": [
+  {
+   "model_accession": "MF_01611",
+   "signature": {
+    "accession": "MF_01611",
+    "library": "HAMAP"
+   },
+   "locations": [
+    {
+     "start": 92,
+     "end": 424,
+     "score": 51.2,
+     "alignment": "ITYSRKVFIPVTHLCRDNCHYCTFVTVPGKlrargaGLYLEPDEILDIARRGGELGCKEALFTLGDRPEDRwPEAREWLEARGYDSTLSYVRAMAIRVLeETGLLPHLNPGVMSWSEMARLKPVAPSMGMMLETTSRRlfetKGLAHYGSPDKDPAVRLRTLTDAGRLSIPFTTGLLVGIGETPAERADTLHAIRKSHKEFGHVQEVIVQNFRAKEHTAMAAVPDAGIEDYLATVAVARLVLGPGMRIQAPPNLVSRDECRALIAAGVDDWGGVSPLTPDHVNPERPWPALDELAAVTAESGYELVQRLTAQPKYVQagaaWIDPRVSGHVRA",
+     "fragments": [
+      {
+       "start": 92,
+       "end": 424,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  },
+  {
+   "model_accession": "MF_01612",
+   "signature": {
+    "accession": "MF_01612",
+    "library": "HAMAP"
+   },
+   "locations": [
+    {
+     "start": 507,
+     "end": 866,
+     "score": 50.8,
+     "alignment": "LAALRSAERDPAGCTDSEYLSLATADGPALEAVAALADSLRRDTVGDDVTFVVNRNINFTNICYTGCRFCAFAQRKGDADAYSLSTEEVADRAWEAHVAGATEVCMQGGIDPELPVTGYADLVRAVKARVPSMHVHAFSPMEIANGVTKSGLSIREWLISLREAGLDTIPGTAAEILDDEVRWVLTKGKLPTSLWIEIVTTAHEVGLRSSSTMMYGHVDNPRHWVGHLNVLRDIQDRTGGFTEFVPLPFVHQSSPLYL-AGAARPGPTHRDNRAVHALARIMLHGRISQIQTSWVKLGVQRTQVMLNGGANDLGGTLMEETISRMAGSEHGSAKTVAELTAIAEGIGRPARQRTTDYTPLA",
+     "fragments": [
+      {
+       "start": 507,
+       "end": 866,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  }
+ ],
+ "D8F6E1B7E1D94B263FD8E7C9030F0277": [
+  {
+   "model_accession": "MF_01611",
+   "signature": {
+    "accession": "MF_01611",
+    "library": "HAMAP"
+   },
+   "locations": [
+    {
+     "start": 76,
+     "end": 408,
+     "score": 50.93,
+     "alignment": "ITYSRNVFIPLTRLCRDRCHYCTFVTVPGKlraegkGMFLEPDEVLDIARRGAALGCKEALFTLGDRPEDRwPEAAQWLDERGYDSTLDYLRAVSILVLeETGLLPHLNPGVMSWAEIARLKPVAQSMGMMLETTATRlfteKGQCHHGSPDKDPAVRLRAITDAGRLSVPYTTGILVGIGETLTERAESIMAIRKQHKAFGHIQEVIVQNFRAKDDTAMRDAPDAGFDEFRATIAVTRLLLGPDVPVQAPPNLVSQQECLALIEAGIDDWGGVSPVTPDHVNPERPWPNLDTLRELTEASGFTLVERTSAHPKYVRagnpWIDPRIGAHVAA",
+     "fragments": [
+      {
+       "start": 76,
+       "end": 408,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  },
+  {
+   "model_accession": "MF_01612",
+   "signature": {
+    "accession": "MF_01612",
+    "library": "HAMAP"
+   },
+   "locations": [
+    {
+     "start": 496,
+     "end": 855,
+     "score": 49.81,
+     "alignment": "LAALRAAERDPAGLSDDQYLALATADGAELDAVAALADQLRRDTVGDDVTYVVNRNINFTNICYTGCRFCAFAQRKGDADAFTLSTEEVADRAWEAYVDGATEVCMQGGIDPDLPVTGYADLVRAVKRRVPSMHVHAFSPMEIVNGASRGGESIADWLTALKEAGLDTIPGTAAEILDDEVRWVLTKGKLPSSAWIEVITTAHRVGLRSSSTMMYGHVDNPSHWVGHLRVLRGIQDETGGFTEFVLLPFVHQSAPLYL-AGAARPGPTIRDNRAAHALARIMLHGRIDNIQTSWVKLGIAGTRVMLQGGANDLGGTLMEETISRMAGSQHGSAKTVAELAEIAEGIGRPVRERTTVYGRVD",
+     "fragments": [
+      {
+       "start": 496,
+       "end": 855,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  }
+ ],
+ "D955B3C9C0A37AF3DAAAE5167BF1F231": [
+  {
+   "model_accession": "MF_01612",
+   "signature": {
+    "accession": "MF_01612",
+    "library": "HAMAP"
+   },
+   "locations": [
+    {
+     "start": 10,
+     "end": 367,
+     "score": 53.23,
+     "alignment": "VDELV-NMAVAGGIDEGTALDALQ--GKlDPYKVMRAAHEARLKIVGEHVTFVVNRNINFTNVCINRCRFCAFRRDPDDPDAYRMTPEEVGERAAEARDAGATEVCLQGGLHPEATFEYYLEMLDEIKSQAPDIHVHGYSPMEVKYCAKLAGEDIEDVLRELKRAGLDSMPGTAAEIFSPEVRKRLCPDKLEADEWEHIIRIAHELGIPTTCTMMYGHIDSPRDWIDHMKRLRGIQEDTGGFTEFVPLSFVHSNAPIYRRGG-ARPGVSGMTDVLVHAVARLYFGPLIPNIQASWVKLGVKLAQMTLHAGANDLGGTLMEENISREAGATEGEQLEPEEIVEIIREAGFTPVQRTTLYEPVK",
+     "fragments": [
+      {
+       "start": 10,
+       "end": 367,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  }
+ ],
+ "E77F82C0B73547794A175E6003EFB6C1": [
+  {
+   "model_accession": "MF_01341",
+   "signature": {
+    "accession": "MF_01341",
+    "library": "HAMAP"
+   },
+   "locations": [
+    {
+     "start": 3,
+     "end": 144,
+     "score": 18.73,
+     "alignment": "LNTLSPAAGSKSAAKRVGRGIGSGTGKTCGRGHKGQKSRSGGGVRIG-FEGGQMPLKIRLPKFGFTS--RKamVS-AEVRISELAKV-------NGDVVDLSTLKDANLVTRNIqFAKIVLSGTIERP-VTVKGLKVTKGARAAIEAAGGKIE-E",
+     "fragments": [
+      {
+       "start": 3,
+       "end": 144,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  }
+ ],
+ "EF950D012453182DAA885CCE5F857F69": [
+  {
+   "model_accession": "MF_01611",
+   "signature": {
+    "accession": "MF_01611",
+    "library": "HAMAP"
+   },
+   "locations": [
+    {
+     "start": 84,
+     "end": 416,
+     "score": 51.16,
+     "alignment": "ISYSRKVFIPVTRLCRDNCHYCTFVTVPGKlraqgsSTYMEPDEILDVARRGAEFGCKEALFTLGDRPEARwRQAREWLGERGYDSTLSYVRAMAIRVLeQTGLLPHLNPGVMSWSEMSRLKPVAPSMGMMLETTSRRlfetKGLAHYGSPDKDPAVRLRVLTDAGRLSIPFTTGLLVGIGETLSERADTLHAIRKSHKEFGHIQEVIVQNFRAKEHTAMAAFPDAGIEDYLATVAVARLVLGPGMRIQAPPNLVSGDECRALVGAGVDDWGGVSPLTPDHVNPERPWPALDELAAVTAEAGYDMVQRLTAQPKYVQagaaWIDPRVRGHVVA",
+     "fragments": [
+      {
+       "start": 84,
+       "end": 416,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  },
+  {
+   "model_accession": "MF_01612",
+   "signature": {
+    "accession": "MF_01612",
+    "library": "HAMAP"
+   },
+   "locations": [
+    {
+     "start": 496,
+     "end": 855,
+     "score": 51.12,
+     "alignment": "LAALRSAERAPAGCTDGEYLALATADGPALEAVAALADSLRRDVVGDEVTFVVNRNINFTNICYTGCRFCAFAQRKGDADAYSLSVGEVADRAWEAHVAGATEVCMQGGIDPELPVTGYADLVRAVKARVPSMHVHAFSPMEIANGVTKSGLSIREWLIGLREAGLDTIPGTAAEILDDEVRWVLTKGKLPTSLWIEIVTTAHEVGLRSSSTMMYGHVDSPRHWVAHLNVLRDIQDRTGGFTEFVPLPFVHQNSPLYL-AGAARPGPSHRDNRAVHALARIMLHGRISHIQTSWVKLGVRRTQVMLEGGANDLGGTLMEETISRMAGSEHGSAKTVAELVAIAEGIGRPARQRTTTYALLA",
+     "fragments": [
+      {
+       "start": 496,
+       "end": 855,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  }
+ ]
+}
