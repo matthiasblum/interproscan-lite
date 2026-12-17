@@ -14,7 +14,6 @@ from concurrent.futures import ThreadPoolExecutor
 from http.client import HTTPException, HTTPMessage
 from pathlib import Path
 from urllib.error import URLError
-from urllib.parse import urljoin
 from urllib.request import Request, urlopen
 
 from pyhmmer.hmmer import hmmpress
@@ -30,7 +29,13 @@ from .errors import DataError
 
 
 logger = logging.getLogger(__name__)
-URL = "https://g-a8b222.dd271.03c0.data.globus.org/pub/software/unix/iprscan/6/6.0"
+# Servers with the same files, in DIRECTORY
+SERVERS = (
+    "https://g-a8b222.dd271.03c0.data.globus.org",
+    "https://ftp.ebi.ac.uk",
+    "http://ftp.ebi.ac.uk",
+)
+DIRECTORY = "pub/software/unix/iprscan/6/6.0"
 PAINT_URL = "https://data.pantherdb.org/ftp/downloads/paint"
 ATTEMPTS = 10
 CONNECTIONS = 8
@@ -56,10 +61,18 @@ def download(
             f"InterPro {interpro} is not available (choose from: {', '.join(versions)})"
         )
 
+    server = None
+
+    def install(databases: list[tuple[str, str]], press_hmms: bool):
+        nonlocal server
+        if server is None:  # only if something has to be downloaded
+            server = _select_server(f"interpro/interpro-{interpro}.tar.gz")
+        _install(server, root, databases, quiet, press_hmms)
+
     if not all(
         (root / "interpro" / interpro / name).is_file() for name in INTERPRO_FILES
     ):
-        _install(root, [("interpro", interpro)], quiet, False)
+        install([("interpro", interpro)], False)
 
     data = DataDir.open(root, interpro)
     for app in applications:
@@ -70,9 +83,8 @@ def download(
         if data.missing_files(app)
     ]
     if missing:
-        _install(
-            root, list(dict.fromkeys(missing)), quiet, press
-        )  # some applications share an archive
+        # some applications share an archive
+        install(list(dict.fromkeys(missing)), press)
 
     for app in applications:
         files = data.app_files(app)  # check that nothing is missing
@@ -85,14 +97,70 @@ def download(
     logger.info("InterPro %s: ready", interpro)
 
 
+def _url(server: str, path: str) -> str:
+    return f"{server}/{DIRECTORY}/{path}"
+
+
 def _get_interpro_versions() -> list[str]:
-    _, data = _request("versions.json")
+    _, data = _request(_url(SERVERS[0], "versions.json"))
     _versions = json.loads(data)["interpro"]
     return sorted([str(v) for v in _versions], key=version_key)
 
 
+def measure_speeds(
+    path: str | None = None, seconds: float = 10.0
+) -> dict[str, float | None]:
+    """Download speed of each server, in MB/s, or None if the download failed.
+    Reads `path` (default: the archive of the latest InterPro release)
+    without saving it, for at most `seconds` per server, with one connection.
+    """
+    if path is None:
+        path = f"interpro/interpro-{_get_interpro_versions()[-1]}.tar.gz"
+
+    speeds = {}
+    for server in SERVERS:
+        start = time.perf_counter()
+        size = 0
+        try:
+            with urlopen(_url(server, path), timeout=60) as response:
+                connected = time.perf_counter() - start
+                while chunk := response.read(65536):
+                    size += len(chunk)
+                    if time.perf_counter() - start >= seconds:
+                        break
+        except (OSError, HTTPException) as exc:  # OSError: also URLError, timeouts
+            logger.warning("%s: %s", server, exc)
+            speeds[server] = None
+            continue
+
+        elapsed = time.perf_counter() - start
+        speeds[server] = size / elapsed / 1e6
+        logger.info(
+            "%s: %.1f MB/s (%.1f MB in %.1f s, connected after %.1f s)",
+            server,
+            speeds[server],
+            size / 1e6,
+            elapsed,
+            connected,
+        )
+
+    return speeds
+
+
+def _select_server(path: str) -> str:
+    """Server from which `path` downloads the fastest"""
+    logger.info("Measuring the download speed of each server")
+    speeds = {s: v for s, v in measure_speeds(path).items() if v is not None}
+    if not speeds:
+        logger.warning("no download speed measured: using %s", SERVERS[0])
+        return SERVERS[0]
+
+    server = max(speeds, key=speeds.get)
+    logger.info("Downloading from %s", server)
+    return server
+
+
 def _request(url: str, **options) -> tuple[HTTPMessage, bytes]:
-    url = urljoin(f"{URL}/", url)
     for attempt in range(ATTEMPTS):
         time.sleep(attempt)
         try:
@@ -119,12 +187,18 @@ def _request(url: str, **options) -> tuple[HTTPMessage, bytes]:
     raise DataError(f"could not download {url}: {error}")
 
 
-def _install(root: Path, databases: list[tuple[str, str]], quiet: bool, press: bool):
+def _install(
+    server: str,
+    root: Path,
+    databases: list[tuple[str, str]],
+    quiet: bool,
+    press: bool,
+):
     root.mkdir(parents=True, exist_ok=True)
     paths = [f"{name}/{name}-{version}.tar.gz" for name, version in databases]
     sizes = []
     for path in paths:
-        headers, _ = _request(path, method="HEAD")
+        headers, _ = _request(_url(server, path), method="HEAD")
         sizes.append(int(headers["Content-Length"]))
 
     logger.info(
@@ -172,7 +246,7 @@ def _install(root: Path, databases: list[tuple[str, str]], quiet: bool, press: b
             ):
                 downloaded.set_postfix_str(f"{name} {version}")
                 archive = Path(tmp, f"{name}.tar.gz")
-                _download(path, size, archive, downloaded)
+                _download(_url(server, path), size, archive, downloaded)
                 futures.append(extractor.submit(extract, name, version, archive))
             for future in futures:
                 future.result()
@@ -219,15 +293,15 @@ def _used_members(tar: tarfile.TarFile, name: str) -> Iterator[tarfile.TarInfo]:
             yield member
 
 
-def _download(url_path: str, size: int, output: Path, progress: tqdm):
+def _download(url: str, size: int, output: Path, progress: tqdm):
     """Download a file in parts, with several connections, and check it."""
-    _, data = _request(f"{url_path}.md5")
+    _, data = _request(f"{url}.md5")
     md5 = data.split()[0].decode()
     output.touch()
 
     def fetch_part(start: int) -> int:
         end = min(start + PART_SIZE, size) - 1  # never go past the end of the file
-        _, data = _request(url_path, headers={"Range": f"bytes={start}-{end}"})
+        _, data = _request(url, headers={"Range": f"bytes={start}-{end}"})
 
         with output.open("r+b") as fh:
             fh.seek(start)
@@ -239,7 +313,7 @@ def _download(url_path: str, size: int, output: Path, progress: tqdm):
 
     with output.open("rb") as fh:
         if hashlib.file_digest(fh, "md5").hexdigest() != md5:
-            raise DataError(f"{url_path}: wrong MD5 checksum, try again")
+            raise DataError(f"{url}: wrong MD5 checksum, try again")
 
 
 def _download_paint(directory: Path):
