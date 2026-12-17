@@ -159,6 +159,20 @@ def _cigar(alignment: str) -> str:
     return "".join(cigar)
 
 
+def _write_sfld(match: Match) -> dict:
+    data = _write_default(match)
+    for location, loc in zip(data["locations"], match.locations):
+        location["sites"] = [
+            {
+                "description": site.description,
+                "numLocations": len(site.locations),
+                "siteLocations": [{"start": s.start, "end": s.end, "residue": s.residue} for s in site.locations],
+            }
+            for site in loc.sites
+        ]
+    return data
+
+
 _WRITERS = {
     "cath-gene3d": _write_default,
     "cdd": _write_cdd,
@@ -170,6 +184,7 @@ _WRITERS = {
     "prints": _write_prints,
     "prosite patterns": _write_pftools,
     "prosite profiles": _write_pftools,
+    "sfld": _write_sfld,
 }
 
 
@@ -226,7 +241,7 @@ def write_json(
         # Proteins are written one at a time
         separator = "\n"
         for protein in proteins:
-            text = json.dumps(protein_to_dict(protein), indent=2)
+            text = json.dumps(_protein_to_dict(protein), indent=2)
             fh.write(separator + "    " + text.replace("\n", "\n    "))
             separator = ",\n"
 
@@ -241,13 +256,13 @@ def write_jsonl(
             obj = {
                 "interproscan-lite-version": software_version,
                 "interpro-version": interpro_version,
-                "results": [protein_to_dict(protein)],
+                "results": [_protein_to_dict(protein)],
             }
             fh.write(json.dumps(obj, separators=(",", ":")))
             fh.write("\n")
 
 
-def protein_to_dict(protein: Protein) -> dict:
+def _protein_to_dict(protein: Protein) -> dict:
     return {
         "xref": [
             {"name": f"{seq_id} {description}".strip(), "id": seq_id}

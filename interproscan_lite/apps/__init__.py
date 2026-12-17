@@ -9,12 +9,14 @@ from .pfam import Pfam
 from .pirsf import PIRSF
 from .prints import PRINTS
 from .prosite import PROSITEPatterns, PROSITEProfiles
+from .sfld import SFLD
 
 
 APPLICATIONS: dict[str, type[Application]] = {
     normalize(app.name): app 
     for app in (CATHGene3D, CDD, HAMAP, NCBIfam, PANTHER, Pfam,
-                PIRSF, PRINTS, PROSITEPatterns, PROSITEProfiles)
+                PIRSF, PRINTS, PROSITEPatterns, PROSITEProfiles,
+                SFLD,)
 }  # fmt: skip
 
 
