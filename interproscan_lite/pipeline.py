@@ -16,7 +16,7 @@ from .xrefs import XRefs
 logger = logging.getLogger(__name__)
 
 
-def search(
+def scan(
     fasta: Path,
     datadir: Path,
     applications: list[type[Application]],

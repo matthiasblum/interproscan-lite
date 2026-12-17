@@ -8,7 +8,7 @@ from .apps import APPLICATIONS, Application, resolve_applications
 from .download import download
 from .errors import DataError, FastaError
 from .output import FORMATS
-from .pipeline import search
+from .pipeline import scan
 from .versions import get_versions
 
 
@@ -64,7 +64,7 @@ def _log(level: int):
 
 @click.group(context_settings={"help_option_names": ["-h", "--help"]})
 def cli():
-    """InterProScan-lite"""
+    """InterProScan-lite: find families, domains and sites in protein sequences"""
 
 
 @cli.command("download")
@@ -91,11 +91,12 @@ def cli():
     help="Press HMM files (as hmmpress does), for faster searches. The text files are kept.",
 )
 def download_command(datadir: Path, interpro: str, quiet: bool, press: bool):
+    """Download the data of InterPro and its member databases"""
     _log(logging.WARNING if quiet else logging.INFO)
     download(datadir, interpro, quiet, press)
 
 
-@cli.command("search")
+@cli.command("scan")
 @click.option(
     "-i",
     "--input",
@@ -147,7 +148,7 @@ def download_command(datadir: Path, interpro: str, quiet: bool, press: bool):
     help="Output prefix or directory.",
 )
 @click.option("-q", "--quiet", is_flag=True, help="Set quiet mode.")
-def search_command(
+def scan_command(
     input: Path,
     datadir: Path,
     applications: list[type[Application]],
@@ -157,8 +158,9 @@ def search_command(
     cpus: int,
     quiet: bool,
 ):
+    """Scan protein sequences against InterPro member databases"""
     _log(logging.WARNING if quiet else logging.INFO)
-    search(input, datadir, applications, formats, output, interpro, cpus, quiet)
+    scan(input, datadir, applications, formats, output, interpro, cpus, quiet)
 
 
 @cli.command("version")
@@ -168,7 +170,7 @@ def search_command(
     help="Also print the versions of the packages used by applications.",
 )
 def version_command(full: bool):
-    """Print the version of InterProScan-lite."""
+    """Print the version of InterProScan-lite"""
     versions = get_versions(full)
     width = max(map(len, versions))
     for name, version in versions.items():
