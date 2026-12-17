@@ -117,14 +117,15 @@ def _to_matches(
                 match = matches[pssm_id] = Match(
                     accession, Signature(accession, library)
                 )
-                match.locations.append(
-                    Location.continuous(
-                        int(start),
-                        int(end),
-                        evalue=float(evalue),
-                        score=float(bitscore),
-                    )
+
+            match.locations.append(
+                Location.continuous(
+                    int(start),
+                    int(end),
+                    evalue=float(evalue),
+                    score=float(bitscore),
                 )
+            )
 
     # (PSSM-ID, site title) -> residues, e.g. "D54"
     residues = {}
@@ -135,7 +136,7 @@ def _to_matches(
 
     for (pssm_id, title), pssm_residues in residues.items():
         locations = []
-        for r in pssm_residues:
+        for r in sorted(pssm_residues, key=lambda r: int(r[1:])):
             residue = r[0]
             position = int(r[1:])
             locations.append(SiteLocation(residue, position, position))
