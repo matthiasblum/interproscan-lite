@@ -1,0 +1,1011 @@
+{
+ "04D4D234159E48BCF74B05FADF6A222D": [
+  {
+   "model_accession": "PTHR43076",
+   "signature": {
+    "accession": "PTHR43076",
+    "library": "PANTHER"
+   },
+   "evalue": 1.748e-138,
+   "score": 473.1,
+   "locations": [
+    {
+     "start": 3,
+     "end": 359,
+     "hmm_start": 11,
+     "hmm_end": 373,
+     "hmm_length": 376,
+     "hmm_bounds": "..",
+     "envelope_start": 1,
+     "envelope_end": 362,
+     "evalue": 1.962e-138,
+     "score": 473.0,
+     "fragments": [
+      {
+       "start": 3,
+       "end": 359,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ],
+   "tree_node": {
+    "id": "AN38",
+    "subfamily": "PTHR43076:SF1",
+    "graft_point": "PTN001122187",
+    "protein_class": "PC00220",
+    "go_terms": [
+     "GO:0044689"
+    ],
+    "paint_release": "2026-08-28"
+   }
+  }
+ ],
+ "0D59D160D94887A6F7505DB963FB6D30": [
+  {
+   "model_accession": "PTHR43076",
+   "signature": {
+    "accession": "PTHR43076",
+    "library": "PANTHER"
+   },
+   "evalue": 4.984e-143,
+   "score": 488.1,
+   "locations": [
+    {
+     "start": 7,
+     "end": 358,
+     "hmm_start": 23,
+     "hmm_end": 372,
+     "hmm_length": 376,
+     "hmm_bounds": "..",
+     "envelope_start": 3,
+     "envelope_end": 359,
+     "evalue": 5.986e-143,
+     "score": 487.8,
+     "fragments": [
+      {
+       "start": 7,
+       "end": 358,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ],
+   "tree_node": {
+    "id": "AN39",
+    "subfamily": "PTHR43076:SF1",
+    "graft_point": "PTN001122190",
+    "protein_class": "PC00220",
+    "go_terms": [
+     "GO:0044689"
+    ],
+    "paint_release": "2026-08-28"
+   }
+  }
+ ],
+ "24F10239B96271062F9631FA00152D1B": [
+  {
+   "model_accession": "PTHR34471",
+   "signature": {
+    "accession": "PTHR34471",
+    "library": "PANTHER"
+   },
+   "evalue": 5.393e-49,
+   "score": 177.4,
+   "locations": [
+    {
+     "start": 5,
+     "end": 153,
+     "hmm_start": 2,
+     "hmm_end": 151,
+     "hmm_length": 152,
+     "hmm_bounds": "..",
+     "envelope_start": 1,
+     "envelope_end": 154,
+     "evalue": 5.865e-49,
+     "score": 177.3,
+     "fragments": [
+      {
+       "start": 5,
+       "end": 153,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ],
+   "tree_node": {
+    "id": "AN31",
+    "subfamily": "PTHR34471:SF1",
+    "graft_point": "PTN002157643",
+    "protein_class": "PC00246",
+    "go_terms": [
+     "GO:0000987",
+     "GO:0005667"
+    ],
+    "paint_release": "2026-08-28"
+   }
+  }
+ ],
+ "2CA51DEA657FD1ACD23EE3969FE9F5B6": [
+  {
+   "model_accession": "PTHR43076",
+   "signature": {
+    "accession": "PTHR43076",
+    "library": "PANTHER"
+   },
+   "evalue": 1.688e-135,
+   "score": 463.3,
+   "locations": [
+    {
+     "start": 6,
+     "end": 365,
+     "hmm_start": 12,
+     "hmm_end": 372,
+     "hmm_length": 376,
+     "hmm_bounds": "..",
+     "envelope_start": 2,
+     "envelope_end": 367,
+     "evalue": 2.049e-135,
+     "score": 463.0,
+     "fragments": [
+      {
+       "start": 6,
+       "end": 365,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ],
+   "tree_node": {
+    "id": "AN33",
+    "subfamily": "PTHR43076:SF1",
+    "graft_point": "PTN001292108",
+    "protein_class": "PC00220",
+    "go_terms": [
+     "GO:0044689"
+    ],
+    "paint_release": "2026-08-28"
+   }
+  }
+ ],
+ "2F8E1D27BE307460D55F75625F16041E": [
+  {
+   "model_accession": "PTHR43076",
+   "signature": {
+    "accession": "PTHR43076",
+    "library": "PANTHER"
+   },
+   "evalue": 1.487e-120,
+   "score": 414.1,
+   "locations": [
+    {
+     "start": 4,
+     "end": 362,
+     "hmm_start": 11,
+     "hmm_end": 374,
+     "hmm_length": 376,
+     "hmm_bounds": "..",
+     "envelope_start": 1,
+     "envelope_end": 364,
+     "evalue": 1.745e-120,
+     "score": 413.9,
+     "fragments": [
+      {
+       "start": 4,
+       "end": 362,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ],
+   "tree_node": {
+    "id": "AN61",
+    "subfamily": "PTHR43076:SF1",
+    "graft_point": "PTN002453921",
+    "protein_class": "PC00220",
+    "go_terms": [
+     "GO:0044689"
+    ],
+    "paint_release": "2026-08-28"
+   }
+  }
+ ],
+ "43617C6492F15B692066A7E301101847": [
+  {
+   "model_accession": "PTHR43076",
+   "signature": {
+    "accession": "PTHR43076",
+    "library": "PANTHER"
+   },
+   "evalue": 1.413e-208,
+   "score": 703.8,
+   "locations": [
+    {
+     "start": 482,
+     "end": 847,
+     "hmm_start": 10,
+     "hmm_end": 375,
+     "hmm_length": 376,
+     "hmm_bounds": "..",
+     "envelope_start": 431,
+     "envelope_end": 848,
+     "evalue": 1.717e-161,
+     "score": 548.8,
+     "fragments": [
+      {
+       "start": 482,
+       "end": 847,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ],
+   "tree_node": {
+    "id": "AN9",
+    "subfamily": "PTHR43076:SF1",
+    "graft_point": "PTN002453912",
+    "protein_class": "PC00220",
+    "go_terms": [
+     "GO:0044689"
+    ],
+    "paint_release": "2026-08-28"
+   }
+  }
+ ],
+ "448225A33DA6F9379C50BF88502DBDD1": [
+  {
+   "model_accession": "PTHR43076",
+   "signature": {
+    "accession": "PTHR43076",
+    "library": "PANTHER"
+   },
+   "evalue": 2.253e-138,
+   "score": 472.8,
+   "locations": [
+    {
+     "start": 5,
+     "end": 354,
+     "hmm_start": 16,
+     "hmm_end": 371,
+     "hmm_length": 376,
+     "hmm_bounds": "..",
+     "envelope_start": 1,
+     "envelope_end": 356,
+     "evalue": 2.479e-138,
+     "score": 472.6,
+     "fragments": [
+      {
+       "start": 5,
+       "end": 354,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ],
+   "tree_node": {
+    "id": "AN36",
+    "subfamily": "PTHR43076:SF1",
+    "graft_point": "PTN002534442",
+    "protein_class": "PC00220",
+    "go_terms": [
+     "GO:0044689"
+    ],
+    "paint_release": "2026-08-28"
+   }
+  }
+ ],
+ "45105391F0F72787DBEB5BA6B8EE3184": [
+  {
+   "model_accession": "PTHR11758",
+   "signature": {
+    "accession": "PTHR11758",
+    "library": "PANTHER"
+   },
+   "evalue": 7.835e-17,
+   "score": 73.11,
+   "locations": [
+    {
+     "start": 1,
+     "end": 129,
+     "hmm_start": 1,
+     "hmm_end": 129,
+     "hmm_length": 129,
+     "hmm_bounds": "[]",
+     "envelope_start": 1,
+     "envelope_end": 129,
+     "evalue": 8.965e-17,
+     "score": 72.92,
+     "fragments": [
+      {
+       "start": 1,
+       "end": 129,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ],
+   "tree_node": {
+    "paint_release": "2026-08-28"
+   }
+  }
+ ],
+ "4AC814C8ABDEC1EE6B97FE3CC18A3689": [
+  {
+   "model_accession": "PTHR43076",
+   "signature": {
+    "accession": "PTHR43076",
+    "library": "PANTHER"
+   },
+   "evalue": 2.602e-139,
+   "score": 475.9,
+   "locations": [
+    {
+     "start": 3,
+     "end": 359,
+     "hmm_start": 11,
+     "hmm_end": 373,
+     "hmm_length": 376,
+     "hmm_bounds": "..",
+     "envelope_start": 1,
+     "envelope_end": 362,
+     "evalue": 2.932e-139,
+     "score": 475.7,
+     "fragments": [
+      {
+       "start": 3,
+       "end": 359,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ],
+   "tree_node": {
+    "id": "AN38",
+    "subfamily": "PTHR43076:SF1",
+    "graft_point": "PTN001122187",
+    "protein_class": "PC00220",
+    "go_terms": [
+     "GO:0044689"
+    ],
+    "paint_release": "2026-08-28"
+   }
+  }
+ ],
+ "4CF6A596879D42C39129301C669E4974": [
+  {
+   "model_accession": "PTHR43076",
+   "signature": {
+    "accession": "PTHR43076",
+    "library": "PANTHER"
+   },
+   "evalue": 1.042e-206,
+   "score": 697.7,
+   "locations": [
+    {
+     "start": 498,
+     "end": 859,
+     "hmm_start": 9,
+     "hmm_end": 370,
+     "hmm_length": 376,
+     "hmm_bounds": "..",
+     "envelope_start": 440,
+     "envelope_end": 862,
+     "evalue": 2.048e-158,
+     "score": 538.7,
+     "fragments": [
+      {
+       "start": 498,
+       "end": 859,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ],
+   "tree_node": {
+    "id": "AN10",
+    "subfamily": "PTHR43076:SF1",
+    "graft_point": "PTN002453913",
+    "protein_class": "PC00220",
+    "go_terms": [
+     "GO:0044689"
+    ],
+    "paint_release": "2026-08-28"
+   }
+  }
+ ],
+ "5AEDC69C59082159C383338A6E6B29AC": [
+  {
+   "model_accession": "PTHR43076",
+   "signature": {
+    "accession": "PTHR43076",
+    "library": "PANTHER"
+   },
+   "evalue": 1.473e-122,
+   "score": 420.7,
+   "locations": [
+    {
+     "start": 19,
+     "end": 390,
+     "hmm_start": 27,
+     "hmm_end": 373,
+     "hmm_length": 376,
+     "hmm_bounds": "..",
+     "envelope_start": 5,
+     "envelope_end": 393,
+     "evalue": 1.754e-122,
+     "score": 420.5,
+     "fragments": [
+      {
+       "start": 19,
+       "end": 390,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ],
+   "tree_node": {
+    "id": "AN2",
+    "subfamily": "PTHR43076:SF1",
+    "graft_point": "PTN002453916",
+    "protein_class": "PC00220",
+    "go_terms": [
+     "GO:0044689"
+    ],
+    "paint_release": "2026-08-28"
+   }
+  }
+ ],
+ "5E8F15FC47B9AB884041DED2DAAB1FD3": [
+  {
+   "model_accession": "PTHR43076",
+   "signature": {
+    "accession": "PTHR43076",
+    "library": "PANTHER"
+   },
+   "evalue": 2.372e-136,
+   "score": 466.1,
+   "locations": [
+    {
+     "start": 5,
+     "end": 359,
+     "hmm_start": 13,
+     "hmm_end": 373,
+     "hmm_length": 376,
+     "hmm_bounds": "..",
+     "envelope_start": 1,
+     "envelope_end": 362,
+     "evalue": 2.705e-136,
+     "score": 465.9,
+     "fragments": [
+      {
+       "start": 5,
+       "end": 359,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ],
+   "tree_node": {
+    "id": "AN38",
+    "subfamily": "PTHR43076:SF1",
+    "graft_point": "PTN001122187",
+    "protein_class": "PC00220",
+    "go_terms": [
+     "GO:0044689"
+    ],
+    "paint_release": "2026-08-28"
+   }
+  }
+ ],
+ "98CD69C65ECED953DC9FFCB989F1F424": [
+  {
+   "model_accession": "PTHR21012",
+   "signature": {
+    "accession": "PTHR21012",
+    "library": "PANTHER"
+   },
+   "evalue": 2.471e-49,
+   "score": 177.8,
+   "locations": [
+    {
+     "start": 1,
+     "end": 118,
+     "hmm_start": 1,
+     "hmm_end": 118,
+     "hmm_length": 126,
+     "hmm_bounds": "[.",
+     "envelope_start": 1,
+     "envelope_end": 120,
+     "evalue": 2.695e-49,
+     "score": 177.7,
+     "fragments": [
+      {
+       "start": 1,
+       "end": 118,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ],
+   "tree_node": {
+    "id": "AN25",
+    "subfamily": "PTHR21012:SF0",
+    "graft_point": "PTN000470413",
+    "protein_class": "PC00089",
+    "go_terms": [
+     "GO:0004068",
+     "GO:0005829",
+     "GO:0006523",
+     "GO:0015940"
+    ],
+    "paint_release": "2026-08-28"
+   }
+  }
+ ],
+ "AB3C540CEF51E498F53CF250D2AAA612": [
+  {
+   "model_accession": "PTHR43076",
+   "signature": {
+    "accession": "PTHR43076",
+    "library": "PANTHER"
+   },
+   "evalue": 3.066e-136,
+   "score": 465.7,
+   "locations": [
+    {
+     "start": 20,
+     "end": 342,
+     "hmm_start": 43,
+     "hmm_end": 372,
+     "hmm_length": 376,
+     "hmm_bounds": "..",
+     "envelope_start": 9,
+     "envelope_end": 343,
+     "evalue": 3.621e-136,
+     "score": 465.5,
+     "fragments": [
+      {
+       "start": 20,
+       "end": 342,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ],
+   "tree_node": {
+    "id": "AN35",
+    "subfamily": "PTHR43076:SF1",
+    "graft_point": "PTN001122185",
+    "protein_class": "PC00220",
+    "go_terms": [
+     "GO:0044689"
+    ],
+    "paint_release": "2026-08-28"
+   }
+  }
+ ],
+ "AC3483AA727CE415BE1D04F6E07731E0": [
+  {
+   "model_accession": "PTHR43076",
+   "signature": {
+    "accession": "PTHR43076",
+    "library": "PANTHER"
+   },
+   "evalue": 4.965e-138,
+   "score": 471.6,
+   "locations": [
+    {
+     "start": 5,
+     "end": 365,
+     "hmm_start": 12,
+     "hmm_end": 373,
+     "hmm_length": 376,
+     "hmm_bounds": "..",
+     "envelope_start": 2,
+     "envelope_end": 367,
+     "evalue": 5.98e-138,
+     "score": 471.4,
+     "fragments": [
+      {
+       "start": 5,
+       "end": 365,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ],
+   "tree_node": {
+    "id": "AN35",
+    "subfamily": "PTHR43076:SF1",
+    "graft_point": "PTN001122185",
+    "protein_class": "PC00220",
+    "go_terms": [
+     "GO:0044689"
+    ],
+    "paint_release": "2026-08-28"
+   }
+  }
+ ],
+ "B5BA84349BD3ADFACB3C4217FF6FE5A1": [
+  {
+   "model_accession": "PTHR43076",
+   "signature": {
+    "accession": "PTHR43076",
+    "library": "PANTHER"
+   },
+   "evalue": 4.722e-207,
+   "score": 698.8,
+   "locations": [
+    {
+     "start": 476,
+     "end": 841,
+     "hmm_start": 10,
+     "hmm_end": 375,
+     "hmm_length": 376,
+     "hmm_bounds": "..",
+     "envelope_start": 419,
+     "envelope_end": 842,
+     "evalue": 1.958e-160,
+     "score": 545.4,
+     "fragments": [
+      {
+       "start": 476,
+       "end": 841,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ],
+   "tree_node": {
+    "id": "AN9",
+    "subfamily": "PTHR43076:SF1",
+    "graft_point": "PTN002453912",
+    "protein_class": "PC00220",
+    "go_terms": [
+     "GO:0044689"
+    ],
+    "paint_release": "2026-08-28"
+   }
+  }
+ ],
+ "BF1AEE51EC60FE4D7D623238885525A2": [
+  {
+   "model_accession": "PTHR10844",
+   "signature": {
+    "accession": "PTHR10844",
+    "library": "PANTHER"
+   },
+   "evalue": 7.663e-72,
+   "score": 252.3,
+   "locations": [
+    {
+     "start": 5,
+     "end": 150,
+     "hmm_start": 28,
+     "hmm_end": 172,
+     "hmm_length": 173,
+     "hmm_bounds": "..",
+     "envelope_start": 1,
+     "envelope_end": 151,
+     "evalue": 8.343e-72,
+     "score": 252.2,
+     "fragments": [
+      {
+       "start": 5,
+       "end": 150,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ],
+   "tree_node": {
+    "id": "AN145",
+    "subfamily": "PTHR10844:SF16",
+    "graft_point": "PTN000090189",
+    "protein_class": "PC00226",
+    "go_terms": [
+     "GO:0005886",
+     "GO:0005901",
+     "GO:0005925",
+     "GO:0030154",
+     "GO:0042383",
+     "GO:0042391",
+     "GO:0044325",
+     "GO:0051480",
+     "GO:0060090",
+     "GO:0070836"
+    ],
+    "paint_release": "2026-08-28"
+   }
+  }
+ ],
+ "C133DFCE69F606F20865E9008199F852": [
+  {
+   "model_accession": "PTHR11447",
+   "signature": {
+    "accession": "PTHR11447",
+    "library": "PANTHER"
+   },
+   "evalue": 4.405e-136,
+   "score": 466.4,
+   "locations": [
+    {
+     "start": 3,
+     "end": 369,
+     "hmm_start": 3,
+     "hmm_end": 376,
+     "hmm_length": 478,
+     "hmm_bounds": "..",
+     "envelope_start": 1,
+     "envelope_end": 388,
+     "evalue": 5.232e-136,
+     "score": 466.2,
+     "fragments": [
+      {
+       "start": 3,
+       "end": 369,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ],
+   "tree_node": {
+    "id": "AN14",
+    "subfamily": "PTHR11447:SF6",
+    "graft_point": "PTN002606378",
+    "protein_class": "PC00253",
+    "go_terms": [
+     "GO:0000785",
+     "GO:0000978",
+     "GO:0000981",
+     "GO:0005634",
+     "GO:0042771",
+     "GO:0042981",
+     "GO:0045944",
+     "GO:1990841"
+    ],
+    "paint_release": "2026-08-28"
+   }
+  }
+ ],
+ "D50400559D434606ADEF3596B7C69598": [
+  {
+   "model_accession": "PTHR43076",
+   "signature": {
+    "accession": "PTHR43076",
+    "library": "PANTHER"
+   },
+   "evalue": 3.101e-207,
+   "score": 699.4,
+   "locations": [
+    {
+     "start": 503,
+     "end": 865,
+     "hmm_start": 10,
+     "hmm_end": 372,
+     "hmm_length": 376,
+     "hmm_bounds": "..",
+     "envelope_start": 442,
+     "envelope_end": 867,
+     "evalue": 1.109e-158,
+     "score": 539.6,
+     "fragments": [
+      {
+       "start": 503,
+       "end": 865,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ],
+   "tree_node": {
+    "id": "AN10",
+    "subfamily": "PTHR43076:SF1",
+    "graft_point": "PTN002453913",
+    "protein_class": "PC00220",
+    "go_terms": [
+     "GO:0044689"
+    ],
+    "paint_release": "2026-08-28"
+   }
+  }
+ ],
+ "D8F6E1B7E1D94B263FD8E7C9030F0277": [
+  {
+   "model_accession": "PTHR43076",
+   "signature": {
+    "accession": "PTHR43076",
+    "library": "PANTHER"
+   },
+   "evalue": 1.449e-203,
+   "score": 687.3,
+   "locations": [
+    {
+     "start": 492,
+     "end": 854,
+     "hmm_start": 10,
+     "hmm_end": 372,
+     "hmm_length": 376,
+     "hmm_bounds": "..",
+     "envelope_start": 427,
+     "envelope_end": 857,
+     "evalue": 7.74e-153,
+     "score": 520.4,
+     "fragments": [
+      {
+       "start": 492,
+       "end": 854,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ],
+   "tree_node": {
+    "id": "AN10",
+    "subfamily": "PTHR43076:SF1",
+    "graft_point": "PTN002453913",
+    "protein_class": "PC00220",
+    "go_terms": [
+     "GO:0044689"
+    ],
+    "paint_release": "2026-08-28"
+   }
+  }
+ ],
+ "D955B3C9C0A37AF3DAAAE5167BF1F231": [
+  {
+   "model_accession": "PTHR43076",
+   "signature": {
+    "accession": "PTHR43076",
+    "library": "PANTHER"
+   },
+   "evalue": 1.102e-145,
+   "score": 496.8,
+   "locations": [
+    {
+     "start": 9,
+     "end": 367,
+     "hmm_start": 13,
+     "hmm_end": 373,
+     "hmm_length": 376,
+     "hmm_bounds": "..",
+     "envelope_start": 1,
+     "envelope_end": 369,
+     "evalue": 1.196e-145,
+     "score": 496.7,
+     "fragments": [
+      {
+       "start": 9,
+       "end": 367,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ],
+   "tree_node": {
+    "id": "AN6",
+    "subfamily": "PTHR43076:SF1",
+    "graft_point": "PTN001122181",
+    "protein_class": "PC00220",
+    "go_terms": [
+     "GO:0044689"
+    ],
+    "paint_release": "2026-08-28"
+   }
+  }
+ ],
+ "DD2023415F9444DE876AEDA6AF37E478": [
+  {
+   "model_accession": "PTHR11447",
+   "signature": {
+    "accession": "PTHR11447",
+    "library": "PANTHER"
+   },
+   "evalue": 1.507e-231,
+   "score": 781.2,
+   "locations": [
+    {
+     "start": 3,
+     "end": 598,
+     "hmm_start": 8,
+     "hmm_end": 478,
+     "hmm_length": 478,
+     "hmm_bounds": ".]",
+     "envelope_start": 1,
+     "envelope_end": 598,
+     "evalue": 1.699e-231,
+     "score": 781.0,
+     "fragments": [
+      {
+       "start": 3,
+       "end": 598,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ],
+   "tree_node": {
+    "id": "AN62",
+    "subfamily": "PTHR11447:SF21",
+    "graft_point": "PTN000154827",
+    "protein_class": "PC00253",
+    "go_terms": [
+     "GO:0000785",
+     "GO:0000978",
+     "GO:0000981",
+     "GO:0005634",
+     "GO:0042771",
+     "GO:0042981",
+     "GO:0045944",
+     "GO:1990841"
+    ],
+    "paint_release": "2026-08-28"
+   }
+  }
+ ],
+ "EF950D012453182DAA885CCE5F857F69": [
+  {
+   "model_accession": "PTHR43076",
+   "signature": {
+    "accession": "PTHR43076",
+    "library": "PANTHER"
+   },
+   "evalue": 2.018e-206,
+   "score": 696.7,
+   "locations": [
+    {
+     "start": 492,
+     "end": 854,
+     "hmm_start": 10,
+     "hmm_end": 372,
+     "hmm_length": 376,
+     "hmm_bounds": "..",
+     "envelope_start": 433,
+     "envelope_end": 856,
+     "evalue": 1.268e-158,
+     "score": 539.4,
+     "fragments": [
+      {
+       "start": 492,
+       "end": 854,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ],
+   "tree_node": {
+    "id": "AN10",
+    "subfamily": "PTHR43076:SF1",
+    "graft_point": "PTN002453913",
+    "protein_class": "PC00220",
+    "go_terms": [
+     "GO:0044689"
+    ],
+    "paint_release": "2026-08-28"
+   }
+  }
+ ]
+}
