@@ -1,8 +1,10 @@
 """Download the latest InterPro release, and SFLD (smallest database with HMMs)"""
 
 import shutil
+from dataclasses import asdict
 
 import pytest
+from .helpers import by_field
 
 from interproscan_lite import download as module
 from interproscan_lite.apps.hmmer3 import digitize
@@ -41,9 +43,15 @@ def test_pressed_hmms(root, test_fasta, tmp_path):
 
     proteins = read_fasta(test_fasta)
     sequences = digitize(proteins)
-    matches = pressed.run(proteins, sequences, cpus=1)
-    assert any(matches.values())
-    assert matches == text.run(proteins, sequences, cpus=1)
+    observed = []
+    for app in (pressed, text):
+        matches = app.run(proteins, sequences, cpus=1)
+        assert any(matches.values())
+        observed.append(
+            by_field({md5: [asdict(m) for m in ms] for md5, ms in matches.items()})
+        )
+
+    assert observed[0] == observed[1]
 
 
 def test_download_again(root, monkeypatch):

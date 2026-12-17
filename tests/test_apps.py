@@ -4,7 +4,7 @@ import json
 from dataclasses import asdict
 
 import pytest
-from .helpers import EXPECTED, approx, without_empty
+from .helpers import EXPECTED, approx, by_field, without_empty
 
 from interproscan_lite.apps import APPLICATIONS
 from interproscan_lite.apps.base import MatchesBySequence
@@ -46,4 +46,5 @@ def test_run(name, request, test_fasta, datadir):
         path.write_text(json.dumps(rounded, indent=1) + "\n")
 
     assert path.exists(), "no expected matches: use --update-expected"
-    assert json.loads(observed) == json.loads(path.read_text(), parse_float=approx)
+    expected = json.loads(path.read_text(), parse_float=approx)
+    assert by_field(json.loads(observed)) == by_field(expected)

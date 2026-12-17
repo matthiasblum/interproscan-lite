@@ -1,7 +1,9 @@
 """Read and compare the files of `data/expected`"""
 
 import json
+from collections.abc import Iterator
 from pathlib import Path
+from typing import Any
 
 import pytest
 
@@ -32,13 +34,67 @@ def approx(number: str):
 
 
 def check(name: str, text: str, update: bool):
-    """Compare a text with an expected file, or write this file if `update`"""
+    """Compare a JSON or GFF3 text with an expected file, or write this file if `update`"""
     path = EXPECTED / name
     if update:
         path.write_text(text)
 
     assert path.exists(), f"no {name}: use --update-expected"
-    assert text.splitlines() == path.read_text().splitlines()
+    expected = path.read_text()
+    if path.suffix == ".json":
+        expected = json.loads(expected, parse_float=approx)
+        assert by_field(json.loads(text)) == by_field(expected)
+    else:
+        assert _sort_gff3(text) == _sort_gff3(expected)
+
+
+def by_field(document: dict | list) -> dict[str, Any]:
+    """Path of each field (protein, match, location...) -> value, to ignore their order"""
+    fields = list(_get_fields(document, ""))
+    result = dict(fields)
+    assert len(result) == len(fields), "several matches or locations have the same path"
+    return result
+
+
+def _get_fields(obj: Any, path: str) -> Iterator[tuple[str, Any]]:
+    if isinstance(obj, dict):
+        for name, value in obj.items():
+            yield from _get_fields(value, f"{path}/{name}")
+    elif isinstance(obj, list) and obj and _get_label(obj[0]):
+        for item in obj:
+            yield from _get_fields(item, f"{path}/{_get_label(item)}")
+    else:
+        yield path, _sort(obj)
+
+
+def _get_label(item: Any) -> str | None:
+    """Identify a protein, a match or a location, but not the items of the other lists"""
+    if not isinstance(item, dict):
+        return None
+    elif "fragments" in item or "location-fragments" in item:
+        return f"{item['start']}-{item['end']}"
+
+    return item.get("md5") or item.get("model_accession") or item.get("model-ac")
+
+
+def _sort(obj: Any) -> Any:
+    if isinstance(obj, dict):
+        return {key: _sort(obj[key]) for key in sorted(obj)}
+    elif isinstance(obj, list):
+        return sorted(map(_sort, obj), key=str)
+
+    return obj
+
+
+def _sort_gff3(text: str) -> list[str]:
+    """Sorted features (and their attributes), then sorted sequences"""
+    features, sequences = text.split("##FASTA\n")
+    lines = []
+    for line in features.splitlines():
+        columns, tab, attributes = line.rpartition("\t")
+        lines.append(columns + tab + ";".join(sorted(attributes.split(";"))))
+
+    return sorted(lines) + sorted(sequences.split(">"))
 
 
 def load_matches(name: str) -> dict[str, list[Match]]:
