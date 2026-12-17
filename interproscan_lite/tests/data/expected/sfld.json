@@ -1,0 +1,4508 @@
+{
+ "04D4D234159E48BCF74B05FADF6A222D": [
+  {
+   "model_accession": "SFLDF00342",
+   "signature": {
+    "accession": "SFLDF00342",
+    "library": "SFLD"
+   },
+   "evalue": 3.451e-111,
+   "score": 365.8,
+   "locations": [
+    {
+     "start": 10,
+     "end": 360,
+     "hmm_start": 7,
+     "hmm_end": 355,
+     "hmm_length": 358,
+     "hmm_bounds": "..",
+     "envelope_start": 4,
+     "envelope_end": 362,
+     "evalue": 4.431e-111,
+     "score": 365.4,
+     "fragments": [
+      {
+       "start": 10,
+       "end": 360,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "sites": [
+      {
+       "description": "Binds [4Fe-4S]-AdoMet cluster",
+       "locations": [
+        {
+         "residue": "C",
+         "start": 64,
+         "end": 64
+        },
+        {
+         "residue": "C",
+         "start": 68,
+         "end": 68
+        },
+        {
+         "residue": "C",
+         "start": 71,
+         "end": 71
+        }
+       ]
+      }
+     ],
+     "representative": false
+    }
+   ]
+  },
+  {
+   "model_accession": "SFLDF00343",
+   "signature": {
+    "accession": "SFLDF00343",
+    "library": "SFLD"
+   },
+   "evalue": 1.917e-111,
+   "score": 366.7,
+   "locations": [
+    {
+     "start": 10,
+     "end": 359,
+     "hmm_start": 11,
+     "hmm_end": 361,
+     "hmm_length": 364,
+     "hmm_bounds": "..",
+     "envelope_start": 1,
+     "envelope_end": 362,
+     "evalue": 2.116e-111,
+     "score": 366.6,
+     "fragments": [
+      {
+       "start": 10,
+       "end": 359,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "sites": [
+      {
+       "description": "Binds [4Fe-4S]-AdoMet cluster",
+       "locations": [
+        {
+         "residue": "C",
+         "start": 64,
+         "end": 64
+        },
+        {
+         "residue": "C",
+         "start": 68,
+         "end": 68
+        },
+        {
+         "residue": "C",
+         "start": 71,
+         "end": 71
+        }
+       ]
+      }
+     ],
+     "representative": false
+    }
+   ]
+  },
+  {
+   "model_accession": "SFLDS00029",
+   "signature": {
+    "accession": "SFLDS00029",
+    "library": "SFLD"
+   },
+   "evalue": 3.451e-111,
+   "score": 365.8,
+   "locations": [
+    {
+     "start": 10,
+     "end": 360,
+     "hmm_start": 7,
+     "hmm_end": 355,
+     "hmm_length": 358,
+     "hmm_bounds": "..",
+     "envelope_start": 4,
+     "envelope_end": 362,
+     "evalue": 4.431e-111,
+     "score": 365.4,
+     "fragments": [
+      {
+       "start": 10,
+       "end": 360,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  },
+  {
+   "model_accession": "SFLDG01064",
+   "signature": {
+    "accession": "SFLDG01064",
+    "library": "SFLD"
+   },
+   "evalue": 3.451e-111,
+   "score": 365.8,
+   "locations": [
+    {
+     "start": 10,
+     "end": 360,
+     "hmm_start": 7,
+     "hmm_end": 355,
+     "hmm_length": 358,
+     "hmm_bounds": "..",
+     "envelope_start": 4,
+     "envelope_end": 362,
+     "evalue": 4.431e-111,
+     "score": 365.4,
+     "fragments": [
+      {
+       "start": 10,
+       "end": 360,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  },
+  {
+   "model_accession": "SFLDG01389",
+   "signature": {
+    "accession": "SFLDG01389",
+    "library": "SFLD"
+   },
+   "evalue": 3.451e-111,
+   "score": 365.8,
+   "locations": [
+    {
+     "start": 10,
+     "end": 360,
+     "hmm_start": 7,
+     "hmm_end": 355,
+     "hmm_length": 358,
+     "hmm_bounds": "..",
+     "envelope_start": 4,
+     "envelope_end": 362,
+     "evalue": 4.431e-111,
+     "score": 365.4,
+     "fragments": [
+      {
+       "start": 10,
+       "end": 360,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  }
+ ],
+ "0D59D160D94887A6F7505DB963FB6D30": [
+  {
+   "model_accession": "SFLDF00342",
+   "signature": {
+    "accession": "SFLDF00342",
+    "library": "SFLD"
+   },
+   "evalue": 4.151e-114,
+   "score": 375.4,
+   "locations": [
+    {
+     "start": 7,
+     "end": 359,
+     "hmm_start": 12,
+     "hmm_end": 354,
+     "hmm_length": 358,
+     "hmm_bounds": "..",
+     "envelope_start": 3,
+     "envelope_end": 359,
+     "evalue": 5.096e-114,
+     "score": 375.1,
+     "fragments": [
+      {
+       "start": 7,
+       "end": 359,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "sites": [
+      {
+       "description": "Binds [4Fe-4S]-AdoMet cluster",
+       "locations": [
+        {
+         "residue": "C",
+         "start": 59,
+         "end": 59
+        },
+        {
+         "residue": "C",
+         "start": 63,
+         "end": 63
+        },
+        {
+         "residue": "C",
+         "start": 66,
+         "end": 66
+        }
+       ]
+      }
+     ],
+     "representative": false
+    }
+   ]
+  },
+  {
+   "model_accession": "SFLDF00343",
+   "signature": {
+    "accession": "SFLDF00343",
+    "library": "SFLD"
+   },
+   "evalue": 7.807e-115,
+   "score": 377.9,
+   "locations": [
+    {
+     "start": 7,
+     "end": 358,
+     "hmm_start": 16,
+     "hmm_end": 360,
+     "hmm_length": 364,
+     "hmm_bounds": "..",
+     "envelope_start": 3,
+     "envelope_end": 359,
+     "evalue": 9.188e-115,
+     "score": 377.7,
+     "fragments": [
+      {
+       "start": 7,
+       "end": 358,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "sites": [
+      {
+       "description": "Binds [4Fe-4S]-AdoMet cluster",
+       "locations": [
+        {
+         "residue": "C",
+         "start": 59,
+         "end": 59
+        },
+        {
+         "residue": "C",
+         "start": 63,
+         "end": 63
+        },
+        {
+         "residue": "C",
+         "start": 66,
+         "end": 66
+        }
+       ]
+      }
+     ],
+     "representative": false
+    }
+   ]
+  },
+  {
+   "model_accession": "SFLDS00029",
+   "signature": {
+    "accession": "SFLDS00029",
+    "library": "SFLD"
+   },
+   "evalue": 4.151e-114,
+   "score": 375.4,
+   "locations": [
+    {
+     "start": 7,
+     "end": 359,
+     "hmm_start": 12,
+     "hmm_end": 354,
+     "hmm_length": 358,
+     "hmm_bounds": "..",
+     "envelope_start": 3,
+     "envelope_end": 359,
+     "evalue": 5.096e-114,
+     "score": 375.1,
+     "fragments": [
+      {
+       "start": 7,
+       "end": 359,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  },
+  {
+   "model_accession": "SFLDG01064",
+   "signature": {
+    "accession": "SFLDG01064",
+    "library": "SFLD"
+   },
+   "evalue": 4.151e-114,
+   "score": 375.4,
+   "locations": [
+    {
+     "start": 7,
+     "end": 359,
+     "hmm_start": 12,
+     "hmm_end": 354,
+     "hmm_length": 358,
+     "hmm_bounds": "..",
+     "envelope_start": 3,
+     "envelope_end": 359,
+     "evalue": 5.096e-114,
+     "score": 375.1,
+     "fragments": [
+      {
+       "start": 7,
+       "end": 359,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  },
+  {
+   "model_accession": "SFLDG01389",
+   "signature": {
+    "accession": "SFLDG01389",
+    "library": "SFLD"
+   },
+   "evalue": 4.151e-114,
+   "score": 375.4,
+   "locations": [
+    {
+     "start": 7,
+     "end": 359,
+     "hmm_start": 12,
+     "hmm_end": 354,
+     "hmm_length": 358,
+     "hmm_bounds": "..",
+     "envelope_start": 3,
+     "envelope_end": 359,
+     "evalue": 5.096e-114,
+     "score": 375.1,
+     "fragments": [
+      {
+       "start": 7,
+       "end": 359,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  }
+ ],
+ "2C904DF8CE4B5A46F6734734D0C669C9": [
+  {
+   "model_accession": "SFLDF00464",
+   "signature": {
+    "accession": "SFLDF00464",
+    "library": "SFLD"
+   },
+   "evalue": 9.644e-247,
+   "score": 814.3,
+   "locations": [
+    {
+     "start": 93,
+     "end": 686,
+     "hmm_start": 4,
+     "hmm_end": 603,
+     "hmm_length": 603,
+     "hmm_bounds": ".]",
+     "envelope_start": 90,
+     "envelope_end": 686,
+     "evalue": 1.169e-246,
+     "score": 814.0,
+     "fragments": [
+      {
+       "start": 93,
+       "end": 686,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  }
+ ],
+ "2CA51DEA657FD1ACD23EE3969FE9F5B6": [
+  {
+   "model_accession": "SFLDF00343",
+   "signature": {
+    "accession": "SFLDF00343",
+    "library": "SFLD"
+   },
+   "evalue": 2.211e-112,
+   "score": 369.8,
+   "locations": [
+    {
+     "start": 8,
+     "end": 363,
+     "hmm_start": 7,
+     "hmm_end": 358,
+     "hmm_length": 364,
+     "hmm_bounds": "..",
+     "envelope_start": 3,
+     "envelope_end": 366,
+     "evalue": 2.718e-112,
+     "score": 369.5,
+     "fragments": [
+      {
+       "start": 8,
+       "end": 363,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "sites": [
+      {
+       "description": "Binds [4Fe-4S]-AdoMet cluster",
+       "locations": [
+        {
+         "residue": "C",
+         "start": 70,
+         "end": 70
+        },
+        {
+         "residue": "C",
+         "start": 74,
+         "end": 74
+        },
+        {
+         "residue": "C",
+         "start": 77,
+         "end": 77
+        }
+       ]
+      }
+     ],
+     "representative": false
+    }
+   ]
+  },
+  {
+   "model_accession": "SFLDS00029",
+   "signature": {
+    "accession": "SFLDS00029",
+    "library": "SFLD"
+   },
+   "evalue": 2.211e-112,
+   "score": 369.8,
+   "locations": [
+    {
+     "start": 8,
+     "end": 363,
+     "hmm_start": 7,
+     "hmm_end": 358,
+     "hmm_length": 364,
+     "hmm_bounds": "..",
+     "envelope_start": 3,
+     "envelope_end": 366,
+     "evalue": 2.718e-112,
+     "score": 369.5,
+     "fragments": [
+      {
+       "start": 8,
+       "end": 363,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  },
+  {
+   "model_accession": "SFLDG01064",
+   "signature": {
+    "accession": "SFLDG01064",
+    "library": "SFLD"
+   },
+   "evalue": 2.211e-112,
+   "score": 369.8,
+   "locations": [
+    {
+     "start": 8,
+     "end": 363,
+     "hmm_start": 7,
+     "hmm_end": 358,
+     "hmm_length": 364,
+     "hmm_bounds": "..",
+     "envelope_start": 3,
+     "envelope_end": 366,
+     "evalue": 2.718e-112,
+     "score": 369.5,
+     "fragments": [
+      {
+       "start": 8,
+       "end": 363,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  },
+  {
+   "model_accession": "SFLDG01389",
+   "signature": {
+    "accession": "SFLDG01389",
+    "library": "SFLD"
+   },
+   "evalue": 2.211e-112,
+   "score": 369.8,
+   "locations": [
+    {
+     "start": 8,
+     "end": 363,
+     "hmm_start": 7,
+     "hmm_end": 358,
+     "hmm_length": 364,
+     "hmm_bounds": "..",
+     "envelope_start": 3,
+     "envelope_end": 366,
+     "evalue": 2.718e-112,
+     "score": 369.5,
+     "fragments": [
+      {
+       "start": 8,
+       "end": 363,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  }
+ ],
+ "2F8E1D27BE307460D55F75625F16041E": [
+  {
+   "model_accession": "SFLDF00342",
+   "signature": {
+    "accession": "SFLDF00342",
+    "library": "SFLD"
+   },
+   "evalue": 3.234e-162,
+   "score": 533.6,
+   "locations": [
+    {
+     "start": 7,
+     "end": 363,
+     "hmm_start": 3,
+     "hmm_end": 356,
+     "hmm_length": 358,
+     "hmm_bounds": "..",
+     "envelope_start": 5,
+     "envelope_end": 365,
+     "evalue": 3.857e-162,
+     "score": 533.4,
+     "fragments": [
+      {
+       "start": 7,
+       "end": 363,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "sites": [
+      {
+       "description": "Binds [4Fe-4S]-AdoMet cluster",
+       "locations": [
+        {
+         "residue": "C",
+         "start": 70,
+         "end": 70
+        },
+        {
+         "residue": "C",
+         "start": 74,
+         "end": 74
+        },
+        {
+         "residue": "C",
+         "start": 77,
+         "end": 77
+        }
+       ]
+      }
+     ],
+     "representative": false
+    }
+   ]
+  },
+  {
+   "model_accession": "SFLDF00343",
+   "signature": {
+    "accession": "SFLDF00343",
+    "library": "SFLD"
+   },
+   "evalue": 1.991e-115,
+   "score": 379.8,
+   "locations": [
+    {
+     "start": 2,
+     "end": 360,
+     "hmm_start": 2,
+     "hmm_end": 360,
+     "hmm_length": 364,
+     "hmm_bounds": "..",
+     "envelope_start": 1,
+     "envelope_end": 364,
+     "evalue": 2.267e-115,
+     "score": 379.7,
+     "fragments": [
+      {
+       "start": 2,
+       "end": 360,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "sites": [
+      {
+       "description": "Binds [4Fe-4S]-AdoMet cluster",
+       "locations": [
+        {
+         "residue": "C",
+         "start": 70,
+         "end": 70
+        },
+        {
+         "residue": "C",
+         "start": 74,
+         "end": 74
+        },
+        {
+         "residue": "C",
+         "start": 77,
+         "end": 77
+        }
+       ]
+      }
+     ],
+     "representative": false
+    }
+   ]
+  },
+  {
+   "model_accession": "SFLDS00029",
+   "signature": {
+    "accession": "SFLDS00029",
+    "library": "SFLD"
+   },
+   "evalue": 3.234e-162,
+   "score": 533.6,
+   "locations": [
+    {
+     "start": 2,
+     "end": 360,
+     "hmm_start": 2,
+     "hmm_end": 360,
+     "hmm_length": 364,
+     "hmm_bounds": "..",
+     "envelope_start": 1,
+     "envelope_end": 364,
+     "evalue": 2.267e-115,
+     "score": 379.7,
+     "fragments": [
+      {
+       "start": 2,
+       "end": 360,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 7,
+     "end": 363,
+     "hmm_start": 3,
+     "hmm_end": 356,
+     "hmm_length": 358,
+     "hmm_bounds": "..",
+     "envelope_start": 5,
+     "envelope_end": 365,
+     "evalue": 3.857e-162,
+     "score": 533.4,
+     "fragments": [
+      {
+       "start": 7,
+       "end": 363,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  },
+  {
+   "model_accession": "SFLDG01064",
+   "signature": {
+    "accession": "SFLDG01064",
+    "library": "SFLD"
+   },
+   "evalue": 3.234e-162,
+   "score": 533.6,
+   "locations": [
+    {
+     "start": 2,
+     "end": 360,
+     "hmm_start": 2,
+     "hmm_end": 360,
+     "hmm_length": 364,
+     "hmm_bounds": "..",
+     "envelope_start": 1,
+     "envelope_end": 364,
+     "evalue": 2.267e-115,
+     "score": 379.7,
+     "fragments": [
+      {
+       "start": 2,
+       "end": 360,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 7,
+     "end": 363,
+     "hmm_start": 3,
+     "hmm_end": 356,
+     "hmm_length": 358,
+     "hmm_bounds": "..",
+     "envelope_start": 5,
+     "envelope_end": 365,
+     "evalue": 3.857e-162,
+     "score": 533.4,
+     "fragments": [
+      {
+       "start": 7,
+       "end": 363,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  },
+  {
+   "model_accession": "SFLDG01389",
+   "signature": {
+    "accession": "SFLDG01389",
+    "library": "SFLD"
+   },
+   "evalue": 3.234e-162,
+   "score": 533.6,
+   "locations": [
+    {
+     "start": 2,
+     "end": 360,
+     "hmm_start": 2,
+     "hmm_end": 360,
+     "hmm_length": 364,
+     "hmm_bounds": "..",
+     "envelope_start": 1,
+     "envelope_end": 364,
+     "evalue": 2.267e-115,
+     "score": 379.7,
+     "fragments": [
+      {
+       "start": 2,
+       "end": 360,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 7,
+     "end": 363,
+     "hmm_start": 3,
+     "hmm_end": 356,
+     "hmm_length": 358,
+     "hmm_bounds": "..",
+     "envelope_start": 5,
+     "envelope_end": 365,
+     "evalue": 3.857e-162,
+     "score": 533.4,
+     "fragments": [
+      {
+       "start": 7,
+       "end": 363,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  }
+ ],
+ "432F6D93D6A1E58335019319FAF4EB8C": [
+  {
+   "model_accession": "SFLDF00464",
+   "signature": {
+    "accession": "SFLDF00464",
+    "library": "SFLD"
+   },
+   "evalue": 3.954e-223,
+   "score": 736.3,
+   "locations": [
+    {
+     "start": 109,
+     "end": 711,
+     "hmm_start": 1,
+     "hmm_end": 603,
+     "hmm_length": 603,
+     "hmm_bounds": "[]",
+     "envelope_start": 109,
+     "envelope_end": 711,
+     "evalue": 4.645e-223,
+     "score": 736.1,
+     "fragments": [
+      {
+       "start": 109,
+       "end": 711,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  }
+ ],
+ "43617C6492F15B692066A7E301101847": [
+  {
+   "model_accession": "SFLDF00294",
+   "signature": {
+    "accession": "SFLDF00294",
+    "library": "SFLD"
+   },
+   "evalue": 1.727e-147,
+   "score": 485.3,
+   "locations": [
+    {
+     "start": 73,
+     "end": 409,
+     "hmm_start": 6,
+     "hmm_end": 332,
+     "hmm_length": 337,
+     "hmm_bounds": "..",
+     "envelope_start": 69,
+     "envelope_end": 413,
+     "evalue": 4.313e-135,
+     "score": 444.5,
+     "fragments": [
+      {
+       "start": 73,
+       "end": 409,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "sites": [
+      {
+       "description": "Binds [4Fe-4S]-AdoMet cluster",
+       "locations": [
+        {
+         "residue": "C",
+         "start": 89,
+         "end": 89
+        },
+        {
+         "residue": "C",
+         "start": 93,
+         "end": 93
+        },
+        {
+         "residue": "C",
+         "start": 96,
+         "end": 96
+        }
+       ]
+      }
+     ],
+     "representative": false
+    }
+   ]
+  },
+  {
+   "model_accession": "SFLDS00029",
+   "signature": {
+    "accession": "SFLDS00029",
+    "library": "SFLD"
+   },
+   "evalue": 2.911e-35,
+   "score": 116.6,
+   "locations": [
+    {
+     "start": 73,
+     "end": 409,
+     "hmm_start": 6,
+     "hmm_end": 332,
+     "hmm_length": 337,
+     "hmm_bounds": "..",
+     "envelope_start": 69,
+     "envelope_end": 413,
+     "evalue": 4.313e-135,
+     "score": 444.5,
+     "fragments": [
+      {
+       "start": 73,
+       "end": 409,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 542,
+     "end": 702,
+     "hmm_start": 1,
+     "hmm_end": 151,
+     "hmm_length": 166,
+     "hmm_bounds": "[.",
+     "envelope_start": 542,
+     "envelope_end": 716,
+     "evalue": 1.57e-17,
+     "score": 58.95,
+     "fragments": [
+      {
+       "start": 542,
+       "end": 702,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "sites": [
+      {
+       "description": "Binds [4Fe-4S]-AdoMet cluster",
+       "locations": [
+        {
+         "residue": "C",
+         "start": 548,
+         "end": 548
+        },
+        {
+         "residue": "C",
+         "start": 552,
+         "end": 552
+        },
+        {
+         "residue": "C",
+         "start": 555,
+         "end": 555
+        }
+       ]
+      }
+     ],
+     "representative": false
+    }
+   ]
+  },
+  {
+   "model_accession": "SFLDG01064",
+   "signature": {
+    "accession": "SFLDG01064",
+    "library": "SFLD"
+   },
+   "evalue": 1.727e-147,
+   "score": 485.3,
+   "locations": [
+    {
+     "start": 73,
+     "end": 409,
+     "hmm_start": 6,
+     "hmm_end": 332,
+     "hmm_length": 337,
+     "hmm_bounds": "..",
+     "envelope_start": 69,
+     "envelope_end": 413,
+     "evalue": 4.313e-135,
+     "score": 444.5,
+     "fragments": [
+      {
+       "start": 73,
+       "end": 409,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  },
+  {
+   "model_accession": "SFLDG01388",
+   "signature": {
+    "accession": "SFLDG01388",
+    "library": "SFLD"
+   },
+   "evalue": 1.727e-147,
+   "score": 485.3,
+   "locations": [
+    {
+     "start": 73,
+     "end": 409,
+     "hmm_start": 6,
+     "hmm_end": 332,
+     "hmm_length": 337,
+     "hmm_bounds": "..",
+     "envelope_start": 69,
+     "envelope_end": 413,
+     "evalue": 4.313e-135,
+     "score": 444.5,
+     "fragments": [
+      {
+       "start": 73,
+       "end": 409,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  }
+ ],
+ "448225A33DA6F9379C50BF88502DBDD1": [
+  {
+   "model_accession": "SFLDF00342",
+   "signature": {
+    "accession": "SFLDF00342",
+    "library": "SFLD"
+   },
+   "evalue": 7.678e-114,
+   "score": 374.5,
+   "locations": [
+    {
+     "start": 7,
+     "end": 355,
+     "hmm_start": 7,
+     "hmm_end": 353,
+     "hmm_length": 358,
+     "hmm_bounds": "..",
+     "envelope_start": 2,
+     "envelope_end": 356,
+     "evalue": 9.116e-114,
+     "score": 374.3,
+     "fragments": [
+      {
+       "start": 7,
+       "end": 355,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "sites": [
+      {
+       "description": "Binds [4Fe-4S]-AdoMet cluster",
+       "locations": [
+        {
+         "residue": "C",
+         "start": 61,
+         "end": 61
+        },
+        {
+         "residue": "C",
+         "start": 65,
+         "end": 65
+        },
+        {
+         "residue": "C",
+         "start": 68,
+         "end": 68
+        }
+       ]
+      }
+     ],
+     "representative": false
+    }
+   ]
+  },
+  {
+   "model_accession": "SFLDF00343",
+   "signature": {
+    "accession": "SFLDF00343",
+    "library": "SFLD"
+   },
+   "evalue": 7.295e-117,
+   "score": 384.6,
+   "locations": [
+    {
+     "start": 9,
+     "end": 356,
+     "hmm_start": 13,
+     "hmm_end": 361,
+     "hmm_length": 364,
+     "hmm_bounds": "..",
+     "envelope_start": 3,
+     "envelope_end": 356,
+     "evalue": 8.849e-117,
+     "score": 384.3,
+     "fragments": [
+      {
+       "start": 9,
+       "end": 356,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "sites": [
+      {
+       "description": "Binds [4Fe-4S]-AdoMet cluster",
+       "locations": [
+        {
+         "residue": "C",
+         "start": 61,
+         "end": 61
+        },
+        {
+         "residue": "C",
+         "start": 65,
+         "end": 65
+        },
+        {
+         "residue": "C",
+         "start": 68,
+         "end": 68
+        }
+       ]
+      }
+     ],
+     "representative": false
+    }
+   ]
+  },
+  {
+   "model_accession": "SFLDS00029",
+   "signature": {
+    "accession": "SFLDS00029",
+    "library": "SFLD"
+   },
+   "evalue": 7.678e-114,
+   "score": 374.5,
+   "locations": [
+    {
+     "start": 7,
+     "end": 355,
+     "hmm_start": 7,
+     "hmm_end": 353,
+     "hmm_length": 358,
+     "hmm_bounds": "..",
+     "envelope_start": 2,
+     "envelope_end": 356,
+     "evalue": 9.116e-114,
+     "score": 374.3,
+     "fragments": [
+      {
+       "start": 7,
+       "end": 355,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 9,
+     "end": 356,
+     "hmm_start": 13,
+     "hmm_end": 361,
+     "hmm_length": 364,
+     "hmm_bounds": "..",
+     "envelope_start": 3,
+     "envelope_end": 356,
+     "evalue": 8.849e-117,
+     "score": 384.3,
+     "fragments": [
+      {
+       "start": 9,
+       "end": 356,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  },
+  {
+   "model_accession": "SFLDG01064",
+   "signature": {
+    "accession": "SFLDG01064",
+    "library": "SFLD"
+   },
+   "evalue": 7.678e-114,
+   "score": 374.5,
+   "locations": [
+    {
+     "start": 7,
+     "end": 355,
+     "hmm_start": 7,
+     "hmm_end": 353,
+     "hmm_length": 358,
+     "hmm_bounds": "..",
+     "envelope_start": 2,
+     "envelope_end": 356,
+     "evalue": 9.116e-114,
+     "score": 374.3,
+     "fragments": [
+      {
+       "start": 7,
+       "end": 355,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 9,
+     "end": 356,
+     "hmm_start": 13,
+     "hmm_end": 361,
+     "hmm_length": 364,
+     "hmm_bounds": "..",
+     "envelope_start": 3,
+     "envelope_end": 356,
+     "evalue": 8.849e-117,
+     "score": 384.3,
+     "fragments": [
+      {
+       "start": 9,
+       "end": 356,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  },
+  {
+   "model_accession": "SFLDG01389",
+   "signature": {
+    "accession": "SFLDG01389",
+    "library": "SFLD"
+   },
+   "evalue": 7.678e-114,
+   "score": 374.5,
+   "locations": [
+    {
+     "start": 7,
+     "end": 355,
+     "hmm_start": 7,
+     "hmm_end": 353,
+     "hmm_length": 358,
+     "hmm_bounds": "..",
+     "envelope_start": 2,
+     "envelope_end": 356,
+     "evalue": 9.116e-114,
+     "score": 374.3,
+     "fragments": [
+      {
+       "start": 7,
+       "end": 355,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 9,
+     "end": 356,
+     "hmm_start": 13,
+     "hmm_end": 361,
+     "hmm_length": 364,
+     "hmm_bounds": "..",
+     "envelope_start": 3,
+     "envelope_end": 356,
+     "evalue": 8.849e-117,
+     "score": 384.3,
+     "fragments": [
+      {
+       "start": 9,
+       "end": 356,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  }
+ ],
+ "482A0E68AED12EAD265F86B9528D3CB2": [
+  {
+   "model_accession": "SFLDF00318",
+   "signature": {
+    "accession": "SFLDF00318",
+    "library": "SFLD"
+   },
+   "evalue": 1.186e-174,
+   "score": 574.4,
+   "locations": [
+    {
+     "start": 44,
+     "end": 348,
+     "hmm_start": 19,
+     "hmm_end": 323,
+     "hmm_length": 323,
+     "hmm_bounds": ".]",
+     "envelope_start": 27,
+     "envelope_end": 348,
+     "evalue": 1.439e-174,
+     "score": 574.1,
+     "fragments": [
+      {
+       "start": 44,
+       "end": 348,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "sites": [
+      {
+       "description": "Binds [4Fe-4S]-AdoMet cluster",
+       "locations": [
+        {
+         "residue": "C",
+         "start": 70,
+         "end": 70
+        },
+        {
+         "residue": "C",
+         "start": 74,
+         "end": 74
+        },
+        {
+         "residue": "C",
+         "start": 77,
+         "end": 77
+        }
+       ]
+      }
+     ],
+     "representative": false
+    }
+   ]
+  },
+  {
+   "model_accession": "SFLDG01067",
+   "signature": {
+    "accession": "SFLDG01067",
+    "library": "SFLD"
+   },
+   "evalue": 7.664e-26,
+   "score": 85.59,
+   "locations": [
+    {
+     "start": 57,
+     "end": 227,
+     "hmm_start": 9,
+     "hmm_end": 177,
+     "hmm_length": 337,
+     "hmm_bounds": "..",
+     "envelope_start": 50,
+     "envelope_end": 301,
+     "evalue": 9.81e-26,
+     "score": 85.23,
+     "fragments": [
+      {
+       "start": 57,
+       "end": 227,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "sites": [
+      {
+       "description": "Binds [4Fe-4S]-AdoMet cluster",
+       "locations": [
+        {
+         "residue": "C",
+         "start": 70,
+         "end": 70
+        },
+        {
+         "residue": "C",
+         "start": 74,
+         "end": 74
+        },
+        {
+         "residue": "C",
+         "start": 77,
+         "end": 77
+        }
+       ]
+      }
+     ],
+     "representative": false
+    }
+   ]
+  },
+  {
+   "model_accession": "SFLDS00029",
+   "signature": {
+    "accession": "SFLDS00029",
+    "library": "SFLD"
+   },
+   "evalue": 1.186e-174,
+   "score": 574.4,
+   "locations": [
+    {
+     "start": 44,
+     "end": 348,
+     "hmm_start": 19,
+     "hmm_end": 323,
+     "hmm_length": 323,
+     "hmm_bounds": ".]",
+     "envelope_start": 27,
+     "envelope_end": 348,
+     "evalue": 1.439e-174,
+     "score": 574.1,
+     "fragments": [
+      {
+       "start": 44,
+       "end": 348,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  },
+  {
+   "model_accession": "SFLDG01088",
+   "signature": {
+    "accession": "SFLDG01088",
+    "library": "SFLD"
+   },
+   "evalue": 1.186e-174,
+   "score": 574.4,
+   "locations": [
+    {
+     "start": 44,
+     "end": 348,
+     "hmm_start": 19,
+     "hmm_end": 323,
+     "hmm_length": 323,
+     "hmm_bounds": ".]",
+     "envelope_start": 27,
+     "envelope_end": 348,
+     "evalue": 1.439e-174,
+     "score": 574.1,
+     "fragments": [
+      {
+       "start": 44,
+       "end": 348,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  }
+ ],
+ "4AC814C8ABDEC1EE6B97FE3CC18A3689": [
+  {
+   "model_accession": "SFLDF00342",
+   "signature": {
+    "accession": "SFLDF00342",
+    "library": "SFLD"
+   },
+   "evalue": 2.498e-111,
+   "score": 366.2,
+   "locations": [
+    {
+     "start": 13,
+     "end": 359,
+     "hmm_start": 10,
+     "hmm_end": 354,
+     "hmm_length": 358,
+     "hmm_bounds": "..",
+     "envelope_start": 5,
+     "envelope_end": 363,
+     "evalue": 3.057e-111,
+     "score": 365.9,
+     "fragments": [
+      {
+       "start": 13,
+       "end": 359,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "sites": [
+      {
+       "description": "Binds [4Fe-4S]-AdoMet cluster",
+       "locations": [
+        {
+         "residue": "C",
+         "start": 64,
+         "end": 64
+        },
+        {
+         "residue": "C",
+         "start": 68,
+         "end": 68
+        },
+        {
+         "residue": "C",
+         "start": 71,
+         "end": 71
+        }
+       ]
+      }
+     ],
+     "representative": false
+    }
+   ]
+  },
+  {
+   "model_accession": "SFLDF00343",
+   "signature": {
+    "accession": "SFLDF00343",
+    "library": "SFLD"
+   },
+   "evalue": 2.366e-111,
+   "score": 366.4,
+   "locations": [
+    {
+     "start": 9,
+     "end": 359,
+     "hmm_start": 10,
+     "hmm_end": 361,
+     "hmm_length": 364,
+     "hmm_bounds": "..",
+     "envelope_start": 1,
+     "envelope_end": 362,
+     "evalue": 2.626e-111,
+     "score": 366.3,
+     "fragments": [
+      {
+       "start": 9,
+       "end": 359,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "sites": [
+      {
+       "description": "Binds [4Fe-4S]-AdoMet cluster",
+       "locations": [
+        {
+         "residue": "C",
+         "start": 64,
+         "end": 64
+        },
+        {
+         "residue": "C",
+         "start": 68,
+         "end": 68
+        },
+        {
+         "residue": "C",
+         "start": 71,
+         "end": 71
+        }
+       ]
+      }
+     ],
+     "representative": false
+    }
+   ]
+  },
+  {
+   "model_accession": "SFLDS00029",
+   "signature": {
+    "accession": "SFLDS00029",
+    "library": "SFLD"
+   },
+   "evalue": 2.498e-111,
+   "score": 366.2,
+   "locations": [
+    {
+     "start": 9,
+     "end": 359,
+     "hmm_start": 10,
+     "hmm_end": 361,
+     "hmm_length": 364,
+     "hmm_bounds": "..",
+     "envelope_start": 1,
+     "envelope_end": 362,
+     "evalue": 2.626e-111,
+     "score": 366.3,
+     "fragments": [
+      {
+       "start": 9,
+       "end": 359,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  },
+  {
+   "model_accession": "SFLDG01064",
+   "signature": {
+    "accession": "SFLDG01064",
+    "library": "SFLD"
+   },
+   "evalue": 2.498e-111,
+   "score": 366.2,
+   "locations": [
+    {
+     "start": 9,
+     "end": 359,
+     "hmm_start": 10,
+     "hmm_end": 361,
+     "hmm_length": 364,
+     "hmm_bounds": "..",
+     "envelope_start": 1,
+     "envelope_end": 362,
+     "evalue": 2.626e-111,
+     "score": 366.3,
+     "fragments": [
+      {
+       "start": 9,
+       "end": 359,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  },
+  {
+   "model_accession": "SFLDG01389",
+   "signature": {
+    "accession": "SFLDG01389",
+    "library": "SFLD"
+   },
+   "evalue": 2.498e-111,
+   "score": 366.2,
+   "locations": [
+    {
+     "start": 9,
+     "end": 359,
+     "hmm_start": 10,
+     "hmm_end": 361,
+     "hmm_length": 364,
+     "hmm_bounds": "..",
+     "envelope_start": 1,
+     "envelope_end": 362,
+     "evalue": 2.626e-111,
+     "score": 366.3,
+     "fragments": [
+      {
+       "start": 9,
+       "end": 359,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  }
+ ],
+ "4CF6A596879D42C39129301C669E4974": [
+  {
+   "model_accession": "SFLDF00294",
+   "signature": {
+    "accession": "SFLDF00294",
+    "library": "SFLD"
+   },
+   "evalue": 7.106e-145,
+   "score": 476.7,
+   "locations": [
+    {
+     "start": 91,
+     "end": 425,
+     "hmm_start": 8,
+     "hmm_end": 331,
+     "hmm_length": 337,
+     "hmm_bounds": "..",
+     "envelope_start": 86,
+     "envelope_end": 429,
+     "evalue": 1.315e-133,
+     "score": 439.6,
+     "fragments": [
+      {
+       "start": 91,
+       "end": 425,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "sites": [
+      {
+       "description": "Binds [4Fe-4S]-AdoMet cluster",
+       "locations": [
+        {
+         "residue": "C",
+         "start": 105,
+         "end": 105
+        },
+        {
+         "residue": "C",
+         "start": 109,
+         "end": 109
+        },
+        {
+         "residue": "C",
+         "start": 112,
+         "end": 112
+        }
+       ]
+      }
+     ],
+     "representative": false
+    }
+   ]
+  },
+  {
+   "model_accession": "SFLDF00343",
+   "signature": {
+    "accession": "SFLDF00343",
+    "library": "SFLD"
+   },
+   "evalue": 2.813e-116,
+   "score": 382.6,
+   "locations": [
+    {
+     "start": 527,
+     "end": 859,
+     "hmm_start": 29,
+     "hmm_end": 358,
+     "hmm_length": 364,
+     "hmm_bounds": "..",
+     "envelope_start": 500,
+     "envelope_end": 862,
+     "evalue": 4.286e-100,
+     "score": 329.4,
+     "fragments": [
+      {
+       "start": 527,
+       "end": 859,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "sites": [
+      {
+       "description": "Binds [4Fe-4S]-AdoMet cluster",
+       "locations": [
+        {
+         "residue": "C",
+         "start": 565,
+         "end": 565
+        },
+        {
+         "residue": "C",
+         "start": 569,
+         "end": 569
+        },
+        {
+         "residue": "C",
+         "start": 572,
+         "end": 572
+        }
+       ]
+      }
+     ],
+     "representative": false
+    }
+   ]
+  },
+  {
+   "model_accession": "SFLDS00029",
+   "signature": {
+    "accession": "SFLDS00029",
+    "library": "SFLD"
+   },
+   "evalue": 7.106e-145,
+   "score": 476.7,
+   "locations": [
+    {
+     "start": 91,
+     "end": 425,
+     "hmm_start": 8,
+     "hmm_end": 331,
+     "hmm_length": 337,
+     "hmm_bounds": "..",
+     "envelope_start": 86,
+     "envelope_end": 429,
+     "evalue": 1.315e-133,
+     "score": 439.6,
+     "fragments": [
+      {
+       "start": 91,
+       "end": 425,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 527,
+     "end": 859,
+     "hmm_start": 29,
+     "hmm_end": 358,
+     "hmm_length": 364,
+     "hmm_bounds": "..",
+     "envelope_start": 500,
+     "envelope_end": 862,
+     "evalue": 4.286e-100,
+     "score": 329.4,
+     "fragments": [
+      {
+       "start": 527,
+       "end": 859,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  },
+  {
+   "model_accession": "SFLDG01064",
+   "signature": {
+    "accession": "SFLDG01064",
+    "library": "SFLD"
+   },
+   "evalue": 7.106e-145,
+   "score": 476.7,
+   "locations": [
+    {
+     "start": 91,
+     "end": 425,
+     "hmm_start": 8,
+     "hmm_end": 331,
+     "hmm_length": 337,
+     "hmm_bounds": "..",
+     "envelope_start": 86,
+     "envelope_end": 429,
+     "evalue": 1.315e-133,
+     "score": 439.6,
+     "fragments": [
+      {
+       "start": 91,
+       "end": 425,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 527,
+     "end": 859,
+     "hmm_start": 29,
+     "hmm_end": 358,
+     "hmm_length": 364,
+     "hmm_bounds": "..",
+     "envelope_start": 500,
+     "envelope_end": 862,
+     "evalue": 4.286e-100,
+     "score": 329.4,
+     "fragments": [
+      {
+       "start": 527,
+       "end": 859,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  },
+  {
+   "model_accession": "SFLDG01388",
+   "signature": {
+    "accession": "SFLDG01388",
+    "library": "SFLD"
+   },
+   "evalue": 7.106e-145,
+   "score": 476.7,
+   "locations": [
+    {
+     "start": 91,
+     "end": 425,
+     "hmm_start": 8,
+     "hmm_end": 331,
+     "hmm_length": 337,
+     "hmm_bounds": "..",
+     "envelope_start": 86,
+     "envelope_end": 429,
+     "evalue": 1.315e-133,
+     "score": 439.6,
+     "fragments": [
+      {
+       "start": 91,
+       "end": 425,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  },
+  {
+   "model_accession": "SFLDG01389",
+   "signature": {
+    "accession": "SFLDG01389",
+    "library": "SFLD"
+   },
+   "evalue": 2.813e-116,
+   "score": 382.6,
+   "locations": [
+    {
+     "start": 527,
+     "end": 859,
+     "hmm_start": 29,
+     "hmm_end": 358,
+     "hmm_length": 364,
+     "hmm_bounds": "..",
+     "envelope_start": 500,
+     "envelope_end": 862,
+     "evalue": 4.286e-100,
+     "score": 329.4,
+     "fragments": [
+      {
+       "start": 527,
+       "end": 859,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  }
+ ],
+ "5AEDC69C59082159C383338A6E6B29AC": [
+  {
+   "model_accession": "SFLDS00029",
+   "signature": {
+    "accession": "SFLDS00029",
+    "library": "SFLD"
+   },
+   "evalue": 7.231e-12,
+   "score": 40.53,
+   "locations": [
+    {
+     "start": 75,
+     "end": 249,
+     "hmm_start": 1,
+     "hmm_end": 161,
+     "hmm_length": 166,
+     "hmm_bounds": "[.",
+     "envelope_start": 75,
+     "envelope_end": 254,
+     "evalue": 1.169e-11,
+     "score": 39.85,
+     "fragments": [
+      {
+       "start": 75,
+       "end": 249,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "sites": [
+      {
+       "description": "Binds [4Fe-4S]-AdoMet cluster",
+       "locations": [
+        {
+         "residue": "C",
+         "start": 81,
+         "end": 81
+        },
+        {
+         "residue": "C",
+         "start": 85,
+         "end": 85
+        },
+        {
+         "residue": "C",
+         "start": 88,
+         "end": 88
+        }
+       ]
+      }
+     ],
+     "representative": false
+    }
+   ]
+  }
+ ],
+ "5E8F15FC47B9AB884041DED2DAAB1FD3": [
+  {
+   "model_accession": "SFLDF00343",
+   "signature": {
+    "accession": "SFLDF00343",
+    "library": "SFLD"
+   },
+   "evalue": 2.746e-111,
+   "score": 366.2,
+   "locations": [
+    {
+     "start": 9,
+     "end": 360,
+     "hmm_start": 10,
+     "hmm_end": 362,
+     "hmm_length": 364,
+     "hmm_bounds": "..",
+     "envelope_start": 1,
+     "envelope_end": 362,
+     "evalue": 3.04e-111,
+     "score": 366.1,
+     "fragments": [
+      {
+       "start": 9,
+       "end": 360,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "sites": [
+      {
+       "description": "Binds [4Fe-4S]-AdoMet cluster",
+       "locations": [
+        {
+         "residue": "C",
+         "start": 64,
+         "end": 64
+        },
+        {
+         "residue": "C",
+         "start": 68,
+         "end": 68
+        },
+        {
+         "residue": "C",
+         "start": 71,
+         "end": 71
+        }
+       ]
+      }
+     ],
+     "representative": false
+    }
+   ]
+  },
+  {
+   "model_accession": "SFLDS00029",
+   "signature": {
+    "accession": "SFLDS00029",
+    "library": "SFLD"
+   },
+   "evalue": 2.746e-111,
+   "score": 366.2,
+   "locations": [
+    {
+     "start": 9,
+     "end": 360,
+     "hmm_start": 10,
+     "hmm_end": 362,
+     "hmm_length": 364,
+     "hmm_bounds": "..",
+     "envelope_start": 1,
+     "envelope_end": 362,
+     "evalue": 3.04e-111,
+     "score": 366.1,
+     "fragments": [
+      {
+       "start": 9,
+       "end": 360,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  },
+  {
+   "model_accession": "SFLDG01064",
+   "signature": {
+    "accession": "SFLDG01064",
+    "library": "SFLD"
+   },
+   "evalue": 2.746e-111,
+   "score": 366.2,
+   "locations": [
+    {
+     "start": 9,
+     "end": 360,
+     "hmm_start": 10,
+     "hmm_end": 362,
+     "hmm_length": 364,
+     "hmm_bounds": "..",
+     "envelope_start": 1,
+     "envelope_end": 362,
+     "evalue": 3.04e-111,
+     "score": 366.1,
+     "fragments": [
+      {
+       "start": 9,
+       "end": 360,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  },
+  {
+   "model_accession": "SFLDG01389",
+   "signature": {
+    "accession": "SFLDG01389",
+    "library": "SFLD"
+   },
+   "evalue": 2.746e-111,
+   "score": 366.2,
+   "locations": [
+    {
+     "start": 9,
+     "end": 360,
+     "hmm_start": 10,
+     "hmm_end": 362,
+     "hmm_length": 364,
+     "hmm_bounds": "..",
+     "envelope_start": 1,
+     "envelope_end": 362,
+     "evalue": 3.04e-111,
+     "score": 366.1,
+     "fragments": [
+      {
+       "start": 9,
+       "end": 360,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  }
+ ],
+ "762C40840FB8A8BD83C5EADABB91F970": [
+  {
+   "model_accession": "SFLDF00464",
+   "signature": {
+    "accession": "SFLDF00464",
+    "library": "SFLD"
+   },
+   "evalue": 1.511e-265,
+   "score": 876.4,
+   "locations": [
+    {
+     "start": 109,
+     "end": 711,
+     "hmm_start": 1,
+     "hmm_end": 603,
+     "hmm_length": 603,
+     "hmm_bounds": "[]",
+     "envelope_start": 109,
+     "envelope_end": 711,
+     "evalue": 1.85e-265,
+     "score": 876.1,
+     "fragments": [
+      {
+       "start": 109,
+       "end": 711,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  }
+ ],
+ "7D6BF96D39AAC21E108AAED1BF236E22": [
+  {
+   "model_accession": "SFLDF00273",
+   "signature": {
+    "accession": "SFLDF00273",
+    "library": "SFLD"
+   },
+   "evalue": 9.649e-170,
+   "score": 559.6,
+   "locations": [
+    {
+     "start": 26,
+     "end": 476,
+     "hmm_start": 3,
+     "hmm_end": 443,
+     "hmm_length": 445,
+     "hmm_bounds": "..",
+     "envelope_start": 24,
+     "envelope_end": 478,
+     "evalue": 1.123e-169,
+     "score": 559.4,
+     "fragments": [
+      {
+       "start": 26,
+       "end": 476,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "sites": [
+      {
+       "description": "Binds [4Fe-4S] cluster",
+       "locations": [
+        {
+         "residue": "C",
+         "start": 38,
+         "end": 38
+        },
+        {
+         "residue": "C",
+         "start": 74,
+         "end": 74
+        },
+        {
+         "residue": "C",
+         "start": 108,
+         "end": 108
+        }
+       ]
+      },
+      {
+       "description": "Binds [4Fe-4S]-AdoMet cluster",
+       "locations": [
+        {
+         "residue": "C",
+         "start": 180,
+         "end": 180
+        },
+        {
+         "residue": "C",
+         "start": 184,
+         "end": 184
+        },
+        {
+         "residue": "C",
+         "start": 187,
+         "end": 187
+        }
+       ]
+      }
+     ],
+     "representative": false
+    }
+   ]
+  },
+  {
+   "model_accession": "SFLDS00029",
+   "signature": {
+    "accession": "SFLDS00029",
+    "library": "SFLD"
+   },
+   "evalue": 9.649e-170,
+   "score": 559.6,
+   "locations": [
+    {
+     "start": 26,
+     "end": 476,
+     "hmm_start": 3,
+     "hmm_end": 443,
+     "hmm_length": 445,
+     "hmm_bounds": "..",
+     "envelope_start": 24,
+     "envelope_end": 478,
+     "evalue": 1.123e-169,
+     "score": 559.4,
+     "fragments": [
+      {
+       "start": 26,
+       "end": 476,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  },
+  {
+   "model_accession": "SFLDG01061",
+   "signature": {
+    "accession": "SFLDG01061",
+    "library": "SFLD"
+   },
+   "evalue": 9.649e-170,
+   "score": 559.6,
+   "locations": [
+    {
+     "start": 26,
+     "end": 476,
+     "hmm_start": 3,
+     "hmm_end": 443,
+     "hmm_length": 445,
+     "hmm_bounds": "..",
+     "envelope_start": 24,
+     "envelope_end": 478,
+     "evalue": 1.123e-169,
+     "score": 559.4,
+     "fragments": [
+      {
+       "start": 26,
+       "end": 476,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  }
+ ],
+ "9284C31A2C98181DBAB8E5EB857E909E": [
+  {
+   "model_accession": "SFLDF00273",
+   "signature": {
+    "accession": "SFLDF00273",
+    "library": "SFLD"
+   },
+   "evalue": 9.552e-155,
+   "score": 510.2,
+   "locations": [
+    {
+     "start": 77,
+     "end": 545,
+     "hmm_start": 4,
+     "hmm_end": 443,
+     "hmm_length": 445,
+     "hmm_bounds": "..",
+     "envelope_start": 74,
+     "envelope_end": 547,
+     "evalue": 1.325e-154,
+     "score": 509.7,
+     "fragments": [
+      {
+       "start": 77,
+       "end": 545,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "sites": [
+      {
+       "description": "Binds [4Fe-4S] cluster",
+       "locations": [
+        {
+         "residue": "C",
+         "start": 88,
+         "end": 88
+        },
+        {
+         "residue": "C",
+         "start": 124,
+         "end": 124
+        },
+        {
+         "residue": "C",
+         "start": 157,
+         "end": 157
+        }
+       ]
+      },
+      {
+       "description": "Binds [4Fe-4S]-AdoMet cluster",
+       "locations": [
+        {
+         "residue": "C",
+         "start": 232,
+         "end": 232
+        },
+        {
+         "residue": "C",
+         "start": 236,
+         "end": 236
+        },
+        {
+         "residue": "C",
+         "start": 239,
+         "end": 239
+        }
+       ]
+      }
+     ],
+     "representative": false
+    }
+   ]
+  },
+  {
+   "model_accession": "SFLDS00029",
+   "signature": {
+    "accession": "SFLDS00029",
+    "library": "SFLD"
+   },
+   "evalue": 9.552e-155,
+   "score": 510.2,
+   "locations": [
+    {
+     "start": 77,
+     "end": 545,
+     "hmm_start": 4,
+     "hmm_end": 443,
+     "hmm_length": 445,
+     "hmm_bounds": "..",
+     "envelope_start": 74,
+     "envelope_end": 547,
+     "evalue": 1.325e-154,
+     "score": 509.7,
+     "fragments": [
+      {
+       "start": 77,
+       "end": 545,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  },
+  {
+   "model_accession": "SFLDG01061",
+   "signature": {
+    "accession": "SFLDG01061",
+    "library": "SFLD"
+   },
+   "evalue": 9.552e-155,
+   "score": 510.2,
+   "locations": [
+    {
+     "start": 77,
+     "end": 545,
+     "hmm_start": 4,
+     "hmm_end": 443,
+     "hmm_length": 445,
+     "hmm_bounds": "..",
+     "envelope_start": 74,
+     "envelope_end": 547,
+     "evalue": 1.325e-154,
+     "score": 509.7,
+     "fragments": [
+      {
+       "start": 77,
+       "end": 545,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  }
+ ],
+ "9F091040FF08DC9AC416E9618B0333E6": [
+  {
+   "model_accession": "SFLDF00273",
+   "signature": {
+    "accession": "SFLDF00273",
+    "library": "SFLD"
+   },
+   "evalue": 1.611e-169,
+   "score": 558.8,
+   "locations": [
+    {
+     "start": 26,
+     "end": 475,
+     "hmm_start": 3,
+     "hmm_end": 442,
+     "hmm_length": 445,
+     "hmm_bounds": "..",
+     "envelope_start": 24,
+     "envelope_end": 478,
+     "evalue": 1.873e-169,
+     "score": 558.6,
+     "fragments": [
+      {
+       "start": 26,
+       "end": 475,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "sites": [
+      {
+       "description": "Binds [4Fe-4S] cluster",
+       "locations": [
+        {
+         "residue": "C",
+         "start": 38,
+         "end": 38
+        },
+        {
+         "residue": "C",
+         "start": 74,
+         "end": 74
+        },
+        {
+         "residue": "C",
+         "start": 108,
+         "end": 108
+        }
+       ]
+      },
+      {
+       "description": "Binds [4Fe-4S]-AdoMet cluster",
+       "locations": [
+        {
+         "residue": "C",
+         "start": 180,
+         "end": 180
+        },
+        {
+         "residue": "C",
+         "start": 184,
+         "end": 184
+        },
+        {
+         "residue": "C",
+         "start": 187,
+         "end": 187
+        }
+       ]
+      }
+     ],
+     "representative": false
+    }
+   ]
+  },
+  {
+   "model_accession": "SFLDS00029",
+   "signature": {
+    "accession": "SFLDS00029",
+    "library": "SFLD"
+   },
+   "evalue": 1.611e-169,
+   "score": 558.8,
+   "locations": [
+    {
+     "start": 26,
+     "end": 475,
+     "hmm_start": 3,
+     "hmm_end": 442,
+     "hmm_length": 445,
+     "hmm_bounds": "..",
+     "envelope_start": 24,
+     "envelope_end": 478,
+     "evalue": 1.873e-169,
+     "score": 558.6,
+     "fragments": [
+      {
+       "start": 26,
+       "end": 475,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  },
+  {
+   "model_accession": "SFLDG01061",
+   "signature": {
+    "accession": "SFLDG01061",
+    "library": "SFLD"
+   },
+   "evalue": 1.611e-169,
+   "score": 558.8,
+   "locations": [
+    {
+     "start": 26,
+     "end": 475,
+     "hmm_start": 3,
+     "hmm_end": 442,
+     "hmm_length": 445,
+     "hmm_bounds": "..",
+     "envelope_start": 24,
+     "envelope_end": 478,
+     "evalue": 1.873e-169,
+     "score": 558.6,
+     "fragments": [
+      {
+       "start": 26,
+       "end": 475,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  }
+ ],
+ "AB3C540CEF51E498F53CF250D2AAA612": [
+  {
+   "model_accession": "SFLDF00342",
+   "signature": {
+    "accession": "SFLDF00342",
+    "library": "SFLD"
+   },
+   "evalue": 2.764e-111,
+   "score": 366.1,
+   "locations": [
+    {
+     "start": 24,
+     "end": 342,
+     "hmm_start": 34,
+     "hmm_end": 353,
+     "hmm_length": 358,
+     "hmm_bounds": "..",
+     "envelope_start": 11,
+     "envelope_end": 343,
+     "evalue": 3.342e-111,
+     "score": 365.8,
+     "fragments": [
+      {
+       "start": 24,
+       "end": 342,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "sites": [
+      {
+       "description": "Binds [4Fe-4S]-AdoMet cluster",
+       "locations": [
+        {
+         "residue": "C",
+         "start": 53,
+         "end": 53
+        },
+        {
+         "residue": "C",
+         "start": 57,
+         "end": 57
+        },
+        {
+         "residue": "C",
+         "start": 60,
+         "end": 60
+        }
+       ]
+      }
+     ],
+     "representative": false
+    }
+   ]
+  },
+  {
+   "model_accession": "SFLDF00343",
+   "signature": {
+    "accession": "SFLDF00343",
+    "library": "SFLD"
+   },
+   "evalue": 5.963e-113,
+   "score": 371.7,
+   "locations": [
+    {
+     "start": 23,
+     "end": 342,
+     "hmm_start": 37,
+     "hmm_end": 360,
+     "hmm_length": 364,
+     "hmm_bounds": "..",
+     "envelope_start": 10,
+     "envelope_end": 343,
+     "evalue": 7.121e-113,
+     "score": 371.4,
+     "fragments": [
+      {
+       "start": 23,
+       "end": 342,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "sites": [
+      {
+       "description": "Binds [4Fe-4S]-AdoMet cluster",
+       "locations": [
+        {
+         "residue": "C",
+         "start": 53,
+         "end": 53
+        },
+        {
+         "residue": "C",
+         "start": 57,
+         "end": 57
+        },
+        {
+         "residue": "C",
+         "start": 60,
+         "end": 60
+        }
+       ]
+      }
+     ],
+     "representative": false
+    }
+   ]
+  },
+  {
+   "model_accession": "SFLDS00029",
+   "signature": {
+    "accession": "SFLDS00029",
+    "library": "SFLD"
+   },
+   "evalue": 2.764e-111,
+   "score": 366.1,
+   "locations": [
+    {
+     "start": 23,
+     "end": 342,
+     "hmm_start": 37,
+     "hmm_end": 360,
+     "hmm_length": 364,
+     "hmm_bounds": "..",
+     "envelope_start": 10,
+     "envelope_end": 343,
+     "evalue": 7.121e-113,
+     "score": 371.4,
+     "fragments": [
+      {
+       "start": 23,
+       "end": 342,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  },
+  {
+   "model_accession": "SFLDG01064",
+   "signature": {
+    "accession": "SFLDG01064",
+    "library": "SFLD"
+   },
+   "evalue": 2.764e-111,
+   "score": 366.1,
+   "locations": [
+    {
+     "start": 23,
+     "end": 342,
+     "hmm_start": 37,
+     "hmm_end": 360,
+     "hmm_length": 364,
+     "hmm_bounds": "..",
+     "envelope_start": 10,
+     "envelope_end": 343,
+     "evalue": 7.121e-113,
+     "score": 371.4,
+     "fragments": [
+      {
+       "start": 23,
+       "end": 342,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  },
+  {
+   "model_accession": "SFLDG01389",
+   "signature": {
+    "accession": "SFLDG01389",
+    "library": "SFLD"
+   },
+   "evalue": 2.764e-111,
+   "score": 366.1,
+   "locations": [
+    {
+     "start": 23,
+     "end": 342,
+     "hmm_start": 37,
+     "hmm_end": 360,
+     "hmm_length": 364,
+     "hmm_bounds": "..",
+     "envelope_start": 10,
+     "envelope_end": 343,
+     "evalue": 7.121e-113,
+     "score": 371.4,
+     "fragments": [
+      {
+       "start": 23,
+       "end": 342,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  }
+ ],
+ "AC3483AA727CE415BE1D04F6E07731E0": [
+  {
+   "model_accession": "SFLDF00342",
+   "signature": {
+    "accession": "SFLDF00342",
+    "library": "SFLD"
+   },
+   "evalue": 2.455e-113,
+   "score": 372.8,
+   "locations": [
+    {
+     "start": 7,
+     "end": 365,
+     "hmm_start": 3,
+     "hmm_end": 354,
+     "hmm_length": 358,
+     "hmm_bounds": "..",
+     "envelope_start": 5,
+     "envelope_end": 367,
+     "evalue": 2.897e-113,
+     "score": 372.6,
+     "fragments": [
+      {
+       "start": 7,
+       "end": 365,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "sites": [
+      {
+       "description": "Binds [4Fe-4S]-AdoMet cluster",
+       "locations": [
+        {
+         "residue": "C",
+         "start": 68,
+         "end": 68
+        },
+        {
+         "residue": "C",
+         "start": 72,
+         "end": 72
+        },
+        {
+         "residue": "C",
+         "start": 75,
+         "end": 75
+        }
+       ]
+      }
+     ],
+     "representative": false
+    }
+   ]
+  },
+  {
+   "model_accession": "SFLDF00343",
+   "signature": {
+    "accession": "SFLDF00343",
+    "library": "SFLD"
+   },
+   "evalue": 1.088e-116,
+   "score": 384.0,
+   "locations": [
+    {
+     "start": 5,
+     "end": 366,
+     "hmm_start": 5,
+     "hmm_end": 362,
+     "hmm_length": 364,
+     "hmm_bounds": "..",
+     "envelope_start": 1,
+     "envelope_end": 367,
+     "evalue": 1.198e-116,
+     "score": 383.9,
+     "fragments": [
+      {
+       "start": 5,
+       "end": 366,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "sites": [
+      {
+       "description": "Binds [4Fe-4S]-AdoMet cluster",
+       "locations": [
+        {
+         "residue": "C",
+         "start": 68,
+         "end": 68
+        },
+        {
+         "residue": "C",
+         "start": 72,
+         "end": 72
+        },
+        {
+         "residue": "C",
+         "start": 75,
+         "end": 75
+        }
+       ]
+      }
+     ],
+     "representative": false
+    }
+   ]
+  },
+  {
+   "model_accession": "SFLDS00029",
+   "signature": {
+    "accession": "SFLDS00029",
+    "library": "SFLD"
+   },
+   "evalue": 2.455e-113,
+   "score": 372.8,
+   "locations": [
+    {
+     "start": 5,
+     "end": 366,
+     "hmm_start": 5,
+     "hmm_end": 362,
+     "hmm_length": 364,
+     "hmm_bounds": "..",
+     "envelope_start": 1,
+     "envelope_end": 367,
+     "evalue": 1.198e-116,
+     "score": 383.9,
+     "fragments": [
+      {
+       "start": 5,
+       "end": 366,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  },
+  {
+   "model_accession": "SFLDG01064",
+   "signature": {
+    "accession": "SFLDG01064",
+    "library": "SFLD"
+   },
+   "evalue": 2.455e-113,
+   "score": 372.8,
+   "locations": [
+    {
+     "start": 5,
+     "end": 366,
+     "hmm_start": 5,
+     "hmm_end": 362,
+     "hmm_length": 364,
+     "hmm_bounds": "..",
+     "envelope_start": 1,
+     "envelope_end": 367,
+     "evalue": 1.198e-116,
+     "score": 383.9,
+     "fragments": [
+      {
+       "start": 5,
+       "end": 366,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  },
+  {
+   "model_accession": "SFLDG01389",
+   "signature": {
+    "accession": "SFLDG01389",
+    "library": "SFLD"
+   },
+   "evalue": 2.455e-113,
+   "score": 372.8,
+   "locations": [
+    {
+     "start": 5,
+     "end": 366,
+     "hmm_start": 5,
+     "hmm_end": 362,
+     "hmm_length": 364,
+     "hmm_bounds": "..",
+     "envelope_start": 1,
+     "envelope_end": 367,
+     "evalue": 1.198e-116,
+     "score": 383.9,
+     "fragments": [
+      {
+       "start": 5,
+       "end": 366,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  }
+ ],
+ "B5BA84349BD3ADFACB3C4217FF6FE5A1": [
+  {
+   "model_accession": "SFLDF00294",
+   "signature": {
+    "accession": "SFLDF00294",
+    "library": "SFLD"
+   },
+   "evalue": 1.073e-147,
+   "score": 486.0,
+   "locations": [
+    {
+     "start": 67,
+     "end": 402,
+     "hmm_start": 6,
+     "hmm_end": 331,
+     "hmm_length": 337,
+     "hmm_bounds": "..",
+     "envelope_start": 63,
+     "envelope_end": 406,
+     "evalue": 4.182e-135,
+     "score": 444.6,
+     "fragments": [
+      {
+       "start": 67,
+       "end": 402,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "sites": [
+      {
+       "description": "Binds [4Fe-4S]-AdoMet cluster",
+       "locations": [
+        {
+         "residue": "C",
+         "start": 83,
+         "end": 83
+        },
+        {
+         "residue": "C",
+         "start": 87,
+         "end": 87
+        },
+        {
+         "residue": "C",
+         "start": 90,
+         "end": 90
+        }
+       ]
+      }
+     ],
+     "representative": false
+    }
+   ]
+  },
+  {
+   "model_accession": "SFLDF00343",
+   "signature": {
+    "accession": "SFLDF00343",
+    "library": "SFLD"
+   },
+   "evalue": 3.868e-109,
+   "score": 359.1,
+   "locations": [
+    {
+     "start": 482,
+     "end": 838,
+     "hmm_start": 9,
+     "hmm_end": 360,
+     "hmm_length": 364,
+     "hmm_bounds": "..",
+     "envelope_start": 475,
+     "envelope_end": 842,
+     "evalue": 5.702e-95,
+     "score": 312.5,
+     "fragments": [
+      {
+       "start": 482,
+       "end": 838,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "sites": [
+      {
+       "description": "Binds [4Fe-4S]-AdoMet cluster",
+       "locations": [
+        {
+         "residue": "C",
+         "start": 542,
+         "end": 542
+        },
+        {
+         "residue": "C",
+         "start": 546,
+         "end": 546
+        },
+        {
+         "residue": "C",
+         "start": 549,
+         "end": 549
+        }
+       ]
+      }
+     ],
+     "representative": false
+    }
+   ]
+  },
+  {
+   "model_accession": "SFLDS00029",
+   "signature": {
+    "accession": "SFLDS00029",
+    "library": "SFLD"
+   },
+   "evalue": 1.073e-147,
+   "score": 486.0,
+   "locations": [
+    {
+     "start": 67,
+     "end": 402,
+     "hmm_start": 6,
+     "hmm_end": 331,
+     "hmm_length": 337,
+     "hmm_bounds": "..",
+     "envelope_start": 63,
+     "envelope_end": 406,
+     "evalue": 4.182e-135,
+     "score": 444.6,
+     "fragments": [
+      {
+       "start": 67,
+       "end": 402,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 482,
+     "end": 838,
+     "hmm_start": 9,
+     "hmm_end": 360,
+     "hmm_length": 364,
+     "hmm_bounds": "..",
+     "envelope_start": 475,
+     "envelope_end": 842,
+     "evalue": 5.702e-95,
+     "score": 312.5,
+     "fragments": [
+      {
+       "start": 482,
+       "end": 838,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  },
+  {
+   "model_accession": "SFLDG01064",
+   "signature": {
+    "accession": "SFLDG01064",
+    "library": "SFLD"
+   },
+   "evalue": 1.073e-147,
+   "score": 486.0,
+   "locations": [
+    {
+     "start": 67,
+     "end": 402,
+     "hmm_start": 6,
+     "hmm_end": 331,
+     "hmm_length": 337,
+     "hmm_bounds": "..",
+     "envelope_start": 63,
+     "envelope_end": 406,
+     "evalue": 4.182e-135,
+     "score": 444.6,
+     "fragments": [
+      {
+       "start": 67,
+       "end": 402,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 482,
+     "end": 838,
+     "hmm_start": 9,
+     "hmm_end": 360,
+     "hmm_length": 364,
+     "hmm_bounds": "..",
+     "envelope_start": 475,
+     "envelope_end": 842,
+     "evalue": 5.702e-95,
+     "score": 312.5,
+     "fragments": [
+      {
+       "start": 482,
+       "end": 838,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  },
+  {
+   "model_accession": "SFLDG01388",
+   "signature": {
+    "accession": "SFLDG01388",
+    "library": "SFLD"
+   },
+   "evalue": 1.073e-147,
+   "score": 486.0,
+   "locations": [
+    {
+     "start": 67,
+     "end": 402,
+     "hmm_start": 6,
+     "hmm_end": 331,
+     "hmm_length": 337,
+     "hmm_bounds": "..",
+     "envelope_start": 63,
+     "envelope_end": 406,
+     "evalue": 4.182e-135,
+     "score": 444.6,
+     "fragments": [
+      {
+       "start": 67,
+       "end": 402,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  },
+  {
+   "model_accession": "SFLDG01389",
+   "signature": {
+    "accession": "SFLDG01389",
+    "library": "SFLD"
+   },
+   "evalue": 3.868e-109,
+   "score": 359.1,
+   "locations": [
+    {
+     "start": 482,
+     "end": 838,
+     "hmm_start": 9,
+     "hmm_end": 360,
+     "hmm_length": 364,
+     "hmm_bounds": "..",
+     "envelope_start": 475,
+     "envelope_end": 842,
+     "evalue": 5.702e-95,
+     "score": 312.5,
+     "fragments": [
+      {
+       "start": 482,
+       "end": 838,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  }
+ ],
+ "D50400559D434606ADEF3596B7C69598": [
+  {
+   "model_accession": "SFLDF00294",
+   "signature": {
+    "accession": "SFLDF00294",
+    "library": "SFLD"
+   },
+   "evalue": 4.059e-148,
+   "score": 487.3,
+   "locations": [
+    {
+     "start": 92,
+     "end": 426,
+     "hmm_start": 8,
+     "hmm_end": 331,
+     "hmm_length": 337,
+     "hmm_bounds": "..",
+     "envelope_start": 89,
+     "envelope_end": 430,
+     "evalue": 4.234e-137,
+     "score": 451.1,
+     "fragments": [
+      {
+       "start": 92,
+       "end": 426,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "sites": [
+      {
+       "description": "Binds [4Fe-4S]-AdoMet cluster",
+       "locations": [
+        {
+         "residue": "C",
+         "start": 106,
+         "end": 106
+        },
+        {
+         "residue": "C",
+         "start": 110,
+         "end": 110
+        },
+        {
+         "residue": "C",
+         "start": 113,
+         "end": 113
+        }
+       ]
+      }
+     ],
+     "representative": false
+    }
+   ]
+  },
+  {
+   "model_accession": "SFLDF00343",
+   "signature": {
+    "accession": "SFLDF00343",
+    "library": "SFLD"
+   },
+   "evalue": 6.058e-114,
+   "score": 375.0,
+   "locations": [
+    {
+     "start": 532,
+     "end": 865,
+     "hmm_start": 30,
+     "hmm_end": 360,
+     "hmm_length": 364,
+     "hmm_bounds": "..",
+     "envelope_start": 505,
+     "envelope_end": 867,
+     "evalue": 1.224e-98,
+     "score": 324.6,
+     "fragments": [
+      {
+       "start": 532,
+       "end": 865,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "sites": [
+      {
+       "description": "Binds [4Fe-4S]-AdoMet cluster",
+       "locations": [
+        {
+         "residue": "C",
+         "start": 569,
+         "end": 569
+        },
+        {
+         "residue": "C",
+         "start": 573,
+         "end": 573
+        },
+        {
+         "residue": "C",
+         "start": 576,
+         "end": 576
+        }
+       ]
+      }
+     ],
+     "representative": false
+    }
+   ]
+  },
+  {
+   "model_accession": "SFLDS00029",
+   "signature": {
+    "accession": "SFLDS00029",
+    "library": "SFLD"
+   },
+   "evalue": 4.059e-148,
+   "score": 487.3,
+   "locations": [
+    {
+     "start": 92,
+     "end": 426,
+     "hmm_start": 8,
+     "hmm_end": 331,
+     "hmm_length": 337,
+     "hmm_bounds": "..",
+     "envelope_start": 89,
+     "envelope_end": 430,
+     "evalue": 4.234e-137,
+     "score": 451.1,
+     "fragments": [
+      {
+       "start": 92,
+       "end": 426,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 532,
+     "end": 865,
+     "hmm_start": 30,
+     "hmm_end": 360,
+     "hmm_length": 364,
+     "hmm_bounds": "..",
+     "envelope_start": 505,
+     "envelope_end": 867,
+     "evalue": 1.224e-98,
+     "score": 324.6,
+     "fragments": [
+      {
+       "start": 532,
+       "end": 865,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  },
+  {
+   "model_accession": "SFLDG01064",
+   "signature": {
+    "accession": "SFLDG01064",
+    "library": "SFLD"
+   },
+   "evalue": 4.059e-148,
+   "score": 487.3,
+   "locations": [
+    {
+     "start": 92,
+     "end": 426,
+     "hmm_start": 8,
+     "hmm_end": 331,
+     "hmm_length": 337,
+     "hmm_bounds": "..",
+     "envelope_start": 89,
+     "envelope_end": 430,
+     "evalue": 4.234e-137,
+     "score": 451.1,
+     "fragments": [
+      {
+       "start": 92,
+       "end": 426,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 532,
+     "end": 865,
+     "hmm_start": 30,
+     "hmm_end": 360,
+     "hmm_length": 364,
+     "hmm_bounds": "..",
+     "envelope_start": 505,
+     "envelope_end": 867,
+     "evalue": 1.224e-98,
+     "score": 324.6,
+     "fragments": [
+      {
+       "start": 532,
+       "end": 865,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  },
+  {
+   "model_accession": "SFLDG01388",
+   "signature": {
+    "accession": "SFLDG01388",
+    "library": "SFLD"
+   },
+   "evalue": 4.059e-148,
+   "score": 487.3,
+   "locations": [
+    {
+     "start": 92,
+     "end": 426,
+     "hmm_start": 8,
+     "hmm_end": 331,
+     "hmm_length": 337,
+     "hmm_bounds": "..",
+     "envelope_start": 89,
+     "envelope_end": 430,
+     "evalue": 4.234e-137,
+     "score": 451.1,
+     "fragments": [
+      {
+       "start": 92,
+       "end": 426,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  },
+  {
+   "model_accession": "SFLDG01389",
+   "signature": {
+    "accession": "SFLDG01389",
+    "library": "SFLD"
+   },
+   "evalue": 6.058e-114,
+   "score": 375.0,
+   "locations": [
+    {
+     "start": 532,
+     "end": 865,
+     "hmm_start": 30,
+     "hmm_end": 360,
+     "hmm_length": 364,
+     "hmm_bounds": "..",
+     "envelope_start": 505,
+     "envelope_end": 867,
+     "evalue": 1.224e-98,
+     "score": 324.6,
+     "fragments": [
+      {
+       "start": 532,
+       "end": 865,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  }
+ ],
+ "D8F6E1B7E1D94B263FD8E7C9030F0277": [
+  {
+   "model_accession": "SFLDF00294",
+   "signature": {
+    "accession": "SFLDF00294",
+    "library": "SFLD"
+   },
+   "evalue": 1.32e-148,
+   "score": 488.9,
+   "locations": [
+    {
+     "start": 74,
+     "end": 410,
+     "hmm_start": 6,
+     "hmm_end": 331,
+     "hmm_length": 337,
+     "hmm_bounds": "..",
+     "envelope_start": 70,
+     "envelope_end": 414,
+     "evalue": 1.787e-136,
+     "score": 449.1,
+     "fragments": [
+      {
+       "start": 74,
+       "end": 410,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "sites": [
+      {
+       "description": "Binds [4Fe-4S]-AdoMet cluster",
+       "locations": [
+        {
+         "residue": "C",
+         "start": 90,
+         "end": 90
+        },
+        {
+         "residue": "C",
+         "start": 94,
+         "end": 94
+        },
+        {
+         "residue": "C",
+         "start": 97,
+         "end": 97
+        }
+       ]
+      }
+     ],
+     "representative": false
+    }
+   ]
+  },
+  {
+   "model_accession": "SFLDF00343",
+   "signature": {
+    "accession": "SFLDF00343",
+    "library": "SFLD"
+   },
+   "evalue": 6.235e-113,
+   "score": 371.6,
+   "locations": [
+    {
+     "start": 506,
+     "end": 855,
+     "hmm_start": 17,
+     "hmm_end": 361,
+     "hmm_length": 364,
+     "hmm_bounds": "..",
+     "envelope_start": 491,
+     "envelope_end": 858,
+     "evalue": 6.273e-97,
+     "score": 319.0,
+     "fragments": [
+      {
+       "start": 506,
+       "end": 855,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "sites": [
+      {
+       "description": "Binds [4Fe-4S]-AdoMet cluster",
+       "locations": [
+        {
+         "residue": "C",
+         "start": 558,
+         "end": 558
+        },
+        {
+         "residue": "C",
+         "start": 562,
+         "end": 562
+        },
+        {
+         "residue": "C",
+         "start": 565,
+         "end": 565
+        }
+       ]
+      }
+     ],
+     "representative": false
+    }
+   ]
+  },
+  {
+   "model_accession": "SFLDS00029",
+   "signature": {
+    "accession": "SFLDS00029",
+    "library": "SFLD"
+   },
+   "evalue": 1.32e-148,
+   "score": 488.9,
+   "locations": [
+    {
+     "start": 74,
+     "end": 410,
+     "hmm_start": 6,
+     "hmm_end": 331,
+     "hmm_length": 337,
+     "hmm_bounds": "..",
+     "envelope_start": 70,
+     "envelope_end": 414,
+     "evalue": 1.787e-136,
+     "score": 449.1,
+     "fragments": [
+      {
+       "start": 74,
+       "end": 410,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 506,
+     "end": 855,
+     "hmm_start": 17,
+     "hmm_end": 361,
+     "hmm_length": 364,
+     "hmm_bounds": "..",
+     "envelope_start": 491,
+     "envelope_end": 858,
+     "evalue": 6.273e-97,
+     "score": 319.0,
+     "fragments": [
+      {
+       "start": 506,
+       "end": 855,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  },
+  {
+   "model_accession": "SFLDG01064",
+   "signature": {
+    "accession": "SFLDG01064",
+    "library": "SFLD"
+   },
+   "evalue": 1.32e-148,
+   "score": 488.9,
+   "locations": [
+    {
+     "start": 74,
+     "end": 410,
+     "hmm_start": 6,
+     "hmm_end": 331,
+     "hmm_length": 337,
+     "hmm_bounds": "..",
+     "envelope_start": 70,
+     "envelope_end": 414,
+     "evalue": 1.787e-136,
+     "score": 449.1,
+     "fragments": [
+      {
+       "start": 74,
+       "end": 410,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 506,
+     "end": 855,
+     "hmm_start": 17,
+     "hmm_end": 361,
+     "hmm_length": 364,
+     "hmm_bounds": "..",
+     "envelope_start": 491,
+     "envelope_end": 858,
+     "evalue": 6.273e-97,
+     "score": 319.0,
+     "fragments": [
+      {
+       "start": 506,
+       "end": 855,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  },
+  {
+   "model_accession": "SFLDG01388",
+   "signature": {
+    "accession": "SFLDG01388",
+    "library": "SFLD"
+   },
+   "evalue": 1.32e-148,
+   "score": 488.9,
+   "locations": [
+    {
+     "start": 74,
+     "end": 410,
+     "hmm_start": 6,
+     "hmm_end": 331,
+     "hmm_length": 337,
+     "hmm_bounds": "..",
+     "envelope_start": 70,
+     "envelope_end": 414,
+     "evalue": 1.787e-136,
+     "score": 449.1,
+     "fragments": [
+      {
+       "start": 74,
+       "end": 410,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  },
+  {
+   "model_accession": "SFLDG01389",
+   "signature": {
+    "accession": "SFLDG01389",
+    "library": "SFLD"
+   },
+   "evalue": 6.235e-113,
+   "score": 371.6,
+   "locations": [
+    {
+     "start": 506,
+     "end": 855,
+     "hmm_start": 17,
+     "hmm_end": 361,
+     "hmm_length": 364,
+     "hmm_bounds": "..",
+     "envelope_start": 491,
+     "envelope_end": 858,
+     "evalue": 6.273e-97,
+     "score": 319.0,
+     "fragments": [
+      {
+       "start": 506,
+       "end": 855,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  }
+ ],
+ "D955B3C9C0A37AF3DAAAE5167BF1F231": [
+  {
+   "model_accession": "SFLDF00342",
+   "signature": {
+    "accession": "SFLDF00342",
+    "library": "SFLD"
+   },
+   "evalue": 6.891e-114,
+   "score": 374.7,
+   "locations": [
+    {
+     "start": 30,
+     "end": 368,
+     "hmm_start": 23,
+     "hmm_end": 355,
+     "hmm_length": 358,
+     "hmm_bounds": "..",
+     "envelope_start": 9,
+     "envelope_end": 369,
+     "evalue": 7.99e-114,
+     "score": 374.4,
+     "fragments": [
+      {
+       "start": 30,
+       "end": 368,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "sites": [
+      {
+       "description": "Binds [4Fe-4S]-AdoMet cluster",
+       "locations": [
+        {
+         "residue": "C",
+         "start": 70,
+         "end": 70
+        },
+        {
+         "residue": "C",
+         "start": 74,
+         "end": 74
+        },
+        {
+         "residue": "C",
+         "start": 77,
+         "end": 77
+        }
+       ]
+      }
+     ],
+     "representative": false
+    }
+   ]
+  },
+  {
+   "model_accession": "SFLDF00343",
+   "signature": {
+    "accession": "SFLDF00343",
+    "library": "SFLD"
+   },
+   "evalue": 6.493e-121,
+   "score": 397.9,
+   "locations": [
+    {
+     "start": 34,
+     "end": 369,
+     "hmm_start": 31,
+     "hmm_end": 363,
+     "hmm_length": 364,
+     "hmm_bounds": "..",
+     "envelope_start": 11,
+     "envelope_end": 369,
+     "evalue": 7.633e-121,
+     "score": 397.7,
+     "fragments": [
+      {
+       "start": 34,
+       "end": 369,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "sites": [
+      {
+       "description": "Binds [4Fe-4S]-AdoMet cluster",
+       "locations": [
+        {
+         "residue": "C",
+         "start": 70,
+         "end": 70
+        },
+        {
+         "residue": "C",
+         "start": 74,
+         "end": 74
+        },
+        {
+         "residue": "C",
+         "start": 77,
+         "end": 77
+        }
+       ]
+      }
+     ],
+     "representative": false
+    }
+   ]
+  },
+  {
+   "model_accession": "SFLDS00029",
+   "signature": {
+    "accession": "SFLDS00029",
+    "library": "SFLD"
+   },
+   "evalue": 6.891e-114,
+   "score": 374.7,
+   "locations": [
+    {
+     "start": 30,
+     "end": 368,
+     "hmm_start": 23,
+     "hmm_end": 355,
+     "hmm_length": 358,
+     "hmm_bounds": "..",
+     "envelope_start": 9,
+     "envelope_end": 369,
+     "evalue": 7.99e-114,
+     "score": 374.4,
+     "fragments": [
+      {
+       "start": 30,
+       "end": 368,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 34,
+     "end": 369,
+     "hmm_start": 31,
+     "hmm_end": 363,
+     "hmm_length": 364,
+     "hmm_bounds": "..",
+     "envelope_start": 11,
+     "envelope_end": 369,
+     "evalue": 7.633e-121,
+     "score": 397.7,
+     "fragments": [
+      {
+       "start": 34,
+       "end": 369,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  },
+  {
+   "model_accession": "SFLDG01064",
+   "signature": {
+    "accession": "SFLDG01064",
+    "library": "SFLD"
+   },
+   "evalue": 6.891e-114,
+   "score": 374.7,
+   "locations": [
+    {
+     "start": 30,
+     "end": 368,
+     "hmm_start": 23,
+     "hmm_end": 355,
+     "hmm_length": 358,
+     "hmm_bounds": "..",
+     "envelope_start": 9,
+     "envelope_end": 369,
+     "evalue": 7.99e-114,
+     "score": 374.4,
+     "fragments": [
+      {
+       "start": 30,
+       "end": 368,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 34,
+     "end": 369,
+     "hmm_start": 31,
+     "hmm_end": 363,
+     "hmm_length": 364,
+     "hmm_bounds": "..",
+     "envelope_start": 11,
+     "envelope_end": 369,
+     "evalue": 7.633e-121,
+     "score": 397.7,
+     "fragments": [
+      {
+       "start": 34,
+       "end": 369,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  },
+  {
+   "model_accession": "SFLDG01389",
+   "signature": {
+    "accession": "SFLDG01389",
+    "library": "SFLD"
+   },
+   "evalue": 6.891e-114,
+   "score": 374.7,
+   "locations": [
+    {
+     "start": 30,
+     "end": 368,
+     "hmm_start": 23,
+     "hmm_end": 355,
+     "hmm_length": 358,
+     "hmm_bounds": "..",
+     "envelope_start": 9,
+     "envelope_end": 369,
+     "evalue": 7.99e-114,
+     "score": 374.4,
+     "fragments": [
+      {
+       "start": 30,
+       "end": 368,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 34,
+     "end": 369,
+     "hmm_start": 31,
+     "hmm_end": 363,
+     "hmm_length": 364,
+     "hmm_bounds": "..",
+     "envelope_start": 11,
+     "envelope_end": 369,
+     "evalue": 7.633e-121,
+     "score": 397.7,
+     "fragments": [
+      {
+       "start": 34,
+       "end": 369,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  }
+ ],
+ "E3A756C09456AABF02D289F081AA1FEB": [
+  {
+   "model_accession": "SFLDF00273",
+   "signature": {
+    "accession": "SFLDF00273",
+    "library": "SFLD"
+   },
+   "evalue": 2.233e-163,
+   "score": 538.6,
+   "locations": [
+    {
+     "start": 3,
+     "end": 438,
+     "hmm_start": 6,
+     "hmm_end": 441,
+     "hmm_length": 445,
+     "hmm_bounds": "..",
+     "envelope_start": 1,
+     "envelope_end": 442,
+     "evalue": 2.49e-163,
+     "score": 538.4,
+     "fragments": [
+      {
+       "start": 3,
+       "end": 438,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "sites": [
+      {
+       "description": "Binds [4Fe-4S] cluster",
+       "locations": [
+        {
+         "residue": "C",
+         "start": 12,
+         "end": 12
+        },
+        {
+         "residue": "C",
+         "start": 48,
+         "end": 48
+        },
+        {
+         "residue": "C",
+         "start": 82,
+         "end": 82
+        }
+       ]
+      },
+      {
+       "description": "Binds [4Fe-4S]-AdoMet cluster",
+       "locations": [
+        {
+         "residue": "C",
+         "start": 156,
+         "end": 156
+        },
+        {
+         "residue": "C",
+         "start": 160,
+         "end": 160
+        },
+        {
+         "residue": "C",
+         "start": 163,
+         "end": 163
+        }
+       ]
+      }
+     ],
+     "representative": false
+    }
+   ]
+  },
+  {
+   "model_accession": "SFLDS00029",
+   "signature": {
+    "accession": "SFLDS00029",
+    "library": "SFLD"
+   },
+   "evalue": 2.233e-163,
+   "score": 538.6,
+   "locations": [
+    {
+     "start": 3,
+     "end": 438,
+     "hmm_start": 6,
+     "hmm_end": 441,
+     "hmm_length": 445,
+     "hmm_bounds": "..",
+     "envelope_start": 1,
+     "envelope_end": 442,
+     "evalue": 2.49e-163,
+     "score": 538.4,
+     "fragments": [
+      {
+       "start": 3,
+       "end": 438,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  },
+  {
+   "model_accession": "SFLDG01061",
+   "signature": {
+    "accession": "SFLDG01061",
+    "library": "SFLD"
+   },
+   "evalue": 2.233e-163,
+   "score": 538.6,
+   "locations": [
+    {
+     "start": 3,
+     "end": 438,
+     "hmm_start": 6,
+     "hmm_end": 441,
+     "hmm_length": 445,
+     "hmm_bounds": "..",
+     "envelope_start": 1,
+     "envelope_end": 442,
+     "evalue": 2.49e-163,
+     "score": 538.4,
+     "fragments": [
+      {
+       "start": 3,
+       "end": 438,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  }
+ ],
+ "EF950D012453182DAA885CCE5F857F69": [
+  {
+   "model_accession": "SFLDF00294",
+   "signature": {
+    "accession": "SFLDF00294",
+    "library": "SFLD"
+   },
+   "evalue": 1.084e-146,
+   "score": 482.7,
+   "locations": [
+    {
+     "start": 83,
+     "end": 418,
+     "hmm_start": 7,
+     "hmm_end": 331,
+     "hmm_length": 337,
+     "hmm_bounds": "..",
+     "envelope_start": 79,
+     "envelope_end": 422,
+     "evalue": 2.364e-136,
+     "score": 448.7,
+     "fragments": [
+      {
+       "start": 83,
+       "end": 418,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "sites": [
+      {
+       "description": "Binds [4Fe-4S]-AdoMet cluster",
+       "locations": [
+        {
+         "residue": "C",
+         "start": 98,
+         "end": 98
+        },
+        {
+         "residue": "C",
+         "start": 102,
+         "end": 102
+        },
+        {
+         "residue": "C",
+         "start": 105,
+         "end": 105
+        }
+       ]
+      }
+     ],
+     "representative": false
+    }
+   ]
+  },
+  {
+   "model_accession": "SFLDF00343",
+   "signature": {
+    "accession": "SFLDF00343",
+    "library": "SFLD"
+   },
+   "evalue": 2.214e-114,
+   "score": 376.4,
+   "locations": [
+    {
+     "start": 521,
+     "end": 854,
+     "hmm_start": 30,
+     "hmm_end": 360,
+     "hmm_length": 364,
+     "hmm_bounds": "..",
+     "envelope_start": 496,
+     "envelope_end": 856,
+     "evalue": 2.014e-99,
+     "score": 327.2,
+     "fragments": [
+      {
+       "start": 521,
+       "end": 854,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "sites": [
+      {
+       "description": "Binds [4Fe-4S]-AdoMet cluster",
+       "locations": [
+        {
+         "residue": "C",
+         "start": 558,
+         "end": 558
+        },
+        {
+         "residue": "C",
+         "start": 562,
+         "end": 562
+        },
+        {
+         "residue": "C",
+         "start": 565,
+         "end": 565
+        }
+       ]
+      }
+     ],
+     "representative": false
+    }
+   ]
+  },
+  {
+   "model_accession": "SFLDS00029",
+   "signature": {
+    "accession": "SFLDS00029",
+    "library": "SFLD"
+   },
+   "evalue": 1.084e-146,
+   "score": 482.7,
+   "locations": [
+    {
+     "start": 83,
+     "end": 418,
+     "hmm_start": 7,
+     "hmm_end": 331,
+     "hmm_length": 337,
+     "hmm_bounds": "..",
+     "envelope_start": 79,
+     "envelope_end": 422,
+     "evalue": 2.364e-136,
+     "score": 448.7,
+     "fragments": [
+      {
+       "start": 83,
+       "end": 418,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 521,
+     "end": 854,
+     "hmm_start": 30,
+     "hmm_end": 360,
+     "hmm_length": 364,
+     "hmm_bounds": "..",
+     "envelope_start": 496,
+     "envelope_end": 856,
+     "evalue": 2.014e-99,
+     "score": 327.2,
+     "fragments": [
+      {
+       "start": 521,
+       "end": 854,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  },
+  {
+   "model_accession": "SFLDG01064",
+   "signature": {
+    "accession": "SFLDG01064",
+    "library": "SFLD"
+   },
+   "evalue": 1.084e-146,
+   "score": 482.7,
+   "locations": [
+    {
+     "start": 83,
+     "end": 418,
+     "hmm_start": 7,
+     "hmm_end": 331,
+     "hmm_length": 337,
+     "hmm_bounds": "..",
+     "envelope_start": 79,
+     "envelope_end": 422,
+     "evalue": 2.364e-136,
+     "score": 448.7,
+     "fragments": [
+      {
+       "start": 83,
+       "end": 418,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 521,
+     "end": 854,
+     "hmm_start": 30,
+     "hmm_end": 360,
+     "hmm_length": 364,
+     "hmm_bounds": "..",
+     "envelope_start": 496,
+     "envelope_end": 856,
+     "evalue": 2.014e-99,
+     "score": 327.2,
+     "fragments": [
+      {
+       "start": 521,
+       "end": 854,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  },
+  {
+   "model_accession": "SFLDG01388",
+   "signature": {
+    "accession": "SFLDG01388",
+    "library": "SFLD"
+   },
+   "evalue": 1.084e-146,
+   "score": 482.7,
+   "locations": [
+    {
+     "start": 83,
+     "end": 418,
+     "hmm_start": 7,
+     "hmm_end": 331,
+     "hmm_length": 337,
+     "hmm_bounds": "..",
+     "envelope_start": 79,
+     "envelope_end": 422,
+     "evalue": 2.364e-136,
+     "score": 448.7,
+     "fragments": [
+      {
+       "start": 83,
+       "end": 418,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  },
+  {
+   "model_accession": "SFLDG01389",
+   "signature": {
+    "accession": "SFLDG01389",
+    "library": "SFLD"
+   },
+   "evalue": 2.214e-114,
+   "score": 376.4,
+   "locations": [
+    {
+     "start": 521,
+     "end": 854,
+     "hmm_start": 30,
+     "hmm_end": 360,
+     "hmm_length": 364,
+     "hmm_bounds": "..",
+     "envelope_start": 496,
+     "envelope_end": 856,
+     "evalue": 2.014e-99,
+     "score": 327.2,
+     "fragments": [
+      {
+       "start": 521,
+       "end": 854,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  }
+ ]
+}
