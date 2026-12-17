@@ -1,0 +1,54 @@
+ID   PROKAR_LIPOPROTEIN; MATRIX.
+AC   PS51257;
+DT   01-AUG-2006 CREATED; 01-SEP-2013 DATA UPDATE; 29-MAY-2024 INFO UPDATE.
+DE   Prokaryotic membrane lipoprotein lipid attachment site profile.
+MA   /GENERAL_SPEC: ALPHABET='ACDEFGHIKLMNPQRSTVWY'; LENGTH=35; TOPOLOGY=LINEAR;
+MA   /DISJOINT: DEFINITION=PROTECT; N1=1; N2=35;
+MA   /NORMALIZATION: MODE=1; FUNCTION=LINEAR; R1=0; R2=1.0; TEXT='RScore';
+MA   /CUT_OFF: LEVEL=0; SCORE=5; N_SCORE=5.0; MODE=1; TEXT='*';
+MA   /CUT_OFF: LEVEL=-1; SCORE=1; N_SCORE=1.0; MODE=1; TEXT='*';
+MA   /DEFAULT: D=*; I=*; B0=*; B1=*; E0=*; E1=*; MD=0; DM=0; M0=*;
+MA   /I: B0=0; B1=*;
+MA   /M: M=*,*,*,*,*,*,*,*,*,*,0,*,*,*,*,*,*,*,*,*;
+MA   /M: M=0,0,0,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0;
+MA   /M: M=0,0,0,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0;
+MA   /M: M=0,0,0,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0;
+MA   /M: M=0,0,0,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0; D=0;
+MA   /M: M=0,0,0,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0; D=0;
+MA   /M: M=0,0,0,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0; D=0;
+MA   /M: D=0;
+MA   /M: D=0;
+MA   /M: D=0;
+MA   /M: D=0;
+MA   /M: D=0;
+MA   /M: D=0;
+MA   /M: D=0;
+MA   /M: D=0;
+MA   /M: D=0;
+MA   /M: D=0;
+MA   /M: D=0;
+MA   /M: D=0;
+MA   /M: D=0;
+MA   /M: D=0;
+MA   /M: D=0;
+MA   /M: D=0;
+MA   /M: D=0;
+MA   /M: M=0,0,*,*,0,0,0,0,*,0,0,0,0,0,*,0,0,0,0,0;
+MA   /M: M=0,0,*,*,0,0,0,0,*,0,0,0,0,0,*,0,0,0,0,0;
+MA   /M: M=0,0,*,*,0,0,0,0,*,0,0,0,0,0,*,0,0,0,0,0;
+MA   /M: M=0,0,*,*,0,0,0,0,*,0,0,0,0,0,*,0,0,0,0,0;
+MA   /M: M=0,0,*,*,0,0,0,0,*,0,0,0,0,0,*,0,0,0,0,0;
+MA   /M: M=0,0,*,*,0,0,0,0,*,0,0,0,0,0,*,0,0,0,0,0;
+MA   /M: M=1,*,*,*,1,1,*,1,*,1,1,*,*,*,*,1,1,1,1,*;
+MA   /M: M=1,*,*,*,1,1,*,1,*,1,1,*,*,*,*,1,1,1,1,*;
+MA   /M: M=1,1,*,*,1,1,*,1,*,1,1,*,*,1,*,1,1,1,*,1;
+MA   /M: M=1,*,*,*,*,1,*,*,*,*,*,*,*,*,*,1,*,*,*,*;
+MA   /M: M=*,0,*,*,*,*,*,*,*,*,*,*,*,*,*,*,*,*,*,*;
+MA   /I: E0=0; E1=0;
+CC   /MATRIX_TYPE=localization_signal;
+CC   /SCALING_DB=none;
+CC   /AUTHOR=N_Hulo;
+CC   /VERSION=2;
+PR   PRU00303;
+DO   PDOC00013;
+//
