@@ -19,13 +19,13 @@ class PIRSF(Application):
     data_files = {"hmm": "sf_hmm_all", "dat": "pirsf.dat"}
 
     def run(self, proteins, sequences, cpus):
-        models, subfamilies = parse_dat(self.files["dat"])
+        models, subfamilies = _parse_dat(self.files["dat"])
         lengths = {p.md5: len(p.sequence) for p in proteins}
         hits = hmmsearch(self.hmm_path(), sequences, cpus=cpus, E=0.01)
-        return postprocess(hits, models, subfamilies, lengths)
+        return _postprocess(hits, models, subfamilies, lengths)
 
 
-def parse_dat(path: Path) -> tuple[dict[str, list[float]], dict[str, str]]:
+def _parse_dat(path: Path) -> tuple[dict[str, list[float]], dict[str, str]]:
     """Return model statistics (meanL, stdL, minS, meanS, stdS) and child->parent."""
     values = re.compile(r"\d+\.?\d*\s+\d+\.?\d*\s+\d+\.?\d*\s+\d+\.?\d*\s+\d+\.?\d*")
     children = re.compile(r"^>PIRSF\d+\schild:\s(.+)$")
@@ -46,7 +46,7 @@ def parse_dat(path: Path) -> tuple[dict[str, list[float]], dict[str, str]]:
     return models, subfamilies
 
 
-def postprocess(
+def _postprocess(
     hits: dict[str, list[Hit]],
     models: dict[str, list[float]],
     subfamilies: dict[str, str],

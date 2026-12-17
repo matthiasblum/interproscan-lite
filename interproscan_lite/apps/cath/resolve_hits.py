@@ -324,7 +324,7 @@ class _BestScan:
 
     __slots__ = ("points", "archs", "last")
 
-    def __init__(self) -> None:
+    def __init__(self):
         self.points = [0]
         self.archs = [_EMPTY]
         self.last = 0
@@ -345,7 +345,7 @@ class _BestScan:
         self.last = arrow
         return self.archs[-1].score
 
-    def add_up_to(self, arrow: int, arch: _Arch) -> None:
+    def add_up_to(self, arrow: int, arch: _Arch):
         if arrow != self.last + 1:
             raise IndexError("arrow should be one further than the last seen")
 
@@ -420,7 +420,7 @@ class _Resolver:
         to_cache = self._arrows_to_cache(mask, start_arrow)
         cache_pos = 0
 
-        def cache_up_to(pos_end: int, best: _Arch) -> None:
+        def cache_up_to(pos_end: int, best: _Arch):
             nonlocal cache_pos
             for arrow in to_cache[cache_pos:pos_end]:
                 self.cache.setdefault(_unmasked_regions_before(mask, arrow), best)

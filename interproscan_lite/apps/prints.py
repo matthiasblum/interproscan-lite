@@ -27,7 +27,7 @@ class PRINTS(Application):
     data_files = {"pval": "prints.pval", "hierarchy": "FingerPRINTShierarchy.db"}
 
     def run(self, proteins, sequences, cpus):
-        hierarchy = parse_hierarchy(self.files["hierarchy"])
+        hierarchy = _parse_hierarchy(self.files["hierarchy"])
         results = {}
         chunksize = 64
         with ProcessPoolExecutor(
@@ -38,7 +38,7 @@ class PRINTS(Application):
         ) as pool:
             scans = pool.map(_scan, (p.sequence for p in proteins), chunksize=chunksize)
             for protein, hits in zip(proteins, scans):
-                if matches := postprocess(hits, hierarchy, self.name):
+                if matches := _postprocess(hits, hierarchy, self.name):
                     results[protein.md5] = matches
 
         return results
@@ -52,12 +52,12 @@ class HierarchyEntry:
     relatives: tuple[str, ...] = ()  # fingerprint names
 
 
-def _load_database(path: Path) -> None:
+def _load_database(path: Path):
     global _database
     _database = Database(path)
 
 
-def parse_hierarchy(path: Path) -> dict[str, HierarchyEntry]:
+def _parse_hierarchy(path: Path) -> dict[str, HierarchyEntry]:
     """Fingerprint name -> entry.
 
     Lines are `name|accession|E-value cutoff|minimum number of motifs|relatives`,
@@ -93,7 +93,7 @@ def _scan(sequence: str) -> list[Hit]:
     return hits[:MAX_HITS]
 
 
-def postprocess(
+def _postprocess(
     hits: list[Hit], hierarchy: dict[str, HierarchyEntry], library: str
 ) -> list[Match]:
     matches = []

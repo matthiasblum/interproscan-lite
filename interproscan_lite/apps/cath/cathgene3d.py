@@ -27,25 +27,14 @@ class CATHGene3D(Application):
     }
 
     def run(self, proteins, sequences, cpus):
-        families = load_family_map(self.files["families"])
+        families = _load_family_map(self.files["families"])
         regions = DiscontinuousRegions(self.files["regions"])
 
         hits = hmmsearch(
             self.hmm_path(), sequences, cpus=cpus, alignments=True, Z=65245, E=0.001
         )
         settings = Settings(worst_permissible_bitscore=25.0, min_dc_hmm_coverage=0.8)
-        return postprocess(hits, families, regions, settings)
-
-
-def load_family_map(path: Path) -> dict[str, str]:
-    """CATH domain ID -> superfamily (e.g. 1xq4A00 -> 2.60.40.1470)."""
-    families = {}
-    with open_text(path) as fh:
-        for line in fh:
-            domain, superfamily, _ = line.split("\t")
-            families[domain] = superfamily
-
-    return families
+        return _postprocess(hits, families, regions, settings)
 
 
 class DiscontinuousRegions:
@@ -60,7 +49,26 @@ class DiscontinuousRegions:
         return values[0] if values else None
 
 
-def postprocess(
+@dataclass(slots=True)
+class Assignment:
+    domain_id: str
+    superfamily: str
+    hit: ResolvedHit
+    regions: list[tuple[int, int]]  # residue ranges (inclusive)
+
+
+def _load_family_map(path: Path) -> dict[str, str]:
+    """CATH domain ID -> superfamily (e.g. 1xq4A00 -> 2.60.40.1470)."""
+    families = {}
+    with open_text(path) as fh:
+        for line in fh:
+            domain, superfamily, _ = line.split("\t")
+            families[domain] = superfamily
+
+    return families
+
+
+def _postprocess(
     hits: dict[str, list[Hit]],
     families: dict[str, str],
     regions: DiscontinuousRegions,
@@ -81,7 +89,7 @@ def postprocess(
 
         resolved = resolve(full_hits, settings)
 
-        assignments = assign_superfamilies(resolved, families, regions)
+        assignments = _assign_superfamilies(resolved, families, regions)
         if assignments:
             results[seq_id] = _to_matches(assignments, library)
 
@@ -103,14 +111,6 @@ def _full_hit(hit: Hit, dom: Domain, settings: Settings):
         settings,
         data=(hit, dom),
     )
-
-
-@dataclass(slots=True)
-class Assignment:
-    domain_id: str
-    superfamily: str
-    hit: ResolvedHit
-    regions: list[tuple[int, int]]  # residue ranges (inclusive)
 
 
 def _consecutive_runs(positions: list[int]) -> list[list[int]]:
@@ -175,7 +175,7 @@ def _split_discontinuous(
     return results
 
 
-def assign_superfamilies(
+def _assign_superfamilies(
     resolved: list[ResolvedHit], families: dict[str, str], regions: DiscontinuousRegions
 ) -> list[Assignment]:
     assignments = []

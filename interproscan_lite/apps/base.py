@@ -26,7 +26,7 @@ class Application(ABC):
         self.files = files
 
     @classmethod
-    def prepare(cls, app_dir: Path) -> None:
+    def prepare(cls, app_dir: Path):
         """Convert downloaded files, if searches need them in another format."""
 
     def hmm_path(self) -> Path:
@@ -35,7 +35,7 @@ class Application(ABC):
         h3m = hmm.with_name(hmm.name + ".h3m")
         return h3m if h3m.is_file() else hmm
 
-    def check(self) -> None:
+    def check(self):
         """Check external requirements (raise an exception if not met)."""
 
     @abstractmethod

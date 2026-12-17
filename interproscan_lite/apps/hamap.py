@@ -8,7 +8,7 @@ class HAMAP(Application):
     directory = "hamap"
     data_files = {"profiles": "profiles"}
 
-    def check(self) -> None:
+    def check(self):
         find_program("pfsearchV3")
 
     def run(self, proteins, sequences, cpus):

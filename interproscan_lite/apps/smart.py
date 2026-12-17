@@ -54,7 +54,7 @@ class SMART(Application):
 
         by_seq = {}
         for text in outputs:
-            for seq_id, matches in parse_hmmpfam(text, hmm_lengths, library).items():
+            for seq_id, matches in _parse_hmmpfam(text, hmm_lengths, library).items():
                 by_seq.setdefault(seq_id, {}).update(matches)
 
         results = {}
@@ -107,7 +107,7 @@ def _run_hmmpfam(program: str, hmm: Path, sequences: list[tuple[str, str]]) -> s
         ).stdout  # fmt: skip
 
 
-def parse_hmmpfam(
+def _parse_hmmpfam(
     text: str, hmm_lengths: dict[str, int], library: str
 ) -> dict[str, dict[str, Match]]:
     """Parse hmmpfam output: query sequence -> model accession -> match.

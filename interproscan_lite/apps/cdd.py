@@ -15,18 +15,18 @@ class CDD(Application):
     directory = "cdd"
     data_files = {"db": "db/Cdd_NCBI.pal", "data": "data"}
 
-    def check(self) -> None:
+    def check(self):
         find_program("rpsblast")
         find_program("rpsbproc")
 
     def run(self, proteins, sequences, cpus):
         database = self.files["db"].with_suffix("")  # Cdd_NCBI.pal -> Cdd_NCBI
         with write_fasta((p.md5, p.sequence) for p in proteins) as fasta:
-            lines = run_tools(fasta, database, self.files["data"], cpus)
-            return parse_rpsbproc(lines, self.name)
+            lines = _run_tools(fasta, database, self.files["data"], cpus)
+            return _parse_rpsbproc(lines, self.name)
 
 
-def run_tools(fasta: Path, database: Path, data: Path, threads: int) -> Iterator[str]:
+def _run_tools(fasta: Path, database: Path, data: Path, threads: int) -> Iterator[str]:
     """Output lines of rpsblast | rpsbproc"""
     rpsblast = [
         find_program("rpsblast"),
@@ -78,7 +78,7 @@ def run_tools(fasta: Path, database: Path, data: Path, threads: int) -> Iterator
             raise RuntimeError("\n".join(errors))
 
 
-def parse_rpsbproc(lines: Iterable[str], library: str) -> MatchesBySequence:
+def _parse_rpsbproc(lines: Iterable[str], library: str) -> MatchesBySequence:
     """Matches per sequence, from rpsbproc's output."""
     results: MatchesBySequence = {}
     sections: dict[str, list[list[str]]] = {}

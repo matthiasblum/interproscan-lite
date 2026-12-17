@@ -28,7 +28,7 @@ def read_fasta(path: Path) -> list[Protein]:
     header = seq_id = seq_descr = ""
     chunks = []
 
-    def flush() -> None:
+    def flush():
         if not header:
             return
 

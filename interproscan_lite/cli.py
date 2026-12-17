@@ -54,7 +54,7 @@ def _output(ctx, param, value: Path | None) -> Path:
         return value
 
 
-def _log(level: int) -> None:
+def _log(level: int):
     logging.basicConfig(
         level=level,
         format="%(asctime)s %(levelname)s %(message)s",

@@ -11,10 +11,10 @@ class NCBIfam(Application):
         hits = hmmsearch(
             self.hmm_path(), sequences, cpus=cpus, Z=61295632, bit_cutoffs="trusted"
         )
-        return postprocess(hits)
+        return _postprocess(hits)
 
 
-def postprocess(hits: dict[str, list[Hit]]) -> MatchesBySequence:
+def _postprocess(hits: dict[str, list[Hit]]) -> MatchesBySequence:
     matches: MatchesBySequence = {}
     for seq_id, seq_hits in hits.items():
         seq_matches = matches[seq_id] = []

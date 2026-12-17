@@ -32,10 +32,10 @@ def pfsearch(
     ):
         outputs = pool.map(search, profiles)
         lines = (line for output in outputs for line in output.splitlines())
-        return parse_pfsearch(lines, library)
+        return _parse_pfsearch(lines, library)
 
 
-def parse_pfsearch(lines: Iterable[str], library: str) -> dict[str, list[Match]]:
+def _parse_pfsearch(lines: Iterable[str], library: str) -> dict[str, list[Match]]:
     """Matches per sequence, with one location per line.
 
     Fields are: profile (``accession|name``), profile start and end, sequence,

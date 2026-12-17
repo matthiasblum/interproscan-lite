@@ -85,7 +85,7 @@ def _load_tables(model_tab: Path, cla: Path) -> Tables:
                     fm[model] = int(m.group(4))
                     sf[model] = int(m.group(3))
 
-    return Tables(sf, fm, sf_size, len(sf_size), totmods)                
+    return Tables(sf, fm, sf_size, len(sf_size), totmods)
 
 
 def _load_model_to_superfamily(model_tab: Path) -> dict[str, str]:

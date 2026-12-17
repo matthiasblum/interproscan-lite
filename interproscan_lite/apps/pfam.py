@@ -15,14 +15,14 @@ class Pfam(Application):
     data_files = {"hmm": "pfam_a.hmm", "dat": "pfam_a.dat"}
 
     def run(self, proteins, sequences, cpus):
-        nested = parse_dat(self.files["dat"])
+        nested = _parse_dat(self.files["dat"])
         hits = hmmsearch(
             self.hmm_path(), sequences, cpus=cpus, Z=61295632, bit_cutoffs="gathering"
         )
-        return postprocess(hits, nested)
+        return _postprocess(hits, nested)
 
 
-def parse_dat(path: Path) -> dict[str, list[str]]:
+def _parse_dat(path: Path) -> dict[str, list[str]]:
     """Return the accessions of the families that can be nested in each family."""
     name2acc = {}
     nested_names = {}
@@ -46,7 +46,7 @@ def parse_dat(path: Path) -> dict[str, list[str]]:
     return nested
 
 
-def postprocess(
+def _postprocess(
     hits: dict[str, list[Hit]], nested: dict[str, list[str]]
 ) -> MatchesBySequence:
     results: MatchesBySequence = {}

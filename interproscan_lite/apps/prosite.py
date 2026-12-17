@@ -55,7 +55,7 @@ class PROSITEPatterns(Application):
     directory = "prosite"
     data_files = {"patterns": "prosite_patterns.dat", "evaluator": "evaluator.dat"}
 
-    def check(self) -> None:
+    def check(self):
         find_program("pfsearchV3")
 
     def run(self, proteins, sequences, cpus):
@@ -98,7 +98,7 @@ class PROSITEPatterns(Application):
         with TemporaryDirectory() as tmp, ThreadPoolExecutor(cpus) as pool:
             confirmed = dict(zip(hits, pool.map(evaluate, hits), strict=True))
 
-        return postprocess(hits, confirmed, self.name)
+        return _postprocess(hits, confirmed, self.name)
 
 
 class PROSITEProfiles(Application):
@@ -106,7 +106,7 @@ class PROSITEProfiles(Application):
     directory = "prosite"
     data_files = {"profiles": "prosite_profiles", "skip": "skip_flagged_profiles.txt"}
 
-    def check(self) -> None:
+    def check(self):
         find_program("pfsearchV3")
 
     def run(self, proteins, sequences, cpus):
@@ -179,7 +179,7 @@ def _search_pattern(
     return matches
 
 
-def postprocess(
+def _postprocess(
     hits: dict[str, dict[str, list[tuple[int, int, str]]]],
     confirmed: dict[str, dict[str, list[tuple[int, int]]]],
     library: str,

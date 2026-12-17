@@ -39,10 +39,10 @@ class PANTHER(Application):
             E=0.001,
         )
         results = grafter.run((p.md5, p.sequence) for p in proteins)
-        return {r.query_id: [to_match(r, self.name, release)] for r in results}
+        return {r.query_id: [_to_match(r, self.name, release)] for r in results}
 
 
-def to_match(result: Result, library: str, paint_release: str) -> Match:
+def _to_match(result: Result, library: str, paint_release: str) -> Match:
     return Match(
         result.family,
         Signature(result.family, library),
