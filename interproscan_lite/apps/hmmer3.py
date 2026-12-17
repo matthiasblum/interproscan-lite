@@ -37,6 +37,18 @@ class Domain:
 
 
 @dataclass(slots=True)
+class ScanDomain:
+    """A domain as reported by `hmmscan`"""
+
+    model_name: str
+    i_evalue: float
+    ali_from: int
+    ali_to: int
+    hmm_from: int
+    target_alignment: str
+
+
+@dataclass(slots=True)
 class Hit:
     model_accession: str
     model_name: str
@@ -125,3 +137,84 @@ def _search(
 
 def _accession(hmm: HMM) -> str:
     return hmm.accession or hmm.name
+
+
+def hmmscan_like(
+    hmm_path: Path,
+    sequences: DigitalSequenceBlock,
+    *,
+    Z: float = 1,
+    E: float = 10.0,
+    domE: float = 10.0,
+    cpus: int = 0,
+    model_lengths: dict[str, int] | None = None,
+) -> dict[str, list[ScanDomain]]:
+    """Reproduce ``hmmscan -E <E> -Z <Z>`` domain tables using hmmsearch.
+
+    Scores of a (model, sequence) comparison do not depend on the search
+    direction, only the statistics do.
+
+    hmmscan computes:
+    * sequence E-values and domain independent E-values (i-Evalue) with
+      the given Z (set here explicitly),
+    * domain conditional E-values (c-Evalue), used for the domain
+      reporting threshold, with domZ = number of models reported for the
+      sequence, which we recompute per sequence,
+
+    and lists models by increasing lnP (ties broken by model name), each
+    with its domains in HMMER's order.
+    """
+    # seq name -> list of (lnP, model name, hit domains as (pvalue, ...))
+    by_seq = {}
+    options = {"Z": Z, "E": E, "domE": float("inf")}
+    for top_hits in _search(hmm_path, sequences, cpus, options):
+        query = top_hits.query
+        name = query.name
+        if model_lengths is not None:
+            model_lengths[name] = query.M
+
+        params = query.evalue_parameters
+        tau = params.f_tau
+        lam = params.f_lambda
+
+        for hit in top_hits:
+            if not hit.reported:
+                continue
+
+            domains = []
+            for dom in hit.domains:
+                ali = dom.alignment
+                domains.append(
+                    (
+                        dom.pvalue,
+                        ali.target_from,
+                        ali.target_to,
+                        ali.hmm_from,
+                        ali.target_sequence,
+                    )
+                )
+            lnp = _log_surv(hit.score, tau, lam)
+            by_seq.setdefault(hit.name, []).append((lnp, name.encode(), name, domains))
+
+    results = {}
+    for seq_id, hits in by_seq.items():
+        dom_z = float(len(hits))
+        hits.sort(key=lambda h: (h[0], h[1]))
+        scan_domains = results[seq_id] = []
+        for _lnp, _key, name, domains in hits:
+            for pvalue, ali_from, ali_to, hmm_from, aln in domains:
+                if pvalue * dom_z <= domE:  # c-Evalue (p7_pli_DomainReportable)
+                    i_evalue = pvalue * Z
+                    scan_domains.append(
+                        ScanDomain(name, i_evalue, ali_from, ali_to, hmm_from, aln)
+                    )
+
+    return results
+
+
+def _log_surv(score: float, tau: float, lam: float) -> float:
+    # esl_exp_logsurv(), as used by HMMER to compute lnP from a bit score
+    if score < tau:
+        return 0.0
+
+    return -lam * (score - tau)

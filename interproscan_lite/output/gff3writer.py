@@ -8,6 +8,7 @@ _DOMAIN_LIBRARIES = {
     "CDD",
     "PROSITE profiles",
     "SMART",
+    "SUPERFAMILY",
 }
 _MOTIF_LIBRARIES = {"PRINTS", "PROSITE patterns"}
 

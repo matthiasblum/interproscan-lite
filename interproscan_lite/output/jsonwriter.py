@@ -184,6 +184,25 @@ def _write_smart(match: Match) -> dict:
     return data
 
 
+def _write_superfamily(match: Match) -> dict:
+    return {
+        "signature": _signature(match.signature),
+        "model-ac": match.model_accession,
+        "source": match.source,
+        "locations": [
+            {
+                "start": loc.start,
+                "end": loc.end,
+                "representative": loc.representative,
+                "hmmLength": loc.hmm_length,
+                "evalue": loc.evalue,
+                "location-fragments": _fragments(loc.fragments),
+            }
+            for loc in match.locations
+        ],
+    }
+
+
 _WRITERS = {
     "cath-gene3d": _write_default,
     "cdd": _write_cdd,
@@ -197,6 +216,7 @@ _WRITERS = {
     "prosite profiles": _write_pftools,
     "sfld": _write_sfld,
     "smart": _write_smart,
+    "superfamily": _write_superfamily,
 }
 
 

@@ -11,13 +11,14 @@ from .prints import PRINTS
 from .prosite import PROSITEPatterns, PROSITEProfiles
 from .sfld import SFLD
 from .smart import SMART
+from .superfamily import SUPERFAMILY
 
 
 APPLICATIONS: dict[str, type[Application]] = {
     normalize(app.name): app 
     for app in (CATHGene3D, CDD, HAMAP, NCBIfam, PANTHER, Pfam,
                 PIRSF, PRINTS, PROSITEPatterns, PROSITEProfiles,
-                SFLD, SMART,)
+                SFLD, SMART, SUPERFAMILY)
 }  # fmt: skip
 
 
