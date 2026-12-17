@@ -1,0 +1,1059 @@
+{
+ "0001C5D32DCCB8E03267C370872E1694": [
+  {
+   "model_accession": "PR02059",
+   "signature": {
+    "accession": "PR02059",
+    "library": "PRINTS"
+   },
+   "evalue": 3.004e-45,
+   "locations": [
+    {
+     "start": 923,
+     "end": 938,
+     "score": 54.86,
+     "pvalue": 3.566e-07,
+     "motif_number": 1,
+     "fragments": [
+      {
+       "start": 923,
+       "end": 938,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 958,
+     "end": 973,
+     "score": 57.12,
+     "pvalue": 2.88e-08,
+     "motif_number": 2,
+     "fragments": [
+      {
+       "start": 958,
+       "end": 973,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 973,
+     "end": 995,
+     "score": 50.36,
+     "pvalue": 1.871e-10,
+     "motif_number": 3,
+     "fragments": [
+      {
+       "start": 973,
+       "end": 995,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 998,
+     "end": 1017,
+     "score": 45.56,
+     "pvalue": 2.179e-08,
+     "motif_number": 4,
+     "fragments": [
+      {
+       "start": 998,
+       "end": 1017,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 1044,
+     "end": 1061,
+     "score": 45.37,
+     "pvalue": 5.541e-09,
+     "motif_number": 5,
+     "fragments": [
+      {
+       "start": 1044,
+       "end": 1061,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 1067,
+     "end": 1091,
+     "score": 50.33,
+     "pvalue": 1.812e-11,
+     "motif_number": 6,
+     "fragments": [
+      {
+       "start": 1067,
+       "end": 1091,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ],
+   "graphscan": "IIIIII"
+  },
+  {
+   "model_accession": "PR00010",
+   "signature": {
+    "accession": "PR00010",
+    "library": "PRINTS"
+   },
+   "evalue": 2.319e-06,
+   "locations": [
+    {
+     "start": 487,
+     "end": 498,
+     "score": 58.63,
+     "pvalue": 1.997e-05,
+     "motif_number": 1,
+     "fragments": [
+      {
+       "start": 487,
+       "end": 498,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 641,
+     "end": 648,
+     "score": 60.29,
+     "pvalue": 0.001831,
+     "motif_number": 2,
+     "fragments": [
+      {
+       "start": 641,
+       "end": 648,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 649,
+     "end": 659,
+     "score": 46.42,
+     "pvalue": 0.0005004,
+     "motif_number": 3,
+     "fragments": [
+      {
+       "start": 649,
+       "end": 659,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 660,
+     "end": 666,
+     "score": 49.24,
+     "pvalue": 0.05706,
+     "motif_number": 4,
+     "fragments": [
+      {
+       "start": 660,
+       "end": 666,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ],
+   "graphscan": "IIII"
+  }
+ ],
+ "3A438AB37C86712A49D9CAAD549CA6B6": [
+  {
+   "model_accession": "PR00190",
+   "signature": {
+    "accession": "PR00190",
+    "library": "PRINTS"
+   },
+   "evalue": 2.034e-19,
+   "locations": [
+    {
+     "start": 27,
+     "end": 36,
+     "score": 49.28,
+     "pvalue": 0.001044,
+     "motif_number": 1,
+     "fragments": [
+      {
+       "start": 27,
+       "end": 36,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 124,
+     "end": 137,
+     "score": 56.37,
+     "pvalue": 8.997e-06,
+     "motif_number": 5,
+     "fragments": [
+      {
+       "start": 124,
+       "end": 137,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 149,
+     "end": 168,
+     "score": 63.97,
+     "pvalue": 4.423e-11,
+     "motif_number": 6,
+     "fragments": [
+      {
+       "start": 149,
+       "end": 168,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 245,
+     "end": 261,
+     "score": 56.08,
+     "pvalue": 3.541e-07,
+     "motif_number": 7,
+     "fragments": [
+      {
+       "start": 245,
+       "end": 261,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ],
+   "graphscan": "I...III"
+  }
+ ],
+ "581FA790C6CF5C710B0DD735833153AD": [
+  {
+   "model_accession": "PR00010",
+   "signature": {
+    "accession": "PR00010",
+    "library": "PRINTS"
+   },
+   "evalue": 6.028e-08,
+   "locations": [
+    {
+     "start": 214,
+     "end": 225,
+     "score": 57.55,
+     "pvalue": 1.894e-05,
+     "motif_number": 1,
+     "fragments": [
+      {
+       "start": 214,
+       "end": 225,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 340,
+     "end": 347,
+     "score": 59.41,
+     "pvalue": 0.002156,
+     "motif_number": 2,
+     "fragments": [
+      {
+       "start": 340,
+       "end": 347,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 538,
+     "end": 548,
+     "score": 56.36,
+     "pvalue": 2.546e-05,
+     "motif_number": 3,
+     "fragments": [
+      {
+       "start": 538,
+       "end": 548,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 625,
+     "end": 631,
+     "score": 53.78,
+     "pvalue": 0.02612,
+     "motif_number": 4,
+     "fragments": [
+      {
+       "start": 625,
+       "end": 631,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ],
+   "graphscan": "IIII"
+  }
+ ],
+ "6A1824AF6F5E142831D213F1B827420A": [
+  {
+   "model_accession": "PR01983",
+   "signature": {
+    "accession": "PR01983",
+    "library": "PRINTS"
+   },
+   "evalue": 5.06e-07,
+   "locations": [
+    {
+     "start": 237,
+     "end": 265,
+     "score": 46.44,
+     "pvalue": 3.837e-12,
+     "motif_number": 1,
+     "fragments": [
+      {
+       "start": 237,
+       "end": 265,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 1200,
+     "end": 1218,
+     "score": 23.68,
+     "pvalue": 0.07504,
+     "motif_number": 2,
+     "fragments": [
+      {
+       "start": 1200,
+       "end": 1218,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ],
+   "graphscan": "Ii..."
+  },
+  {
+   "model_accession": "PR00010",
+   "signature": {
+    "accession": "PR00010",
+    "library": "PRINTS"
+   },
+   "evalue": 1.003e-05,
+   "locations": [
+    {
+     "start": 185,
+     "end": 196,
+     "score": 49.61,
+     "pvalue": 8.108e-05,
+     "motif_number": 1,
+     "fragments": [
+      {
+       "start": 185,
+       "end": 196,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 235,
+     "end": 242,
+     "score": 48.38,
+     "pvalue": 0.02037,
+     "motif_number": 2,
+     "fragments": [
+      {
+       "start": 235,
+       "end": 242,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 243,
+     "end": 253,
+     "score": 52.09,
+     "pvalue": 0.000121,
+     "motif_number": 3,
+     "fragments": [
+      {
+       "start": 243,
+       "end": 253,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 1206,
+     "end": 1212,
+     "score": 57.48,
+     "pvalue": 0.0226,
+     "motif_number": 4,
+     "fragments": [
+      {
+       "start": 1206,
+       "end": 1212,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ],
+   "graphscan": "IIII"
+  }
+ ],
+ "84706F0EE2A4D23AE4050036E62DAC5D": [
+  {
+   "model_accession": "PR02059",
+   "signature": {
+    "accession": "PR02059",
+    "library": "PRINTS"
+   },
+   "evalue": 3.077e-45,
+   "locations": [
+    {
+     "start": 923,
+     "end": 938,
+     "score": 55.03,
+     "pvalue": 3.703e-07,
+     "motif_number": 1,
+     "fragments": [
+      {
+       "start": 923,
+       "end": 938,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 958,
+     "end": 973,
+     "score": 57.12,
+     "pvalue": 2.88e-08,
+     "motif_number": 2,
+     "fragments": [
+      {
+       "start": 958,
+       "end": 973,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 973,
+     "end": 995,
+     "score": 50.36,
+     "pvalue": 1.871e-10,
+     "motif_number": 3,
+     "fragments": [
+      {
+       "start": 973,
+       "end": 995,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 998,
+     "end": 1017,
+     "score": 45.83,
+     "pvalue": 1.732e-08,
+     "motif_number": 4,
+     "fragments": [
+      {
+       "start": 998,
+       "end": 1017,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 1044,
+     "end": 1061,
+     "score": 45.37,
+     "pvalue": 5.541e-09,
+     "motif_number": 5,
+     "fragments": [
+      {
+       "start": 1044,
+       "end": 1061,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 1067,
+     "end": 1091,
+     "score": 49.56,
+     "pvalue": 2.248e-11,
+     "motif_number": 6,
+     "fragments": [
+      {
+       "start": 1067,
+       "end": 1091,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ],
+   "graphscan": "IIIIII"
+  },
+  {
+   "model_accession": "PR00010",
+   "signature": {
+    "accession": "PR00010",
+    "library": "PRINTS"
+   },
+   "evalue": 3.442e-06,
+   "locations": [
+    {
+     "start": 487,
+     "end": 498,
+     "score": 58.63,
+     "pvalue": 1.997e-05,
+     "motif_number": 1,
+     "fragments": [
+      {
+       "start": 487,
+       "end": 498,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 641,
+     "end": 648,
+     "score": 60.29,
+     "pvalue": 0.001831,
+     "motif_number": 2,
+     "fragments": [
+      {
+       "start": 641,
+       "end": 648,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 649,
+     "end": 659,
+     "score": 46.42,
+     "pvalue": 0.0005004,
+     "motif_number": 3,
+     "fragments": [
+      {
+       "start": 649,
+       "end": 659,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 660,
+     "end": 666,
+     "score": 49.58,
+     "pvalue": 0.08469,
+     "motif_number": 4,
+     "fragments": [
+      {
+       "start": 660,
+       "end": 666,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ],
+   "graphscan": "IIII"
+  }
+ ],
+ "E144A5C53A9A5EA745B9E066433859A1": [
+  {
+   "model_accession": "PR01987",
+   "signature": {
+    "accession": "PR01987",
+    "library": "PRINTS"
+   },
+   "evalue": 2.128e-98,
+   "locations": [
+    {
+     "start": 1076,
+     "end": 1103,
+     "score": 89.61,
+     "pvalue": 1e-16,
+     "motif_number": 1,
+     "fragments": [
+      {
+       "start": 1076,
+       "end": 1103,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 1281,
+     "end": 1300,
+     "score": 79.55,
+     "pvalue": 2.215e-11,
+     "motif_number": 2,
+     "fragments": [
+      {
+       "start": 1281,
+       "end": 1300,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 1305,
+     "end": 1332,
+     "score": 93.51,
+     "pvalue": 1e-16,
+     "motif_number": 3,
+     "fragments": [
+      {
+       "start": 1305,
+       "end": 1332,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 1351,
+     "end": 1380,
+     "score": 81.52,
+     "pvalue": 1e-16,
+     "motif_number": 4,
+     "fragments": [
+      {
+       "start": 1351,
+       "end": 1380,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 1390,
+     "end": 1419,
+     "score": 95.45,
+     "pvalue": 1e-16,
+     "motif_number": 5,
+     "fragments": [
+      {
+       "start": 1390,
+       "end": 1419,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 1420,
+     "end": 1449,
+     "score": 87.58,
+     "pvalue": 1e-16,
+     "motif_number": 6,
+     "fragments": [
+      {
+       "start": 1420,
+       "end": 1449,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 1911,
+     "end": 1931,
+     "score": 84.42,
+     "pvalue": 2.129e-13,
+     "motif_number": 7,
+     "fragments": [
+      {
+       "start": 1911,
+       "end": 1931,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ],
+   "graphscan": "IIIIIII"
+  },
+  {
+   "model_accession": "PR01983",
+   "signature": {
+    "accession": "PR01983",
+    "library": "PRINTS"
+   },
+   "evalue": 3.305e-44,
+   "locations": [
+    {
+     "start": 486,
+     "end": 514,
+     "score": 56.49,
+     "pvalue": 1.421e-14,
+     "motif_number": 1,
+     "fragments": [
+      {
+       "start": 486,
+       "end": 514,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 1224,
+     "end": 1242,
+     "score": 58.68,
+     "pvalue": 1.891e-09,
+     "motif_number": 2,
+     "fragments": [
+      {
+       "start": 1224,
+       "end": 1242,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 1311,
+     "end": 1331,
+     "score": 43.49,
+     "pvalue": 1.91e-08,
+     "motif_number": 3,
+     "fragments": [
+      {
+       "start": 1311,
+       "end": 1331,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 1376,
+     "end": 1388,
+     "score": 42.82,
+     "pvalue": 0.0003851,
+     "motif_number": 4,
+     "fragments": [
+      {
+       "start": 1376,
+       "end": 1388,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 1751,
+     "end": 1780,
+     "score": 63.06,
+     "pvalue": 2.22e-16,
+     "motif_number": 5,
+     "fragments": [
+      {
+       "start": 1751,
+       "end": 1780,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ],
+   "graphscan": "IIIII"
+  },
+  {
+   "model_accession": "PR00010",
+   "signature": {
+    "accession": "PR00010",
+    "library": "PRINTS"
+   },
+   "evalue": 3.037e-05,
+   "locations": [
+    {
+     "start": 510,
+     "end": 521,
+     "score": 50.29,
+     "pvalue": 9.634e-05,
+     "motif_number": 1,
+     "fragments": [
+      {
+       "start": 510,
+       "end": 521,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 776,
+     "end": 783,
+     "score": 46.62,
+     "pvalue": 0.02578,
+     "motif_number": 2,
+     "fragments": [
+      {
+       "start": 776,
+       "end": 783,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 908,
+     "end": 918,
+     "score": 54.65,
+     "pvalue": 8.892e-05,
+     "motif_number": 3,
+     "fragments": [
+      {
+       "start": 908,
+       "end": 918,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 1035,
+     "end": 1041,
+     "score": 52.27,
+     "pvalue": 0.06194,
+     "motif_number": 4,
+     "fragments": [
+      {
+       "start": 1035,
+       "end": 1041,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ],
+   "graphscan": "IIII"
+  }
+ ],
+ "E3CA42C1029FAEB031FE9B49E9744670": [
+  {
+   "model_accession": "PR02059",
+   "signature": {
+    "accession": "PR02059",
+    "library": "PRINTS"
+   },
+   "evalue": 2.907e-45,
+   "locations": [
+    {
+     "start": 923,
+     "end": 938,
+     "score": 53.99,
+     "pvalue": 3.436e-07,
+     "motif_number": 1,
+     "fragments": [
+      {
+       "start": 923,
+       "end": 938,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 958,
+     "end": 973,
+     "score": 57.12,
+     "pvalue": 2.883e-08,
+     "motif_number": 2,
+     "fragments": [
+      {
+       "start": 958,
+       "end": 973,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 973,
+     "end": 995,
+     "score": 50.36,
+     "pvalue": 1.872e-10,
+     "motif_number": 3,
+     "fragments": [
+      {
+       "start": 973,
+       "end": 995,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 998,
+     "end": 1017,
+     "score": 45.56,
+     "pvalue": 2.18e-08,
+     "motif_number": 4,
+     "fragments": [
+      {
+       "start": 998,
+       "end": 1017,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 1044,
+     "end": 1061,
+     "score": 45.37,
+     "pvalue": 5.545e-09,
+     "motif_number": 5,
+     "fragments": [
+      {
+       "start": 1044,
+       "end": 1061,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 1067,
+     "end": 1091,
+     "score": 50.33,
+     "pvalue": 1.813e-11,
+     "motif_number": 6,
+     "fragments": [
+      {
+       "start": 1067,
+       "end": 1091,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ],
+   "graphscan": "IIIIII"
+  },
+  {
+   "model_accession": "PR00010",
+   "signature": {
+    "accession": "PR00010",
+    "library": "PRINTS"
+   },
+   "evalue": 2.326e-06,
+   "locations": [
+    {
+     "start": 487,
+     "end": 498,
+     "score": 58.63,
+     "pvalue": 1.999e-05,
+     "motif_number": 1,
+     "fragments": [
+      {
+       "start": 487,
+       "end": 498,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 641,
+     "end": 648,
+     "score": 60.29,
+     "pvalue": 0.001833,
+     "motif_number": 2,
+     "fragments": [
+      {
+       "start": 641,
+       "end": 648,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 649,
+     "end": 659,
+     "score": 46.42,
+     "pvalue": 0.0005008,
+     "motif_number": 3,
+     "fragments": [
+      {
+       "start": 649,
+       "end": 659,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 660,
+     "end": 666,
+     "score": 49.24,
+     "pvalue": 0.05711,
+     "motif_number": 4,
+     "fragments": [
+      {
+       "start": 660,
+       "end": 666,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ],
+   "graphscan": "IIII"
+  }
+ ]
+}
