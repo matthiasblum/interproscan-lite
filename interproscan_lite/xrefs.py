@@ -39,6 +39,15 @@ class XRefs:
         if interpro_acc:
             sig.entry = self._entry(interpro_acc)
 
+        node = match.tree_node
+        if node:
+            # PAINT annotations can be more recent than InterPro: skip unknown terms
+            node.go_xrefs = [
+                self._go_xref(go_id)
+                for go_id in node.go_terms
+                if go_id in self.go_terms
+            ]
+
     def _go_xref(self, go_id: str) -> GoXRef:
         name, category = self.go_terms[go_id]
         return GoXRef(name, GO_CATEGORIES[category], go_id)

@@ -8,7 +8,8 @@ from .base import Application
 # No warning when a sequence cannot be grafted: its match is reported without a subfamily
 logging.getLogger("treegrafter").setLevel(logging.ERROR)
 
-# Set to None to disable
+# File from PANTHER, used instead of InterPro's JSON files 
+# if it is in PAINT_Annotations. Set to None to disable
 PAINT_FILE = "PAINT_TreeGrafter_Annotations_{}.txt.gz"
 
 
@@ -25,9 +26,9 @@ class PANTHER(Application):
         paint = self.files["paint"]
         release = None
         if PAINT_FILE is not None:
-            paths = paint.parent.glob(PAINT_FILE.format("????-??-??"))
+            paths = sorted(paint.glob(PAINT_FILE.format("????-??-??")))
             if paths:
-                paint = sorted(paths)[-1]
+                paint = paths[-1]
                 release = paint.name.removesuffix(".txt.gz")[-10:]
 
         grafter = TreeGrafter(
@@ -42,7 +43,7 @@ class PANTHER(Application):
         return {r.query_id: [_to_match(r, self.name, release)] for r in results}
 
 
-def _to_match(result: Result, library: str, paint_release: str) -> Match:
+def _to_match(result: Result, library: str, paint_release: str | None) -> Match:
     return Match(
         result.family,
         Signature(result.family, library),

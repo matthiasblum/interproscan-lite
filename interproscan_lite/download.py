@@ -242,12 +242,12 @@ def _download_paint(directory: Path):
     """Download the most recent PAINT release for a version of PANTHER, unless it was downloaded earlier"""
     base_url = f"{PAINT_URL}/{directory.name}"
     name = "PAINT_TreeGrafter_Annotations_TOTAL.txt.gz"
+    paint_dir = directory / panther.PANTHER.data_files["paint"]
 
     data = _request(f"{base_url}/")[1].decode()
     releases = set(re.findall(r'href="(\d{4}-\d\d-\d\d)/"', data))
-    release = None
     for release in sorted(releases, reverse=True):
-        output = directory / panther.PAINT_FILE.format(release)
+        output = paint_dir / panther.PAINT_FILE.format(release)
         if output.exists():
             return
 
@@ -257,15 +257,12 @@ def _download_paint(directory: Path):
             break
     else:
         logger.warning("no PAINT release with annotations in %s", base_url)
-
-    if not release:
-        logger.warning("no PAINT release with annotations in %s", base_url)
         return
 
     logger.info("downloading PAINT release %s", release)
     url = f"{base_url}/{release}/{name}"
     _, data = _request(url)
-    tmp = directory / f".{name}"
+    tmp = paint_dir / f".{name}"
     tmp.write_bytes(data)
     # There is no checksum: check that it can be read
     paint.read(tmp)
