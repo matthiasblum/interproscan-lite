@@ -20,9 +20,9 @@ Public License for more details.
 
 import math
 import re
+from collections.abc import Iterable
 from bisect import bisect_right
 from dataclasses import dataclass, field
-from typing import Iterable
 
 
 @dataclass(frozen=True, slots=True)
