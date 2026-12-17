@@ -10,6 +10,28 @@ readme = "README.md"
 requires-python = ">=3.12"
 license = "GPL-3.0-or-later"
 license-files = ["LICENSE"]
+authors = [{ name = "Matthias Blum", email = "contact@matthiasblum.fr" }]
+keywords = [
+    "InterPro",
+    "InterProScan",
+    "bioinformatics",
+    "protein domains",
+    "protein families",
+    "sequence analysis",
+]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Environment :: Console",
+    "Intended Audience :: Science/Research",
+    "Operating System :: MacOS",
+    "Operating System :: POSIX :: Linux",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "Topic :: Scientific/Engineering :: Bio-Informatics",
+]
 dependencies = [
     "click>=8.1",
     "fingerprintscan>=3.598",
@@ -18,5 +40,19 @@ dependencies = [
     "treegrafter>=0.1.0",
 ]
 
+[project.optional-dependencies]
+test = ["pytest>=8"]
+
+[project.urls]
+Repository = "https://github.com/matthiasblum/interproscan-lite"
+Issues = "https://github.com/matthiasblum/interproscan-lite/issues"
+
 [project.scripts]
 interproscan-lite = "interproscan_lite.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["interproscan_lite*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = ["network: downloads data"]
