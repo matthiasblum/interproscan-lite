@@ -24,7 +24,7 @@ from tqdm.contrib.logging import logging_redirect_tqdm
 from tqdm.utils import CallbackIOWrapper
 from treegrafter import paint
 
-from .apps import APPLICATIONS, panther
+from .apps import APPLICATIONS, Application, panther
 from .datadir import DataDir, version_key, INTERPRO_FILES
 from .errors import DataError
 
@@ -42,7 +42,12 @@ def download(
     interpro: str = "latest",
     quiet: bool = False,
     press: bool = True,
+    applications: list[type[Application]] | None = None,
 ):
+    """Download InterPro and the data of applications (default: all)"""
+    if applications is None:
+        applications = list(APPLICATIONS.values())
+
     versions = _get_interpro_versions()
     if interpro == "latest":
         interpro = versions[-1]
@@ -57,7 +62,6 @@ def download(
         _install(root, [("interpro", interpro)], quiet, False)
 
     data = DataDir.open(root, interpro)
-    applications = APPLICATIONS.values()
     for app in applications:
         app.prepare(data.app_dir(app))
     missing = [
