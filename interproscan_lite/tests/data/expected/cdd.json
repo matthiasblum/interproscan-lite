@@ -1,0 +1,4581 @@
+{
+ "0001C5D32DCCB8E03267C370872E1694": [
+  {
+   "model_accession": "cd00054",
+   "signature": {
+    "accession": "cd00054",
+    "library": "CDD"
+   },
+   "locations": [
+    {
+     "start": 629,
+     "end": 665,
+     "evalue": 2.149e-12,
+     "score": 49.94,
+     "fragments": [
+      {
+       "start": 629,
+       "end": 665,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "sites": [
+      {
+       "description": "Ca2+ binding site",
+       "locations": [
+        {
+         "residue": "N",
+         "start": 629,
+         "end": 629
+        },
+        {
+         "residue": "D",
+         "start": 632,
+         "end": 632
+        },
+        {
+         "residue": "D",
+         "start": 646,
+         "end": 646
+        }
+       ]
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 487,
+     "end": 523,
+     "evalue": 1.159e-11,
+     "score": 48.02,
+     "fragments": [
+      {
+       "start": 487,
+       "end": 523,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "sites": [
+      {
+       "description": "Ca2+ binding site",
+       "locations": [
+        {
+         "residue": "D",
+         "start": 487,
+         "end": 487
+        },
+        {
+         "residue": "E",
+         "start": 490,
+         "end": 490
+        },
+        {
+         "residue": "N",
+         "start": 504,
+         "end": 504
+        }
+       ]
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 374,
+     "end": 410,
+     "evalue": 5.452e-11,
+     "score": 46.09,
+     "fragments": [
+      {
+       "start": 374,
+       "end": 410,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "sites": [
+      {
+       "description": "Ca2+ binding site",
+       "locations": [
+        {
+         "residue": "N",
+         "start": 374,
+         "end": 374
+        },
+        {
+         "residue": "D",
+         "start": 377,
+         "end": 377
+        },
+        {
+         "residue": "D",
+         "start": 391,
+         "end": 391
+        }
+       ]
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 450,
+     "end": 485,
+     "evalue": 1.371e-10,
+     "score": 44.94,
+     "fragments": [
+      {
+       "start": 450,
+       "end": 485,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "sites": [
+      {
+       "description": "Ca2+ binding site",
+       "locations": [
+        {
+         "residue": "N",
+         "start": 450,
+         "end": 450
+        },
+        {
+         "residue": "D",
+         "start": 453,
+         "end": 453
+        },
+        {
+         "residue": "D",
+         "start": 466,
+         "end": 466
+        }
+       ]
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 820,
+     "end": 855,
+     "evalue": 1.384e-10,
+     "score": 44.94,
+     "fragments": [
+      {
+       "start": 820,
+       "end": 855,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "sites": [
+      {
+       "description": "Ca2+ binding site",
+       "locations": [
+        {
+         "residue": "N",
+         "start": 820,
+         "end": 820
+        },
+        {
+         "residue": "E",
+         "start": 823,
+         "end": 823
+        },
+        {
+         "residue": "D",
+         "start": 837,
+         "end": 837
+        }
+       ]
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 667,
+     "end": 702,
+     "evalue": 4.363e-10,
+     "score": 43.39,
+     "fragments": [
+      {
+       "start": 667,
+       "end": 702,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "sites": [
+      {
+       "description": "Ca2+ binding site",
+       "locations": [
+        {
+         "residue": "N",
+         "start": 667,
+         "end": 667
+        },
+        {
+         "residue": "D",
+         "start": 670,
+         "end": 670
+        },
+        {
+         "residue": "D",
+         "start": 684,
+         "end": 684
+        }
+       ]
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 296,
+     "end": 334,
+     "evalue": 4.86e-10,
+     "score": 43.39,
+     "fragments": [
+      {
+       "start": 296,
+       "end": 334,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "sites": [
+      {
+       "description": "Ca2+ binding site",
+       "locations": [
+        {
+         "residue": "D",
+         "start": 296,
+         "end": 296
+        },
+        {
+         "residue": "Y",
+         "start": 299,
+         "end": 299
+        },
+        {
+         "residue": "N",
+         "start": 314,
+         "end": 314
+        }
+       ]
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 782,
+     "end": 817,
+     "evalue": 7.413e-10,
+     "score": 42.62,
+     "fragments": [
+      {
+       "start": 782,
+       "end": 817,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "sites": [
+      {
+       "description": "Ca2+ binding site",
+       "locations": [
+        {
+         "residue": "N",
+         "start": 782,
+         "end": 782
+        },
+        {
+         "residue": "D",
+         "start": 785,
+         "end": 785
+        },
+        {
+         "residue": "D",
+         "start": 799,
+         "end": 799
+        }
+       ]
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 525,
+     "end": 560,
+     "evalue": 9.021e-10,
+     "score": 42.62,
+     "fragments": [
+      {
+       "start": 525,
+       "end": 560,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "sites": [
+      {
+       "description": "Ca2+ binding site",
+       "locations": [
+        {
+         "residue": "D",
+         "start": 525,
+         "end": 525
+        },
+        {
+         "residue": "Y",
+         "start": 528,
+         "end": 528
+        },
+        {
+         "residue": "N",
+         "start": 542,
+         "end": 542
+        }
+       ]
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 412,
+     "end": 447,
+     "evalue": 3.527e-08,
+     "score": 38.0,
+     "fragments": [
+      {
+       "start": 412,
+       "end": 447,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "sites": [
+      {
+       "description": "Ca2+ binding site",
+       "locations": [
+        {
+         "residue": "D",
+         "start": 412,
+         "end": 412
+        },
+        {
+         "residue": "E",
+         "start": 415,
+         "end": 415
+        },
+        {
+         "residue": "N",
+         "start": 429,
+         "end": 429
+        }
+       ]
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 750,
+     "end": 780,
+     "evalue": 6e-08,
+     "score": 37.62,
+     "fragments": [
+      {
+       "start": 750,
+       "end": 780,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 343,
+     "end": 371,
+     "evalue": 1.918e-07,
+     "score": 36.08,
+     "fragments": [
+      {
+       "start": 343,
+       "end": 371,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 714,
+     "end": 740,
+     "evalue": 2.454e-07,
+     "score": 35.69,
+     "fragments": [
+      {
+       "start": 714,
+       "end": 740,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 595,
+     "end": 626,
+     "evalue": 1.337e-05,
+     "score": 30.68,
+     "fragments": [
+      {
+       "start": 595,
+       "end": 626,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  }
+ ],
+ "04A129E51F351B91B6373645AFDBCC58": [
+  {
+   "model_accession": "cd00427",
+   "signature": {
+    "accession": "cd00427",
+    "library": "CDD"
+   },
+   "locations": [
+    {
+     "start": 4,
+     "end": 59,
+     "evalue": 5.811e-20,
+     "score": 63.28,
+     "fragments": [
+      {
+       "start": 4,
+       "end": 59,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "sites": [
+      {
+       "description": "23S rRNA interface",
+       "locations": [
+        {
+         "residue": "K",
+         "start": 4,
+         "end": 4
+        },
+        {
+         "residue": "R",
+         "start": 7,
+         "end": 7
+        },
+        {
+         "residue": "A",
+         "start": 41,
+         "end": 41
+        },
+        {
+         "residue": "A",
+         "start": 51,
+         "end": 51
+        },
+        {
+         "residue": "R",
+         "start": 52,
+         "end": 52
+        },
+        {
+         "residue": "K",
+         "start": 54,
+         "end": 54
+        },
+        {
+         "residue": "T",
+         "start": 55,
+         "end": 55
+        },
+        {
+         "residue": "E",
+         "start": 59,
+         "end": 59
+        }
+       ]
+      },
+      {
+       "description": "L23 interface",
+       "locations": [
+        {
+         "residue": "F",
+         "start": 26,
+         "end": 26
+        },
+        {
+         "residue": "R",
+         "start": 29,
+         "end": 29
+        },
+        {
+         "residue": "F",
+         "start": 30,
+         "end": 30
+        }
+       ]
+      },
+      {
+       "description": "trigger factor interaction site",
+       "locations": [
+        {
+         "residue": "A",
+         "start": 33,
+         "end": 33
+        },
+        {
+         "residue": "T",
+         "start": 34,
+         "end": 34
+        }
+       ]
+      },
+      {
+       "description": "signal recognition particle (SRP54) interaction site",
+       "locations": [
+        {
+         "residue": "D",
+         "start": 20,
+         "end": 20
+        },
+        {
+         "residue": "E",
+         "start": 24,
+         "end": 24
+        },
+        {
+         "residue": "N",
+         "start": 27,
+         "end": 27
+        },
+        {
+         "residue": "Q",
+         "start": 31,
+         "end": 31
+        },
+        {
+         "residue": "T",
+         "start": 46,
+         "end": 46
+        }
+       ]
+      },
+      {
+       "description": "putative translocon interaction site",
+       "locations": [
+        {
+         "residue": "K",
+         "start": 4,
+         "end": 4
+        },
+        {
+         "residue": "E",
+         "start": 5,
+         "end": 5
+        },
+        {
+         "residue": "I",
+         "start": 6,
+         "end": 6
+        },
+        {
+         "residue": "E",
+         "start": 8,
+         "end": 8
+        },
+        {
+         "residue": "D",
+         "start": 12,
+         "end": 12
+        },
+        {
+         "residue": "E",
+         "start": 13,
+         "end": 13
+        },
+        {
+         "residue": "R",
+         "start": 15,
+         "end": 15
+        },
+        {
+         "residue": "R",
+         "start": 16,
+         "end": 16
+        },
+        {
+         "residue": "D",
+         "start": 19,
+         "end": 19
+        },
+        {
+         "residue": "D",
+         "start": 20,
+         "end": 20
+        },
+        {
+         "residue": "Q",
+         "start": 23,
+         "end": 23
+        },
+        {
+         "residue": "E",
+         "start": 24,
+         "end": 24
+        },
+        {
+         "residue": "N",
+         "start": 27,
+         "end": 27
+        },
+        {
+         "residue": "F",
+         "start": 30,
+         "end": 30
+        },
+        {
+         "residue": "Q",
+         "start": 31,
+         "end": 31
+        },
+        {
+         "residue": "N",
+         "start": 39,
+         "end": 39
+        },
+        {
+         "residue": "R",
+         "start": 42,
+         "end": 42
+        },
+        {
+         "residue": "T",
+         "start": 46,
+         "end": 46
+        },
+        {
+         "residue": "E",
+         "start": 49,
+         "end": 49
+        },
+        {
+         "residue": "V",
+         "start": 50,
+         "end": 50
+        },
+        {
+         "residue": "L",
+         "start": 53,
+         "end": 53
+        },
+        {
+         "residue": "K",
+         "start": 54,
+         "end": 54
+        },
+        {
+         "residue": "L",
+         "start": 57,
+         "end": 57
+        }
+       ]
+      }
+     ],
+     "representative": false
+    }
+   ]
+  }
+ ],
+ "117CEB1BE3E5D12924288368B4213376": [
+  {
+   "model_accession": "cd00051",
+   "signature": {
+    "accession": "cd00051",
+    "library": "CDD"
+   },
+   "locations": [
+    {
+     "start": 824,
+     "end": 885,
+     "evalue": 3.537e-18,
+     "score": 67.57,
+     "fragments": [
+      {
+       "start": 824,
+       "end": 885,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "sites": [
+      {
+       "description": "Ca2+ binding site",
+       "locations": [
+        {
+         "residue": "D",
+         "start": 832,
+         "end": 832
+        },
+        {
+         "residue": "D",
+         "start": 834,
+         "end": 834
+        },
+        {
+         "residue": "N",
+         "start": 836,
+         "end": 836
+        },
+        {
+         "residue": "E",
+         "start": 843,
+         "end": 843
+        },
+        {
+         "residue": "D",
+         "start": 868,
+         "end": 868
+        },
+        {
+         "residue": "D",
+         "start": 870,
+         "end": 870
+        },
+        {
+         "residue": "N",
+         "start": 872,
+         "end": 872
+        },
+        {
+         "residue": "E",
+         "start": 879,
+         "end": 879
+        }
+       ]
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 861,
+     "end": 919,
+     "evalue": 1.595e-11,
+     "score": 48.7,
+     "fragments": [
+      {
+       "start": 861,
+       "end": 919,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  }
+ ],
+ "427B0012F5464BDD5B2C4F015A5CB648": [
+  {
+   "model_accession": "cd12092",
+   "signature": {
+    "accession": "cd12092",
+    "library": "CDD"
+   },
+   "locations": [
+    {
+     "start": 642,
+     "end": 685,
+     "evalue": 3.121e-25,
+     "score": 86.75,
+     "fragments": [
+      {
+       "start": 642,
+       "end": 685,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "sites": [
+      {
+       "description": "homodimer interface",
+       "locations": [
+        {
+         "residue": "S",
+         "start": 642,
+         "end": 642
+        },
+        {
+         "residue": "T",
+         "start": 643,
+         "end": 643
+        },
+        {
+         "residue": "P",
+         "start": 645,
+         "end": 645
+        },
+        {
+         "residue": "Q",
+         "start": 646,
+         "end": 646
+        },
+        {
+         "residue": "H",
+         "start": 647,
+         "end": 647
+        },
+        {
+         "residue": "A",
+         "start": 648,
+         "end": 648
+        },
+        {
+         "residue": "P",
+         "start": 651,
+         "end": 651
+        },
+        {
+         "residue": "L",
+         "start": 652,
+         "end": 652
+        },
+        {
+         "residue": "A",
+         "start": 655,
+         "end": 655
+        },
+        {
+         "residue": "G",
+         "start": 656,
+         "end": 656
+        },
+        {
+         "residue": "G",
+         "start": 659,
+         "end": 659
+        },
+        {
+         "residue": "G",
+         "start": 660,
+         "end": 660
+        },
+        {
+         "residue": "I",
+         "start": 663,
+         "end": 663
+        },
+        {
+         "residue": "L",
+         "start": 664,
+         "end": 664
+        },
+        {
+         "residue": "V",
+         "start": 667,
+         "end": 667
+        },
+        {
+         "residue": "F",
+         "start": 671,
+         "end": 671
+        }
+       ]
+      }
+     ],
+     "representative": false
+    }
+   ]
+  }
+ ],
+ "581FA790C6CF5C710B0DD735833153AD": [
+  {
+   "model_accession": "cd00054",
+   "signature": {
+    "accession": "cd00054",
+    "library": "CDD"
+   },
+   "locations": [
+    {
+     "start": 366,
+     "end": 402,
+     "evalue": 1.86e-12,
+     "score": 49.94,
+     "fragments": [
+      {
+       "start": 366,
+       "end": 402,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "sites": [
+      {
+       "description": "Ca2+ binding site",
+       "locations": [
+        {
+         "residue": "N",
+         "start": 366,
+         "end": 366
+        },
+        {
+         "residue": "E",
+         "start": 369,
+         "end": 369
+        },
+        {
+         "residue": "D",
+         "start": 383,
+         "end": 383
+        }
+       ]
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 708,
+     "end": 744,
+     "evalue": 2.947e-12,
+     "score": 49.56,
+     "fragments": [
+      {
+       "start": 708,
+       "end": 744,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "sites": [
+      {
+       "description": "Ca2+ binding site",
+       "locations": [
+        {
+         "residue": "N",
+         "start": 708,
+         "end": 708
+        },
+        {
+         "residue": "E",
+         "start": 711,
+         "end": 711
+        },
+        {
+         "residue": "D",
+         "start": 725,
+         "end": 725
+        }
+       ]
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 290,
+     "end": 326,
+     "evalue": 3.283e-12,
+     "score": 49.17,
+     "fragments": [
+      {
+       "start": 290,
+       "end": 326,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "sites": [
+      {
+       "description": "Ca2+ binding site",
+       "locations": [
+        {
+         "residue": "N",
+         "start": 290,
+         "end": 290
+        },
+        {
+         "residue": "E",
+         "start": 293,
+         "end": 293
+        },
+        {
+         "residue": "D",
+         "start": 307,
+         "end": 307
+        }
+       ]
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 784,
+     "end": 820,
+     "evalue": 3.916e-12,
+     "score": 49.17,
+     "fragments": [
+      {
+       "start": 784,
+       "end": 820,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "sites": [
+      {
+       "description": "Ca2+ binding site",
+       "locations": [
+        {
+         "residue": "D",
+         "start": 784,
+         "end": 784
+        },
+        {
+         "residue": "E",
+         "start": 787,
+         "end": 787
+        },
+        {
+         "residue": "D",
+         "start": 801,
+         "end": 801
+        }
+       ]
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 404,
+     "end": 440,
+     "evalue": 1.208e-11,
+     "score": 47.63,
+     "fragments": [
+      {
+       "start": 404,
+       "end": 440,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "sites": [
+      {
+       "description": "Ca2+ binding site",
+       "locations": [
+        {
+         "residue": "D",
+         "start": 404,
+         "end": 404
+        },
+        {
+         "residue": "E",
+         "start": 407,
+         "end": 407
+        },
+        {
+         "residue": "D",
+         "start": 421,
+         "end": 421
+        }
+       ]
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 480,
+     "end": 516,
+     "evalue": 1.669e-11,
+     "score": 47.25,
+     "fragments": [
+      {
+       "start": 480,
+       "end": 516,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "sites": [
+      {
+       "description": "Ca2+ binding site",
+       "locations": [
+        {
+         "residue": "D",
+         "start": 480,
+         "end": 480
+        },
+        {
+         "residue": "E",
+         "start": 483,
+         "end": 483
+        },
+        {
+         "residue": "D",
+         "start": 497,
+         "end": 497
+        }
+       ]
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 822,
+     "end": 858,
+     "evalue": 2.399e-11,
+     "score": 46.86,
+     "fragments": [
+      {
+       "start": 822,
+       "end": 858,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "sites": [
+      {
+       "description": "Ca2+ binding site",
+       "locations": [
+        {
+         "residue": "N",
+         "start": 822,
+         "end": 822
+        },
+        {
+         "residue": "E",
+         "start": 825,
+         "end": 825
+        },
+        {
+         "residue": "D",
+         "start": 839,
+         "end": 839
+        }
+       ]
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 898,
+     "end": 934,
+     "evalue": 2.699e-11,
+     "score": 46.86,
+     "fragments": [
+      {
+       "start": 898,
+       "end": 934,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "sites": [
+      {
+       "description": "Ca2+ binding site",
+       "locations": [
+        {
+         "residue": "D",
+         "start": 898,
+         "end": 898
+        },
+        {
+         "residue": "E",
+         "start": 901,
+         "end": 901
+        },
+        {
+         "residue": "D",
+         "start": 915,
+         "end": 915
+        }
+       ]
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 214,
+     "end": 250,
+     "evalue": 2.977e-11,
+     "score": 46.48,
+     "fragments": [
+      {
+       "start": 214,
+       "end": 250,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "sites": [
+      {
+       "description": "Ca2+ binding site",
+       "locations": [
+        {
+         "residue": "D",
+         "start": 214,
+         "end": 214
+        },
+        {
+         "residue": "E",
+         "start": 217,
+         "end": 217
+        },
+        {
+         "residue": "D",
+         "start": 231,
+         "end": 231
+        }
+       ]
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 518,
+     "end": 554,
+     "evalue": 6.522e-11,
+     "score": 45.71,
+     "fragments": [
+      {
+       "start": 518,
+       "end": 554,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "sites": [
+      {
+       "description": "Ca2+ binding site",
+       "locations": [
+        {
+         "residue": "D",
+         "start": 518,
+         "end": 518
+        },
+        {
+         "residue": "E",
+         "start": 521,
+         "end": 521
+        },
+        {
+         "residue": "D",
+         "start": 535,
+         "end": 535
+        }
+       ]
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 442,
+     "end": 478,
+     "evalue": 8.839e-11,
+     "score": 45.32,
+     "fragments": [
+      {
+       "start": 442,
+       "end": 478,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "sites": [
+      {
+       "description": "Ca2+ binding site",
+       "locations": [
+        {
+         "residue": "N",
+         "start": 442,
+         "end": 442
+        },
+        {
+         "residue": "E",
+         "start": 445,
+         "end": 445
+        },
+        {
+         "residue": "D",
+         "start": 459,
+         "end": 459
+        }
+       ]
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 252,
+     "end": 288,
+     "evalue": 1.64e-10,
+     "score": 44.55,
+     "fragments": [
+      {
+       "start": 252,
+       "end": 288,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "sites": [
+      {
+       "description": "Ca2+ binding site",
+       "locations": [
+        {
+         "residue": "N",
+         "start": 252,
+         "end": 252
+        },
+        {
+         "residue": "E",
+         "start": 255,
+         "end": 255
+        },
+        {
+         "residue": "D",
+         "start": 269,
+         "end": 269
+        }
+       ]
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 671,
+     "end": 706,
+     "evalue": 2.267e-10,
+     "score": 44.16,
+     "fragments": [
+      {
+       "start": 671,
+       "end": 706,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 632,
+     "end": 667,
+     "evalue": 3.073e-10,
+     "score": 43.78,
+     "fragments": [
+      {
+       "start": 632,
+       "end": 667,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "sites": [
+      {
+       "description": "Ca2+ binding site",
+       "locations": [
+        {
+         "residue": "N",
+         "start": 632,
+         "end": 632
+        },
+        {
+         "residue": "E",
+         "start": 635,
+         "end": 635
+        },
+        {
+         "residue": "D",
+         "start": 649,
+         "end": 649
+        }
+       ]
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 176,
+     "end": 212,
+     "evalue": 3.227e-10,
+     "score": 43.78,
+     "fragments": [
+      {
+       "start": 176,
+       "end": 212,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "sites": [
+      {
+       "description": "Ca2+ binding site",
+       "locations": [
+        {
+         "residue": "D",
+         "start": 176,
+         "end": 176
+        },
+        {
+         "residue": "D",
+         "start": 179,
+         "end": 179
+        },
+        {
+         "residue": "D",
+         "start": 193,
+         "end": 193
+        }
+       ]
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 594,
+     "end": 630,
+     "evalue": 4.044e-10,
+     "score": 43.39,
+     "fragments": [
+      {
+       "start": 594,
+       "end": 630,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "sites": [
+      {
+       "description": "Ca2+ binding site",
+       "locations": [
+        {
+         "residue": "D",
+         "start": 594,
+         "end": 594
+        },
+        {
+         "residue": "E",
+         "start": 597,
+         "end": 597
+        },
+        {
+         "residue": "D",
+         "start": 611,
+         "end": 611
+        }
+       ]
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 747,
+     "end": 782,
+     "evalue": 5.068e-10,
+     "score": 43.01,
+     "fragments": [
+      {
+       "start": 747,
+       "end": 782,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 330,
+     "end": 363,
+     "evalue": 5.22e-10,
+     "score": 43.01,
+     "fragments": [
+      {
+       "start": 330,
+       "end": 363,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 862,
+     "end": 896,
+     "evalue": 1.272e-08,
+     "score": 39.16,
+     "fragments": [
+      {
+       "start": 862,
+       "end": 896,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 22,
+     "end": 54,
+     "evalue": 1.776e-08,
+     "score": 38.77,
+     "fragments": [
+      {
+       "start": 22,
+       "end": 54,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 556,
+     "end": 592,
+     "evalue": 3.143e-08,
+     "score": 38.0,
+     "fragments": [
+      {
+       "start": 556,
+       "end": 592,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "sites": [
+      {
+       "description": "Ca2+ binding site",
+       "locations": [
+        {
+         "residue": "D",
+         "start": 556,
+         "end": 556
+        },
+        {
+         "residue": "E",
+         "start": 559,
+         "end": 559
+        },
+        {
+         "residue": "D",
+         "start": 573,
+         "end": 573
+        }
+       ]
+      }
+     ],
+     "representative": false
+    }
+   ]
+  }
+ ],
+ "663F987304BDCA488BE65E4C67F256B6": [
+  {
+   "model_accession": "cd00054",
+   "signature": {
+    "accession": "cd00054",
+    "library": "CDD"
+   },
+   "locations": [
+    {
+     "start": 891,
+     "end": 929,
+     "evalue": 5.528e-05,
+     "score": 29.53,
+     "fragments": [
+      {
+       "start": 891,
+       "end": 929,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  }
+ ],
+ "6A1824AF6F5E142831D213F1B827420A": [
+  {
+   "model_accession": "cd00054",
+   "signature": {
+    "accession": "cd00054",
+    "library": "CDD"
+   },
+   "locations": [
+    {
+     "start": 224,
+     "end": 259,
+     "evalue": 4.966e-12,
+     "score": 49.17,
+     "fragments": [
+      {
+       "start": 224,
+       "end": 259,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 147,
+     "end": 182,
+     "evalue": 5.752e-12,
+     "score": 48.79,
+     "fragments": [
+      {
+       "start": 147,
+       "end": 182,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "sites": [
+      {
+       "description": "Ca2+ binding site",
+       "locations": [
+        {
+         "residue": "D",
+         "start": 147,
+         "end": 147
+        },
+        {
+         "residue": "E",
+         "start": 150,
+         "end": 150
+        },
+        {
+         "residue": "D",
+         "start": 164,
+         "end": 164
+        }
+       ]
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 308,
+     "end": 336,
+     "evalue": 2.363e-10,
+     "score": 44.55,
+     "fragments": [
+      {
+       "start": 308,
+       "end": 336,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 262,
+     "end": 298,
+     "evalue": 3.898e-10,
+     "score": 43.78,
+     "fragments": [
+      {
+       "start": 262,
+       "end": 298,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 186,
+     "end": 221,
+     "evalue": 4.054e-10,
+     "score": 43.78,
+     "fragments": [
+      {
+       "start": 186,
+       "end": 221,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 1296,
+     "end": 1332,
+     "evalue": 9.616e-10,
+     "score": 42.62,
+     "fragments": [
+      {
+       "start": 1296,
+       "end": 1332,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "sites": [
+      {
+       "description": "Ca2+ binding site",
+       "locations": [
+        {
+         "residue": "D",
+         "start": 1296,
+         "end": 1296
+        },
+        {
+         "residue": "E",
+         "start": 1299,
+         "end": 1299
+        },
+        {
+         "residue": "D",
+         "start": 1313,
+         "end": 1313
+        }
+       ]
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 396,
+     "end": 423,
+     "evalue": 3.187e-09,
+     "score": 41.08,
+     "fragments": [
+      {
+       "start": 396,
+       "end": 423,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "sites": [
+      {
+       "description": "Ca2+ binding site",
+       "locations": [
+        {
+         "residue": "D",
+         "start": 396,
+         "end": 396
+        },
+        {
+         "residue": "E",
+         "start": 399,
+         "end": 399
+        },
+        {
+         "residue": "N",
+         "start": 413,
+         "end": 413
+        }
+       ]
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 675,
+     "end": 706,
+     "evalue": 7.493e-09,
+     "score": 40.31,
+     "fragments": [
+      {
+       "start": 675,
+       "end": 706,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 1140,
+     "end": 1174,
+     "evalue": 1.338e-08,
+     "score": 39.54,
+     "fragments": [
+      {
+       "start": 1140,
+       "end": 1174,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 1176,
+     "end": 1211,
+     "evalue": 1.491e-08,
+     "score": 39.16,
+     "fragments": [
+      {
+       "start": 1176,
+       "end": 1211,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "sites": [
+      {
+       "description": "Ca2+ binding site",
+       "locations": [
+        {
+         "residue": "N",
+         "start": 1176,
+         "end": 1176
+        },
+        {
+         "residue": "E",
+         "start": 1179,
+         "end": 1179
+        },
+        {
+         "residue": "D",
+         "start": 1192,
+         "end": 1192
+        }
+       ]
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 1213,
+     "end": 1248,
+     "evalue": 1.274e-07,
+     "score": 36.85,
+     "fragments": [
+      {
+       "start": 1213,
+       "end": 1248,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "sites": [
+      {
+       "description": "Ca2+ binding site",
+       "locations": [
+        {
+         "residue": "D",
+         "start": 1213,
+         "end": 1213
+        },
+        {
+         "residue": "N",
+         "start": 1216,
+         "end": 1216
+        },
+        {
+         "residue": "P",
+         "start": 1230,
+         "end": 1230
+        }
+       ]
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 888,
+     "end": 922,
+     "evalue": 1.781e-07,
+     "score": 36.46,
+     "fragments": [
+      {
+       "start": 888,
+       "end": 922,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 115,
+     "end": 145,
+     "evalue": 2.301e-07,
+     "score": 36.08,
+     "fragments": [
+      {
+       "start": 115,
+       "end": 145,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 338,
+     "end": 394,
+     "evalue": 2.59e-07,
+     "score": 35.69,
+     "fragments": [
+      {
+       "start": 338,
+       "end": 394,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "sites": [
+      {
+       "description": "Ca2+ binding site",
+       "locations": [
+        {
+         "residue": "D",
+         "start": 338,
+         "end": 338
+        },
+        {
+         "residue": "E",
+         "start": 341,
+         "end": 341
+        },
+        {
+         "residue": "N",
+         "start": 364,
+         "end": 364
+        }
+       ]
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 71,
+     "end": 107,
+     "evalue": 6.226e-07,
+     "score": 34.92,
+     "fragments": [
+      {
+       "start": 71,
+       "end": 107,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 445,
+     "end": 480,
+     "evalue": 1.653e-06,
+     "score": 33.38,
+     "fragments": [
+      {
+       "start": 445,
+       "end": 480,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  }
+ ],
+ "7C8FFC62A8EACE231670D794453AE613": [
+  {
+   "model_accession": "cd00130",
+   "signature": {
+    "accession": "cd00130",
+    "library": "CDD"
+   },
+   "locations": [
+    {
+     "start": 239,
+     "end": 338,
+     "evalue": 1.805e-21,
+     "score": 77.29,
+     "fragments": [
+      {
+       "start": 239,
+       "end": 338,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "sites": [
+      {
+       "description": "putative active site",
+       "locations": [
+        {
+         "residue": "C",
+         "start": 255,
+         "end": 255
+        },
+        {
+         "residue": "I",
+         "start": 259,
+         "end": 259
+        },
+        {
+         "residue": "Y",
+         "start": 265,
+         "end": 265
+        },
+        {
+         "residue": "Y",
+         "start": 278,
+         "end": 278
+        },
+        {
+         "residue": "Y",
+         "start": 279,
+         "end": 279
+        },
+        {
+         "residue": "H",
+         "start": 280,
+         "end": 280
+        },
+        {
+         "residue": "A",
+         "start": 281,
+         "end": 281
+        },
+        {
+         "residue": "M",
+         "start": 307,
+         "end": 307
+        },
+        {
+         "residue": "G",
+         "start": 312,
+         "end": 312
+        }
+       ]
+      },
+      {
+       "description": "heme pocket",
+       "locations": [
+        {
+         "residue": "I",
+         "start": 275,
+         "end": 275
+        },
+        {
+         "residue": "Y",
+         "start": 279,
+         "end": 279
+        },
+        {
+         "residue": "L",
+         "start": 287,
+         "end": 287
+        },
+        {
+         "residue": "T",
+         "start": 290,
+         "end": 290
+        },
+        {
+         "residue": "H",
+         "start": 291,
+         "end": 291
+        },
+        {
+         "residue": "T",
+         "start": 319,
+         "end": 319
+        },
+        {
+         "residue": "A",
+         "start": 321,
+         "end": 321
+        }
+       ]
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 96,
+     "end": 150,
+     "evalue": 1.847e-14,
+     "score": 57.64,
+     "fragments": [
+      {
+       "start": 96,
+       "end": 150,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  }
+ ],
+ "84706F0EE2A4D23AE4050036E62DAC5D": [
+  {
+   "model_accession": "cd00054",
+   "signature": {
+    "accession": "cd00054",
+    "library": "CDD"
+   },
+   "locations": [
+    {
+     "start": 629,
+     "end": 665,
+     "evalue": 4.659e-12,
+     "score": 49.17,
+     "fragments": [
+      {
+       "start": 629,
+       "end": 665,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "sites": [
+      {
+       "description": "Ca2+ binding site",
+       "locations": [
+        {
+         "residue": "N",
+         "start": 629,
+         "end": 629
+        },
+        {
+         "residue": "D",
+         "start": 632,
+         "end": 632
+        },
+        {
+         "residue": "D",
+         "start": 646,
+         "end": 646
+        }
+       ]
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 487,
+     "end": 523,
+     "evalue": 1.159e-11,
+     "score": 48.02,
+     "fragments": [
+      {
+       "start": 487,
+       "end": 523,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "sites": [
+      {
+       "description": "Ca2+ binding site",
+       "locations": [
+        {
+         "residue": "D",
+         "start": 487,
+         "end": 487
+        },
+        {
+         "residue": "E",
+         "start": 490,
+         "end": 490
+        },
+        {
+         "residue": "N",
+         "start": 504,
+         "end": 504
+        }
+       ]
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 820,
+     "end": 856,
+     "evalue": 4.992e-11,
+     "score": 46.09,
+     "fragments": [
+      {
+       "start": 820,
+       "end": 856,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "sites": [
+      {
+       "description": "Ca2+ binding site",
+       "locations": [
+        {
+         "residue": "N",
+         "start": 820,
+         "end": 820
+        },
+        {
+         "residue": "E",
+         "start": 823,
+         "end": 823
+        },
+        {
+         "residue": "D",
+         "start": 837,
+         "end": 837
+        }
+       ]
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 374,
+     "end": 410,
+     "evalue": 5.452e-11,
+     "score": 46.09,
+     "fragments": [
+      {
+       "start": 374,
+       "end": 410,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "sites": [
+      {
+       "description": "Ca2+ binding site",
+       "locations": [
+        {
+         "residue": "N",
+         "start": 374,
+         "end": 374
+        },
+        {
+         "residue": "D",
+         "start": 377,
+         "end": 377
+        },
+        {
+         "residue": "D",
+         "start": 391,
+         "end": 391
+        }
+       ]
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 667,
+     "end": 702,
+     "evalue": 7.317e-11,
+     "score": 45.71,
+     "fragments": [
+      {
+       "start": 667,
+       "end": 702,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "sites": [
+      {
+       "description": "Ca2+ binding site",
+       "locations": [
+        {
+         "residue": "N",
+         "start": 667,
+         "end": 667
+        },
+        {
+         "residue": "D",
+         "start": 670,
+         "end": 670
+        },
+        {
+         "residue": "D",
+         "start": 684,
+         "end": 684
+        }
+       ]
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 296,
+     "end": 334,
+     "evalue": 9.724e-11,
+     "score": 45.32,
+     "fragments": [
+      {
+       "start": 296,
+       "end": 334,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "sites": [
+      {
+       "description": "Ca2+ binding site",
+       "locations": [
+        {
+         "residue": "D",
+         "start": 296,
+         "end": 296
+        },
+        {
+         "residue": "Y",
+         "start": 299,
+         "end": 299
+        },
+        {
+         "residue": "N",
+         "start": 314,
+         "end": 314
+        }
+       ]
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 450,
+     "end": 485,
+     "evalue": 1.371e-10,
+     "score": 44.94,
+     "fragments": [
+      {
+       "start": 450,
+       "end": 485,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "sites": [
+      {
+       "description": "Ca2+ binding site",
+       "locations": [
+        {
+         "residue": "N",
+         "start": 450,
+         "end": 450
+        },
+        {
+         "residue": "D",
+         "start": 453,
+         "end": 453
+        },
+        {
+         "residue": "D",
+         "start": 466,
+         "end": 466
+        }
+       ]
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 782,
+     "end": 817,
+     "evalue": 7.413e-10,
+     "score": 42.62,
+     "fragments": [
+      {
+       "start": 782,
+       "end": 817,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "sites": [
+      {
+       "description": "Ca2+ binding site",
+       "locations": [
+        {
+         "residue": "N",
+         "start": 782,
+         "end": 782
+        },
+        {
+         "residue": "D",
+         "start": 785,
+         "end": 785
+        },
+        {
+         "residue": "D",
+         "start": 799,
+         "end": 799
+        }
+       ]
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 525,
+     "end": 560,
+     "evalue": 9.021e-10,
+     "score": 42.62,
+     "fragments": [
+      {
+       "start": 525,
+       "end": 560,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "sites": [
+      {
+       "description": "Ca2+ binding site",
+       "locations": [
+        {
+         "residue": "D",
+         "start": 525,
+         "end": 525
+        },
+        {
+         "residue": "Y",
+         "start": 528,
+         "end": 528
+        },
+        {
+         "residue": "N",
+         "start": 542,
+         "end": 542
+        }
+       ]
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 412,
+     "end": 447,
+     "evalue": 2.403e-08,
+     "score": 38.39,
+     "fragments": [
+      {
+       "start": 412,
+       "end": 447,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "sites": [
+      {
+       "description": "Ca2+ binding site",
+       "locations": [
+        {
+         "residue": "D",
+         "start": 412,
+         "end": 412
+        },
+        {
+         "residue": "E",
+         "start": 415,
+         "end": 415
+        },
+        {
+         "residue": "N",
+         "start": 429,
+         "end": 429
+        }
+       ]
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 750,
+     "end": 779,
+     "evalue": 1.207e-07,
+     "score": 36.46,
+     "fragments": [
+      {
+       "start": 750,
+       "end": 779,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 343,
+     "end": 371,
+     "evalue": 6.017e-07,
+     "score": 34.53,
+     "fragments": [
+      {
+       "start": 343,
+       "end": 371,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 714,
+     "end": 740,
+     "evalue": 1.567e-06,
+     "score": 33.38,
+     "fragments": [
+      {
+       "start": 714,
+       "end": 740,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 595,
+     "end": 626,
+     "evalue": 1.337e-05,
+     "score": 30.68,
+     "fragments": [
+      {
+       "start": 595,
+       "end": 626,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  }
+ ],
+ "983BE40C44F323D17C0749252BAD00C8": [
+  {
+   "model_accession": "cd04117",
+   "signature": {
+    "accession": "cd04117",
+    "library": "CDD"
+   },
+   "locations": [
+    {
+     "start": 9,
+     "end": 172,
+     "evalue": 8.707e-131,
+     "score": 353.5,
+     "fragments": [
+      {
+       "start": 9,
+       "end": 172,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "sites": [
+      {
+       "description": "GTP/Mg2+ binding site",
+       "locations": [
+        {
+         "residue": "S",
+         "start": 17,
+         "end": 17
+        },
+        {
+         "residue": "G",
+         "start": 18,
+         "end": 18
+        },
+        {
+         "residue": "V",
+         "start": 19,
+         "end": 19
+        },
+        {
+         "residue": "G",
+         "start": 20,
+         "end": 20
+        },
+        {
+         "residue": "K",
+         "start": 21,
+         "end": 21
+        },
+        {
+         "residue": "T",
+         "start": 22,
+         "end": 22
+        },
+        {
+         "residue": "C",
+         "start": 23,
+         "end": 23
+        },
+        {
+         "residue": "F",
+         "start": 33,
+         "end": 33
+        },
+        {
+         "residue": "S",
+         "start": 39,
+         "end": 39
+        },
+        {
+         "residue": "T",
+         "start": 40,
+         "end": 40
+        },
+        {
+         "residue": "G",
+         "start": 66,
+         "end": 66
+        },
+        {
+         "residue": "N",
+         "start": 121,
+         "end": 121
+        },
+        {
+         "residue": "K",
+         "start": 122,
+         "end": 122
+        },
+        {
+         "residue": "D",
+         "start": 124,
+         "end": 124
+        },
+        {
+         "residue": "S",
+         "start": 151,
+         "end": 151
+        },
+        {
+         "residue": "A",
+         "start": 152,
+         "end": 152
+        },
+        {
+         "residue": "C",
+         "start": 153,
+         "end": 153
+        }
+       ]
+      },
+      {
+       "description": "putative GEF interaction site",
+       "locations": [
+        {
+         "residue": "I",
+         "start": 38,
+         "end": 38
+        },
+        {
+         "residue": "G",
+         "start": 42,
+         "end": 42
+        },
+        {
+         "residue": "V",
+         "start": 43,
+         "end": 43
+        },
+        {
+         "residue": "D",
+         "start": 44,
+         "end": 44
+        },
+        {
+         "residue": "F",
+         "start": 45,
+         "end": 45
+        },
+        {
+         "residue": "K",
+         "start": 46,
+         "end": 46
+        },
+        {
+         "residue": "M",
+         "start": 47,
+         "end": 47
+        },
+        {
+         "residue": "K",
+         "start": 48,
+         "end": 48
+        },
+        {
+         "residue": "T",
+         "start": 49,
+         "end": 49
+        },
+        {
+         "residue": "K",
+         "start": 56,
+         "end": 56
+        },
+        {
+         "residue": "R",
+         "start": 58,
+         "end": 58
+        }
+       ]
+      },
+      {
+       "description": "putative GDI interaction site",
+       "locations": [
+        {
+         "residue": "I",
+         "start": 41,
+         "end": 41
+        },
+        {
+         "residue": "G",
+         "start": 42,
+         "end": 42
+        },
+        {
+         "residue": "D",
+         "start": 44,
+         "end": 44
+        },
+        {
+         "residue": "W",
+         "start": 62,
+         "end": 62
+        },
+        {
+         "residue": "D",
+         "start": 63,
+         "end": 63
+        },
+        {
+         "residue": "Y",
+         "start": 70,
+         "end": 70
+        },
+        {
+         "residue": "T",
+         "start": 72,
+         "end": 72
+        },
+        {
+         "residue": "T",
+         "start": 74,
+         "end": 74
+        },
+        {
+         "residue": "K",
+         "start": 75,
+         "end": 75
+        },
+        {
+         "residue": "Q",
+         "start": 76,
+         "end": 76
+        }
+       ]
+      },
+      {
+       "description": "putative effector interaction site",
+       "locations": [
+        {
+         "residue": "I",
+         "start": 41,
+         "end": 41
+        },
+        {
+         "residue": "V",
+         "start": 43,
+         "end": 43
+        },
+        {
+         "residue": "D",
+         "start": 44,
+         "end": 44
+        },
+        {
+         "residue": "F",
+         "start": 45,
+         "end": 45
+        },
+        {
+         "residue": "Q",
+         "start": 60,
+         "end": 60
+        },
+        {
+         "residue": "W",
+         "start": 62,
+         "end": 62
+        },
+        {
+         "residue": "R",
+         "start": 69,
+         "end": 69
+        },
+        {
+         "residue": "Y",
+         "start": 70,
+         "end": 70
+        },
+        {
+         "residue": "I",
+         "start": 73,
+         "end": 73
+        },
+        {
+         "residue": "Y",
+         "start": 77,
+         "end": 77
+        },
+        {
+         "residue": "R",
+         "start": 79,
+         "end": 79
+        },
+        {
+         "residue": "R",
+         "start": 80,
+         "end": 80
+        },
+        {
+         "residue": "A",
+         "start": 81,
+         "end": 81
+        },
+        {
+         "residue": "Q",
+         "start": 82,
+         "end": 82
+        },
+        {
+         "residue": "Q",
+         "start": 171,
+         "end": 171
+        }
+       ]
+      },
+      {
+       "description": "Switch I region",
+       "locations": [
+        {
+         "residue": "F",
+         "start": 33,
+         "end": 33
+        },
+        {
+         "residue": "I",
+         "start": 38,
+         "end": 38
+        },
+        {
+         "residue": "S",
+         "start": 39,
+         "end": 39
+        },
+        {
+         "residue": "T",
+         "start": 40,
+         "end": 40
+        },
+        {
+         "residue": "I",
+         "start": 41,
+         "end": 41
+        },
+        {
+         "residue": "G",
+         "start": 42,
+         "end": 42
+        },
+        {
+         "residue": "V",
+         "start": 43,
+         "end": 43
+        },
+        {
+         "residue": "D",
+         "start": 44,
+         "end": 44
+        },
+        {
+         "residue": "F",
+         "start": 45,
+         "end": 45
+        },
+        {
+         "residue": "K",
+         "start": 46,
+         "end": 46
+        }
+       ]
+      },
+      {
+       "description": "Switch II region",
+       "locations": [
+        {
+         "residue": "G",
+         "start": 66,
+         "end": 66
+        },
+        {
+         "residue": "E",
+         "start": 68,
+         "end": 68
+        },
+        {
+         "residue": "R",
+         "start": 69,
+         "end": 69
+        },
+        {
+         "residue": "Y",
+         "start": 70,
+         "end": 70
+        },
+        {
+         "residue": "Q",
+         "start": 71,
+         "end": 71
+        },
+        {
+         "residue": "T",
+         "start": 72,
+         "end": 72
+        },
+        {
+         "residue": "I",
+         "start": 73,
+         "end": 73
+        },
+        {
+         "residue": "T",
+         "start": 74,
+         "end": 74
+        },
+        {
+         "residue": "K",
+         "start": 75,
+         "end": 75
+        },
+        {
+         "residue": "Q",
+         "start": 76,
+         "end": 76
+        },
+        {
+         "residue": "Y",
+         "start": 77,
+         "end": 77
+        },
+        {
+         "residue": "Y",
+         "start": 78,
+         "end": 78
+        }
+       ]
+      },
+      {
+       "description": "G1 box",
+       "locations": [
+        {
+         "residue": "G",
+         "start": 15,
+         "end": 15
+        },
+        {
+         "residue": "D",
+         "start": 16,
+         "end": 16
+        },
+        {
+         "residue": "S",
+         "start": 17,
+         "end": 17
+        },
+        {
+         "residue": "G",
+         "start": 18,
+         "end": 18
+        },
+        {
+         "residue": "V",
+         "start": 19,
+         "end": 19
+        },
+        {
+         "residue": "G",
+         "start": 20,
+         "end": 20
+        },
+        {
+         "residue": "K",
+         "start": 21,
+         "end": 21
+        },
+        {
+         "residue": "T",
+         "start": 22,
+         "end": 22
+        }
+       ]
+      },
+      {
+       "description": "G2 box",
+       "locations": [
+        {
+         "residue": "T",
+         "start": 40,
+         "end": 40
+        }
+       ]
+      },
+      {
+       "description": "G3 box",
+       "locations": [
+        {
+         "residue": "D",
+         "start": 63,
+         "end": 63
+        },
+        {
+         "residue": "T",
+         "start": 64,
+         "end": 64
+        },
+        {
+         "residue": "A",
+         "start": 65,
+         "end": 65
+        },
+        {
+         "residue": "G",
+         "start": 66,
+         "end": 66
+        }
+       ]
+      },
+      {
+       "description": "G4 box",
+       "locations": [
+        {
+         "residue": "N",
+         "start": 121,
+         "end": 121
+        },
+        {
+         "residue": "K",
+         "start": 122,
+         "end": 122
+        },
+        {
+         "residue": "A",
+         "start": 123,
+         "end": 123
+        },
+        {
+         "residue": "D",
+         "start": 124,
+         "end": 124
+        }
+       ]
+      },
+      {
+       "description": "G5 box",
+       "locations": [
+        {
+         "residue": "S",
+         "start": 151,
+         "end": 151
+        },
+        {
+         "residue": "A",
+         "start": 152,
+         "end": 152
+        },
+        {
+         "residue": "C",
+         "start": 153,
+         "end": 153
+        }
+       ]
+      },
+      {
+       "description": "Rab family motif 1 (RabF1)",
+       "locations": [
+        {
+         "residue": "I",
+         "start": 41,
+         "end": 41
+        },
+        {
+         "residue": "G",
+         "start": 42,
+         "end": 42
+        },
+        {
+         "residue": "V",
+         "start": 43,
+         "end": 43
+        },
+        {
+         "residue": "D",
+         "start": 44,
+         "end": 44
+        },
+        {
+         "residue": "F",
+         "start": 45,
+         "end": 45
+        }
+       ]
+      },
+      {
+       "description": "Rab family motif 2 (RabF2)",
+       "locations": [
+        {
+         "residue": "R",
+         "start": 58,
+         "end": 58
+        },
+        {
+         "residue": "I",
+         "start": 59,
+         "end": 59
+        },
+        {
+         "residue": "Q",
+         "start": 60,
+         "end": 60
+        },
+        {
+         "residue": "I",
+         "start": 61,
+         "end": 61
+        },
+        {
+         "residue": "W",
+         "start": 62,
+         "end": 62
+        }
+       ]
+      },
+      {
+       "description": "Rab family motif 3 (RabF3)",
+       "locations": [
+        {
+         "residue": "R",
+         "start": 69,
+         "end": 69
+        },
+        {
+         "residue": "Y",
+         "start": 70,
+         "end": 70
+        },
+        {
+         "residue": "Q",
+         "start": 71,
+         "end": 71
+        },
+        {
+         "residue": "T",
+         "start": 72,
+         "end": 72
+        },
+        {
+         "residue": "I",
+         "start": 73,
+         "end": 73
+        },
+        {
+         "residue": "T",
+         "start": 74,
+         "end": 74
+        }
+       ]
+      },
+      {
+       "description": "Rab family motif 4 (RabF4)",
+       "locations": [
+        {
+         "residue": "Y",
+         "start": 77,
+         "end": 77
+        },
+        {
+         "residue": "Y",
+         "start": 78,
+         "end": 78
+        },
+        {
+         "residue": "R",
+         "start": 79,
+         "end": 79
+        },
+        {
+         "residue": "R",
+         "start": 80,
+         "end": 80
+        },
+        {
+         "residue": "A",
+         "start": 81,
+         "end": 81
+        }
+       ]
+      },
+      {
+       "description": "Rab family motif 5 (RabF5)",
+       "locations": [
+        {
+         "residue": "L",
+         "start": 86,
+         "end": 86
+        },
+        {
+         "residue": "V",
+         "start": 87,
+         "end": 87
+        },
+        {
+         "residue": "Y",
+         "start": 88,
+         "end": 88
+        },
+        {
+         "residue": "D",
+         "start": 89,
+         "end": 89
+        },
+        {
+         "residue": "I",
+         "start": 90,
+         "end": 90
+        },
+        {
+         "residue": "S",
+         "start": 91,
+         "end": 91
+        }
+       ]
+      },
+      {
+       "description": "Rab subfamily motif 1 (RabSF1)",
+       "locations": [
+        {
+         "residue": "F",
+         "start": 9,
+         "end": 9
+        },
+        {
+         "residue": "R",
+         "start": 10,
+         "end": 10
+        }
+       ]
+      },
+      {
+       "description": "Rab subfamily motif 2 (RabSF2)",
+       "locations": [
+        {
+         "residue": "C",
+         "start": 23,
+         "end": 23
+        },
+        {
+         "residue": "L",
+         "start": 24,
+         "end": 24
+        },
+        {
+         "residue": "L",
+         "start": 25,
+         "end": 25
+        },
+        {
+         "residue": "C",
+         "start": 26,
+         "end": 26
+        },
+        {
+         "residue": "R",
+         "start": 27,
+         "end": 27
+        },
+        {
+         "residue": "F",
+         "start": 28,
+         "end": 28
+        },
+        {
+         "residue": "T",
+         "start": 29,
+         "end": 29
+        },
+        {
+         "residue": "D",
+         "start": 30,
+         "end": 30
+        },
+        {
+         "residue": "N",
+         "start": 31,
+         "end": 31
+        },
+        {
+         "residue": "E",
+         "start": 32,
+         "end": 32
+        },
+        {
+         "residue": "F",
+         "start": 33,
+         "end": 33
+        },
+        {
+         "residue": "H",
+         "start": 34,
+         "end": 34
+        },
+        {
+         "residue": "I",
+         "start": 38,
+         "end": 38
+        },
+        {
+         "residue": "S",
+         "start": 39,
+         "end": 39
+        }
+       ]
+      },
+      {
+       "description": "Rab subfamily motif 3 (RabSF3)",
+       "locations": [
+        {
+         "residue": "V",
+         "start": 114,
+         "end": 114
+        },
+        {
+         "residue": "Q",
+         "start": 115,
+         "end": 115
+        },
+        {
+         "residue": "K",
+         "start": 116,
+         "end": 116
+        },
+        {
+         "residue": "I",
+         "start": 117,
+         "end": 117
+        },
+        {
+         "residue": "L",
+         "start": 118,
+         "end": 118
+        }
+       ]
+      },
+      {
+       "description": "Rab subfamily motif 4 (RabSF4)",
+       "locations": [
+        {
+         "residue": "V",
+         "start": 169,
+         "end": 169
+        },
+        {
+         "residue": "L",
+         "start": 170,
+         "end": 170
+        },
+        {
+         "residue": "Q",
+         "start": 171,
+         "end": 171
+        }
+       ]
+      }
+     ],
+     "representative": false
+    }
+   ]
+  }
+ ],
+ "99D03B567DBCDD7FB0DD21FB40D5D283": [
+  {
+   "model_accession": "cd12093",
+   "signature": {
+    "accession": "cd12093",
+    "library": "CDD"
+   },
+   "locations": [
+    {
+     "start": 634,
+     "end": 677,
+     "evalue": 1.207e-16,
+     "score": 62.13,
+     "fragments": [
+      {
+       "start": 634,
+       "end": 677,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "sites": [
+      {
+       "description": "heterodimer interface",
+       "locations": [
+        {
+         "residue": "P",
+         "start": 644,
+         "end": 644
+        },
+        {
+         "residue": "S",
+         "start": 645,
+         "end": 645
+        },
+        {
+         "residue": "I",
+         "start": 646,
+         "end": 646
+        },
+        {
+         "residue": "T",
+         "start": 648,
+         "end": 648
+        },
+        {
+         "residue": "G",
+         "start": 649,
+         "end": 649
+        },
+        {
+         "residue": "M",
+         "start": 650,
+         "end": 650
+        },
+        {
+         "residue": "V",
+         "start": 651,
+         "end": 651
+        },
+        {
+         "residue": "G",
+         "start": 652,
+         "end": 652
+        },
+        {
+         "residue": "A",
+         "start": 653,
+         "end": 653
+        },
+        {
+         "residue": "L",
+         "start": 656,
+         "end": 656
+        },
+        {
+         "residue": "L",
+         "start": 657,
+         "end": 657
+        }
+       ]
+      }
+     ],
+     "representative": false
+    }
+   ]
+  }
+ ],
+ "E144A5C53A9A5EA745B9E066433859A1": [
+  {
+   "model_accession": "cd00054",
+   "signature": {
+    "accession": "cd00054",
+    "library": "CDD"
+   },
+   "locations": [
+    {
+     "start": 429,
+     "end": 470,
+     "evalue": 2.63e-12,
+     "score": 50.33,
+     "fragments": [
+      {
+       "start": 429,
+       "end": 470,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "sites": [
+      {
+       "description": "Ca2+ binding site",
+       "locations": [
+        {
+         "residue": "D",
+         "start": 429,
+         "end": 429
+        },
+        {
+         "residue": "E",
+         "start": 432,
+         "end": 432
+        },
+        {
+         "residue": "N",
+         "start": 451,
+         "end": 451
+        }
+       ]
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 548,
+     "end": 584,
+     "evalue": 7.799e-12,
+     "score": 49.17,
+     "fragments": [
+      {
+       "start": 548,
+       "end": 584,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "sites": [
+      {
+       "description": "Ca2+ binding site",
+       "locations": [
+        {
+         "residue": "D",
+         "start": 548,
+         "end": 548
+        },
+        {
+         "residue": "E",
+         "start": 551,
+         "end": 551
+        },
+        {
+         "residue": "D",
+         "start": 565,
+         "end": 565
+        }
+       ]
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 311,
+     "end": 350,
+     "evalue": 1.959e-11,
+     "score": 48.02,
+     "fragments": [
+      {
+       "start": 311,
+       "end": 350,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "sites": [
+      {
+       "description": "Ca2+ binding site",
+       "locations": [
+        {
+         "residue": "D",
+         "start": 311,
+         "end": 311
+        },
+        {
+         "residue": "E",
+         "start": 314,
+         "end": 314
+        },
+        {
+         "residue": "N",
+         "start": 331,
+         "end": 331
+        }
+       ]
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 511,
+     "end": 546,
+     "evalue": 5.931e-11,
+     "score": 46.48,
+     "fragments": [
+      {
+       "start": 511,
+       "end": 546,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 966,
+     "end": 1000,
+     "evalue": 1.406e-10,
+     "score": 45.32,
+     "fragments": [
+      {
+       "start": 966,
+       "end": 1000,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 926,
+     "end": 961,
+     "evalue": 2.459e-10,
+     "score": 44.94,
+     "fragments": [
+      {
+       "start": 926,
+       "end": 961,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "sites": [
+      {
+       "description": "Ca2+ binding site",
+       "locations": [
+        {
+         "residue": "N",
+         "start": 926,
+         "end": 926
+        },
+        {
+         "residue": "P",
+         "start": 929,
+         "end": 929
+        },
+        {
+         "residue": "P",
+         "start": 943,
+         "end": 943
+        }
+       ]
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 587,
+     "end": 622,
+     "evalue": 6.756e-10,
+     "score": 43.39,
+     "fragments": [
+      {
+       "start": 587,
+       "end": 622,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 191,
+     "end": 229,
+     "evalue": 7.308e-10,
+     "score": 43.39,
+     "fragments": [
+      {
+       "start": 191,
+       "end": 229,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "sites": [
+      {
+       "description": "Ca2+ binding site",
+       "locations": [
+        {
+         "residue": "D",
+         "start": 191,
+         "end": 191
+        },
+        {
+         "residue": "E",
+         "start": 194,
+         "end": 194
+        },
+        {
+         "residue": "N",
+         "start": 210,
+         "end": 210
+        }
+       ]
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 472,
+     "end": 508,
+     "evalue": 1.572e-09,
+     "score": 42.62,
+     "fragments": [
+      {
+       "start": 472,
+       "end": 508,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "sites": [
+      {
+       "description": "Ca2+ binding site",
+       "locations": [
+        {
+         "residue": "D",
+         "start": 472,
+         "end": 472
+        },
+        {
+         "residue": "E",
+         "start": 475,
+         "end": 475
+        },
+        {
+         "residue": "D",
+         "start": 489,
+         "end": 489
+        }
+       ]
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 765,
+     "end": 800,
+     "evalue": 1.684e-09,
+     "score": 42.24,
+     "fragments": [
+      {
+       "start": 765,
+       "end": 800,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 892,
+     "end": 924,
+     "evalue": 6.793e-09,
+     "score": 40.7,
+     "fragments": [
+      {
+       "start": 892,
+       "end": 924,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 1002,
+     "end": 1040,
+     "evalue": 2.321e-08,
+     "score": 39.16,
+     "fragments": [
+      {
+       "start": 1002,
+       "end": 1040,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "sites": [
+      {
+       "description": "Ca2+ binding site",
+       "locations": [
+        {
+         "residue": "D",
+         "start": 1002,
+         "end": 1002
+        },
+        {
+         "residue": "E",
+         "start": 1005,
+         "end": 1005
+        },
+        {
+         "residue": "S",
+         "start": 1021,
+         "end": 1021
+        }
+       ]
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 696,
+     "end": 723,
+     "evalue": 3.028e-08,
+     "score": 38.77,
+     "fragments": [
+      {
+       "start": 696,
+       "end": 723,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 352,
+     "end": 387,
+     "evalue": 7.412e-08,
+     "score": 37.62,
+     "fragments": [
+      {
+       "start": 352,
+       "end": 387,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "sites": [
+      {
+       "description": "Ca2+ binding site",
+       "locations": [
+        {
+         "residue": "N",
+         "start": 352,
+         "end": 352
+        },
+        {
+         "residue": "D",
+         "start": 355,
+         "end": 355
+        },
+        {
+         "residue": "D",
+         "start": 369,
+         "end": 369
+        }
+       ]
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 810,
+     "end": 839,
+     "evalue": 1.392e-07,
+     "score": 36.85,
+     "fragments": [
+      {
+       "start": 810,
+       "end": 839,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 158,
+     "end": 189,
+     "evalue": 3.445e-07,
+     "score": 35.69,
+     "fragments": [
+      {
+       "start": 158,
+       "end": 189,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 733,
+     "end": 762,
+     "evalue": 1.317e-06,
+     "score": 34.15,
+     "fragments": [
+      {
+       "start": 733,
+       "end": 762,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 1044,
+     "end": 1080,
+     "evalue": 5.091e-06,
+     "score": 32.61,
+     "fragments": [
+      {
+       "start": 1044,
+       "end": 1080,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 842,
+     "end": 876,
+     "evalue": 1.315e-05,
+     "score": 31.45,
+     "fragments": [
+      {
+       "start": 842,
+       "end": 876,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 275,
+     "end": 308,
+     "evalue": 1.341e-05,
+     "score": 31.45,
+     "fragments": [
+      {
+       "start": 275,
+       "end": 308,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 236,
+     "end": 271,
+     "evalue": 3.607e-05,
+     "score": 30.3,
+     "fragments": [
+      {
+       "start": 236,
+       "end": 271,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 63,
+     "end": 112,
+     "evalue": 4.143e-05,
+     "score": 29.91,
+     "fragments": [
+      {
+       "start": 63,
+       "end": 112,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  }
+ ],
+ "E3CA42C1029FAEB031FE9B49E9744670": [
+  {
+   "model_accession": "cd00054",
+   "signature": {
+    "accession": "cd00054",
+    "library": "CDD"
+   },
+   "locations": [
+    {
+     "start": 629,
+     "end": 665,
+     "evalue": 7.462e-12,
+     "score": 48.4,
+     "fragments": [
+      {
+       "start": 629,
+       "end": 665,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "sites": [
+      {
+       "description": "Ca2+ binding site",
+       "locations": [
+        {
+         "residue": "N",
+         "start": 629,
+         "end": 629
+        },
+        {
+         "residue": "D",
+         "start": 632,
+         "end": 632
+        },
+        {
+         "residue": "D",
+         "start": 646,
+         "end": 646
+        }
+       ]
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 487,
+     "end": 523,
+     "evalue": 1.16e-11,
+     "score": 48.02,
+     "fragments": [
+      {
+       "start": 487,
+       "end": 523,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "sites": [
+      {
+       "description": "Ca2+ binding site",
+       "locations": [
+        {
+         "residue": "D",
+         "start": 487,
+         "end": 487
+        },
+        {
+         "residue": "E",
+         "start": 490,
+         "end": 490
+        },
+        {
+         "residue": "N",
+         "start": 504,
+         "end": 504
+        }
+       ]
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 374,
+     "end": 410,
+     "evalue": 5.457e-11,
+     "score": 46.09,
+     "fragments": [
+      {
+       "start": 374,
+       "end": 410,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "sites": [
+      {
+       "description": "Ca2+ binding site",
+       "locations": [
+        {
+         "residue": "N",
+         "start": 374,
+         "end": 374
+        },
+        {
+         "residue": "D",
+         "start": 377,
+         "end": 377
+        },
+        {
+         "residue": "D",
+         "start": 391,
+         "end": 391
+        }
+       ]
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 450,
+     "end": 485,
+     "evalue": 1.372e-10,
+     "score": 44.94,
+     "fragments": [
+      {
+       "start": 450,
+       "end": 485,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "sites": [
+      {
+       "description": "Ca2+ binding site",
+       "locations": [
+        {
+         "residue": "N",
+         "start": 450,
+         "end": 450
+        },
+        {
+         "residue": "D",
+         "start": 453,
+         "end": 453
+        },
+        {
+         "residue": "D",
+         "start": 466,
+         "end": 466
+        }
+       ]
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 820,
+     "end": 855,
+     "evalue": 1.385e-10,
+     "score": 44.94,
+     "fragments": [
+      {
+       "start": 820,
+       "end": 855,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "sites": [
+      {
+       "description": "Ca2+ binding site",
+       "locations": [
+        {
+         "residue": "N",
+         "start": 820,
+         "end": 820
+        },
+        {
+         "residue": "E",
+         "start": 823,
+         "end": 823
+        },
+        {
+         "residue": "D",
+         "start": 837,
+         "end": 837
+        }
+       ]
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 667,
+     "end": 702,
+     "evalue": 4.366e-10,
+     "score": 43.39,
+     "fragments": [
+      {
+       "start": 667,
+       "end": 702,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "sites": [
+      {
+       "description": "Ca2+ binding site",
+       "locations": [
+        {
+         "residue": "N",
+         "start": 667,
+         "end": 667
+        },
+        {
+         "residue": "D",
+         "start": 670,
+         "end": 670
+        },
+        {
+         "residue": "D",
+         "start": 684,
+         "end": 684
+        }
+       ]
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 296,
+     "end": 334,
+     "evalue": 4.864e-10,
+     "score": 43.39,
+     "fragments": [
+      {
+       "start": 296,
+       "end": 334,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "sites": [
+      {
+       "description": "Ca2+ binding site",
+       "locations": [
+        {
+         "residue": "D",
+         "start": 296,
+         "end": 296
+        },
+        {
+         "residue": "Y",
+         "start": 299,
+         "end": 299
+        },
+        {
+         "residue": "N",
+         "start": 314,
+         "end": 314
+        }
+       ]
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 782,
+     "end": 817,
+     "evalue": 7.419e-10,
+     "score": 42.62,
+     "fragments": [
+      {
+       "start": 782,
+       "end": 817,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "sites": [
+      {
+       "description": "Ca2+ binding site",
+       "locations": [
+        {
+         "residue": "N",
+         "start": 782,
+         "end": 782
+        },
+        {
+         "residue": "D",
+         "start": 785,
+         "end": 785
+        },
+        {
+         "residue": "D",
+         "start": 799,
+         "end": 799
+        }
+       ]
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 525,
+     "end": 560,
+     "evalue": 9.028e-10,
+     "score": 42.62,
+     "fragments": [
+      {
+       "start": 525,
+       "end": 560,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "sites": [
+      {
+       "description": "Ca2+ binding site",
+       "locations": [
+        {
+         "residue": "D",
+         "start": 525,
+         "end": 525
+        },
+        {
+         "residue": "Y",
+         "start": 528,
+         "end": 528
+        },
+        {
+         "residue": "N",
+         "start": 542,
+         "end": 542
+        }
+       ]
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 412,
+     "end": 447,
+     "evalue": 3.495e-08,
+     "score": 38.0,
+     "fragments": [
+      {
+       "start": 412,
+       "end": 447,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "sites": [
+      {
+       "description": "Ca2+ binding site",
+       "locations": [
+        {
+         "residue": "D",
+         "start": 412,
+         "end": 412
+        },
+        {
+         "residue": "E",
+         "start": 415,
+         "end": 415
+        },
+        {
+         "residue": "N",
+         "start": 429,
+         "end": 429
+        }
+       ]
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 750,
+     "end": 780,
+     "evalue": 6.005e-08,
+     "score": 37.62,
+     "fragments": [
+      {
+       "start": 750,
+       "end": 780,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 343,
+     "end": 371,
+     "evalue": 1.919e-07,
+     "score": 36.08,
+     "fragments": [
+      {
+       "start": 343,
+       "end": 371,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 714,
+     "end": 740,
+     "evalue": 2.456e-07,
+     "score": 35.69,
+     "fragments": [
+      {
+       "start": 714,
+       "end": 740,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 595,
+     "end": 626,
+     "evalue": 1.537e-05,
+     "score": 30.68,
+     "fragments": [
+      {
+       "start": 595,
+       "end": 626,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  }
+ ],
+ "EE9CDDCA84C66D7FB465CC609FD0DCCD": [
+  {
+   "model_accession": "cd00054",
+   "signature": {
+    "accession": "cd00054",
+    "library": "CDD"
+   },
+   "locations": [
+    {
+     "start": 548,
+     "end": 588,
+     "evalue": 1.674e-11,
+     "score": 47.25,
+     "fragments": [
+      {
+       "start": 548,
+       "end": 588,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 703,
+     "end": 736,
+     "evalue": 1.254e-09,
+     "score": 41.85,
+     "fragments": [
+      {
+       "start": 703,
+       "end": 736,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "sites": [
+      {
+       "description": "Ca2+ binding site",
+       "locations": [
+        {
+         "residue": "D",
+         "start": 703,
+         "end": 703
+        },
+        {
+         "residue": "E",
+         "start": 706,
+         "end": 706
+        },
+        {
+         "residue": "N",
+         "start": 720,
+         "end": 720
+        }
+       ]
+      }
+     ],
+     "representative": false
+    }
+   ]
+  }
+ ],
+ "FDFE55320E02AF4874417E464D822185": [
+  {
+   "model_accession": "cd00063",
+   "signature": {
+    "accession": "cd00063",
+    "library": "CDD"
+   },
+   "locations": [
+    {
+     "start": 222,
+     "end": 321,
+     "evalue": 4.325e-22,
+     "score": 79.08,
+     "fragments": [
+      {
+       "start": 222,
+       "end": 321,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "sites": [
+      {
+       "description": "Interdomain contacts",
+       "locations": [
+        {
+         "residue": "P",
+         "start": 222,
+         "end": 222
+        },
+        {
+         "residue": "P",
+         "start": 291,
+         "end": 291
+        },
+        {
+         "residue": "G",
+         "start": 306,
+         "end": 306
+        }
+       ]
+      },
+      {
+       "description": "Cytokine receptor motif",
+       "locations": [
+        {
+         "residue": "W",
+         "start": 310,
+         "end": 310
+        },
+        {
+         "residue": "S",
+         "start": 311,
+         "end": 311
+        },
+        {
+         "residue": "W",
+         "start": 313,
+         "end": 313
+        },
+        {
+         "residue": "S",
+         "start": 314,
+         "end": 314
+        }
+       ]
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 519,
+     "end": 610,
+     "evalue": 4.159e-14,
+     "score": 56.35,
+     "fragments": [
+      {
+       "start": 519,
+       "end": 610,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "sites": [
+      {
+       "description": "Interdomain contacts",
+       "locations": [
+        {
+         "residue": "P",
+         "start": 519,
+         "end": 519
+        },
+        {
+         "residue": "S",
+         "start": 584,
+         "end": 584
+        },
+        {
+         "residue": "G",
+         "start": 599,
+         "end": 599
+        }
+       ]
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 436,
+     "end": 507,
+     "evalue": 3.275e-05,
+     "score": 30.93,
+     "fragments": [
+      {
+       "start": 436,
+       "end": 507,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 345,
+     "end": 412,
+     "evalue": 5.332e-05,
+     "score": 30.54,
+     "fragments": [
+      {
+       "start": 345,
+       "end": 412,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "sites": [
+      {
+       "description": "Cytokine receptor motif",
+       "locations": [
+        {
+         "residue": "K",
+         "start": 408,
+         "end": 408
+        },
+        {
+         "residue": "S",
+         "start": 409,
+         "end": 409
+        },
+        {
+         "residue": "A",
+         "start": 411,
+         "end": 411
+        },
+        {
+         "residue": "A",
+         "start": 412,
+         "end": 412
+        }
+       ]
+      }
+     ],
+     "representative": false
+    }
+   ]
+  }
+ ]
+}
