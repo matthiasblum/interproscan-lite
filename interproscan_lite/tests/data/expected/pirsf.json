@@ -1,0 +1,198 @@
+{
+ "427B0012F5464BDD5B2C4F015A5CB648": [
+  {
+   "model_accession": "PIRSF000619",
+   "signature": {
+    "accession": "PIRSF000619",
+    "library": "PIRSF"
+   },
+   "evalue": 0.0,
+   "score": 1954.0,
+   "locations": [
+    {
+     "start": 4,
+     "end": 1290,
+     "hmm_start": 6,
+     "hmm_end": 1269,
+     "hmm_length": 1277,
+     "hmm_bounds": "..",
+     "envelope_start": 1,
+     "envelope_end": 1296,
+     "evalue": 0.0,
+     "score": 1954.0,
+     "fragments": [
+      {
+       "start": 4,
+       "end": 1290,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  }
+ ],
+ "98CD69C65ECED953DC9FFCB989F1F424": [
+  {
+   "model_accession": "PIRSF006246",
+   "signature": {
+    "accession": "PIRSF006246",
+    "library": "PIRSF"
+   },
+   "evalue": 2.762e-55,
+   "score": 178.1,
+   "locations": [
+    {
+     "start": 1,
+     "end": 118,
+     "hmm_start": 1,
+     "hmm_end": 118,
+     "hmm_length": 131,
+     "hmm_bounds": "[.",
+     "envelope_start": 1,
+     "envelope_end": 120,
+     "evalue": 2.762e-55,
+     "score": 178.1,
+     "fragments": [
+      {
+       "start": 1,
+       "end": 118,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  }
+ ],
+ "99D03B567DBCDD7FB0DD21FB40D5D283": [
+  {
+   "model_accession": "PIRSF000619",
+   "signature": {
+    "accession": "PIRSF000619",
+    "library": "PIRSF"
+   },
+   "evalue": 0.0,
+   "score": 1909.0,
+   "locations": [
+    {
+     "start": 6,
+     "end": 1204,
+     "hmm_start": 6,
+     "hmm_end": 1270,
+     "hmm_length": 1277,
+     "hmm_bounds": "..",
+     "envelope_start": 1,
+     "envelope_end": 1209,
+     "evalue": 0.0,
+     "score": 1909.0,
+     "fragments": [
+      {
+       "start": 6,
+       "end": 1204,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  }
+ ],
+ "D382089D24284E21BB2ECA7682350D60": [
+  {
+   "model_accession": "PIRSF001767",
+   "signature": {
+    "accession": "PIRSF001767",
+    "library": "PIRSF"
+   },
+   "evalue": 2.571e-156,
+   "score": 513.9,
+   "locations": [
+    {
+     "start": 22,
+     "end": 513,
+     "hmm_start": 96,
+     "hmm_end": 559,
+     "hmm_length": 562,
+     "hmm_bounds": "..",
+     "envelope_start": 6,
+     "envelope_end": 513,
+     "evalue": 2.571e-156,
+     "score": 513.9,
+     "fragments": [
+      {
+       "start": 22,
+       "end": 513,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  }
+ ],
+ "D660115260CD44AC16A7F28C9627208C": [
+  {
+   "model_accession": "PIRSF006748",
+   "signature": {
+    "accession": "PIRSF006748",
+    "library": "PIRSF"
+   },
+   "evalue": 4.423e-237,
+   "score": 780.1,
+   "locations": [
+    {
+     "start": 1,
+     "end": 491,
+     "hmm_start": 1,
+     "hmm_end": 488,
+     "hmm_length": 488,
+     "hmm_bounds": "[]",
+     "envelope_start": 1,
+     "envelope_end": 491,
+     "evalue": 4.423e-237,
+     "score": 780.1,
+     "fragments": [
+      {
+       "start": 1,
+       "end": 491,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  },
+  {
+   "model_accession": "PIRSF500700",
+   "signature": {
+    "accession": "PIRSF500700",
+    "library": "PIRSF"
+   },
+   "evalue": 7.986e-277,
+   "score": 911.0,
+   "locations": [
+    {
+     "start": 4,
+     "end": 491,
+     "hmm_start": 1,
+     "hmm_end": 478,
+     "hmm_length": 478,
+     "hmm_bounds": "[]",
+     "envelope_start": 4,
+     "envelope_end": 491,
+     "evalue": 7.986e-277,
+     "score": 911.0,
+     "fragments": [
+      {
+       "start": 4,
+       "end": 491,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  }
+ ]
+}
