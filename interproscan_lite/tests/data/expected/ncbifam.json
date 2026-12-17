@@ -1,0 +1,814 @@
+{
+ "04A129E51F351B91B6373645AFDBCC58": [
+  {
+   "model_accession": "TIGR00012",
+   "signature": {
+    "accession": "TIGR00012",
+    "library": "NCBIFAM"
+   },
+   "evalue": 2.035e-15,
+   "score": 67.75,
+   "locations": [
+    {
+     "start": 5,
+     "end": 59,
+     "hmm_start": 1,
+     "hmm_end": 55,
+     "hmm_length": 56,
+     "hmm_bounds": "[.",
+     "envelope_start": 5,
+     "envelope_end": 60,
+     "evalue": 2.261e-15,
+     "score": 67.6,
+     "fragments": [
+      {
+       "start": 5,
+       "end": 59,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  }
+ ],
+ "04D4D234159E48BCF74B05FADF6A222D": [
+  {
+   "model_accession": "TIGR00423",
+   "signature": {
+    "accession": "TIGR00423",
+    "library": "NCBIFAM"
+   },
+   "evalue": 9.359e-123,
+   "score": 420.9,
+   "locations": [
+    {
+     "start": 50,
+     "end": 356,
+     "hmm_start": 1,
+     "hmm_end": 308,
+     "hmm_length": 310,
+     "hmm_bounds": "[.",
+     "envelope_start": 50,
+     "envelope_end": 358,
+     "evalue": 1.143e-122,
+     "score": 420.6,
+     "fragments": [
+      {
+       "start": 50,
+       "end": 356,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  }
+ ],
+ "0D59D160D94887A6F7505DB963FB6D30": [
+  {
+   "model_accession": "TIGR00423",
+   "signature": {
+    "accession": "TIGR00423",
+    "library": "NCBIFAM"
+   },
+   "evalue": 2.867e-146,
+   "score": 498.2,
+   "locations": [
+    {
+     "start": 45,
+     "end": 358,
+     "hmm_start": 1,
+     "hmm_end": 310,
+     "hmm_length": 310,
+     "hmm_bounds": "[]",
+     "envelope_start": 45,
+     "envelope_end": 358,
+     "evalue": 3.315e-146,
+     "score": 497.9,
+     "fragments": [
+      {
+       "start": 45,
+       "end": 358,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  }
+ ],
+ "2CA51DEA657FD1ACD23EE3969FE9F5B6": [
+  {
+   "model_accession": "TIGR00423",
+   "signature": {
+    "accession": "TIGR00423",
+    "library": "NCBIFAM"
+   },
+   "evalue": 1.018e-107,
+   "score": 371.5,
+   "locations": [
+    {
+     "start": 56,
+     "end": 364,
+     "hmm_start": 1,
+     "hmm_end": 309,
+     "hmm_length": 310,
+     "hmm_bounds": "[.",
+     "envelope_start": 56,
+     "envelope_end": 365,
+     "evalue": 1.2e-107,
+     "score": 371.3,
+     "fragments": [
+      {
+       "start": 56,
+       "end": 364,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  }
+ ],
+ "2F8E1D27BE307460D55F75625F16041E": [
+  {
+   "model_accession": "TIGR00423",
+   "signature": {
+    "accession": "TIGR00423",
+    "library": "NCBIFAM"
+   },
+   "evalue": 6.741e-101,
+   "score": 349.1,
+   "locations": [
+    {
+     "start": 57,
+     "end": 360,
+     "hmm_start": 2,
+     "hmm_end": 310,
+     "hmm_length": 310,
+     "hmm_bounds": ".]",
+     "envelope_start": 56,
+     "envelope_end": 360,
+     "evalue": 8.367e-101,
+     "score": 348.8,
+     "fragments": [
+      {
+       "start": 57,
+       "end": 360,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  }
+ ],
+ "43617C6492F15B692066A7E301101847": [
+  {
+   "model_accession": "TIGR00423",
+   "signature": {
+    "accession": "TIGR00423",
+    "library": "NCBIFAM"
+   },
+   "evalue": 1.003e-115,
+   "score": 397.8,
+   "locations": [
+    {
+     "start": 534,
+     "end": 841,
+     "hmm_start": 1,
+     "hmm_end": 307,
+     "hmm_length": 310,
+     "hmm_bounds": "[.",
+     "envelope_start": 534,
+     "envelope_end": 844,
+     "evalue": 3.482e-104,
+     "score": 359.9,
+     "fragments": [
+      {
+       "start": 534,
+       "end": 841,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  }
+ ],
+ "448225A33DA6F9379C50BF88502DBDD1": [
+  {
+   "model_accession": "TIGR00423",
+   "signature": {
+    "accession": "TIGR00423",
+    "library": "NCBIFAM"
+   },
+   "evalue": 2.14e-123,
+   "score": 423.0,
+   "locations": [
+    {
+     "start": 47,
+     "end": 354,
+     "hmm_start": 1,
+     "hmm_end": 309,
+     "hmm_length": 310,
+     "hmm_bounds": "[.",
+     "envelope_start": 47,
+     "envelope_end": 355,
+     "evalue": 2.491e-123,
+     "score": 422.8,
+     "fragments": [
+      {
+       "start": 47,
+       "end": 354,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  }
+ ],
+ "4AC814C8ABDEC1EE6B97FE3CC18A3689": [
+  {
+   "model_accession": "TIGR00423",
+   "signature": {
+    "accession": "TIGR00423",
+    "library": "NCBIFAM"
+   },
+   "evalue": 1.353e-122,
+   "score": 420.4,
+   "locations": [
+    {
+     "start": 50,
+     "end": 356,
+     "hmm_start": 1,
+     "hmm_end": 308,
+     "hmm_length": 310,
+     "hmm_bounds": "[.",
+     "envelope_start": 50,
+     "envelope_end": 358,
+     "evalue": 1.638e-122,
+     "score": 420.1,
+     "fragments": [
+      {
+       "start": 50,
+       "end": 356,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  }
+ ],
+ "4CF6A596879D42C39129301C669E4974": [
+  {
+   "model_accession": "TIGR00423",
+   "signature": {
+    "accession": "TIGR00423",
+    "library": "NCBIFAM"
+   },
+   "evalue": 3.179e-124,
+   "score": 425.7,
+   "locations": [
+    {
+     "start": 551,
+     "end": 859,
+     "hmm_start": 1,
+     "hmm_end": 308,
+     "hmm_length": 310,
+     "hmm_bounds": "[.",
+     "envelope_start": 551,
+     "envelope_end": 860,
+     "evalue": 7.355e-110,
+     "score": 378.6,
+     "fragments": [
+      {
+       "start": 551,
+       "end": 859,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  }
+ ],
+ "5AEDC69C59082159C383338A6E6B29AC": [
+  {
+   "model_accession": "TIGR00423",
+   "signature": {
+    "accession": "TIGR00423",
+    "library": "NCBIFAM"
+   },
+   "evalue": 2.74e-115,
+   "score": 396.4,
+   "locations": [
+    {
+     "start": 67,
+     "end": 387,
+     "hmm_start": 1,
+     "hmm_end": 308,
+     "hmm_length": 310,
+     "hmm_bounds": "[.",
+     "envelope_start": 67,
+     "envelope_end": 389,
+     "evalue": 3.292e-115,
+     "score": 396.1,
+     "fragments": [
+      {
+       "start": 67,
+       "end": 387,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  }
+ ],
+ "5E8F15FC47B9AB884041DED2DAAB1FD3": [
+  {
+   "model_accession": "TIGR00423",
+   "signature": {
+    "accession": "TIGR00423",
+    "library": "NCBIFAM"
+   },
+   "evalue": 5.514e-122,
+   "score": 418.4,
+   "locations": [
+    {
+     "start": 50,
+     "end": 356,
+     "hmm_start": 1,
+     "hmm_end": 308,
+     "hmm_length": 310,
+     "hmm_bounds": "[.",
+     "envelope_start": 50,
+     "envelope_end": 358,
+     "evalue": 6.674e-122,
+     "score": 418.1,
+     "fragments": [
+      {
+       "start": 50,
+       "end": 356,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  }
+ ],
+ "7C8FFC62A8EACE231670D794453AE613": [
+  {
+   "model_accession": "TIGR00229",
+   "signature": {
+    "accession": "TIGR00229",
+    "library": "NCBIFAM"
+   },
+   "evalue": 1.259e-12,
+   "score": 59.33,
+   "locations": [
+    {
+     "start": 100,
+     "end": 153,
+     "hmm_start": 18,
+     "hmm_end": 71,
+     "hmm_length": 126,
+     "hmm_bounds": "..",
+     "envelope_start": 94,
+     "envelope_end": 188,
+     "evalue": 0.1001,
+     "score": 24.1,
+     "fragments": [
+      {
+       "start": 100,
+       "end": 153,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 249,
+     "end": 330,
+     "hmm_start": 24,
+     "hmm_end": 105,
+     "hmm_length": 126,
+     "hmm_bounds": "..",
+     "envelope_start": 238,
+     "envelope_end": 339,
+     "evalue": 0.0003173,
+     "score": 32.18,
+     "fragments": [
+      {
+       "start": 249,
+       "end": 330,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  }
+ ],
+ "7D6BF96D39AAC21E108AAED1BF236E22": [
+  {
+   "model_accession": "TIGR01574",
+   "signature": {
+    "accession": "TIGR01574",
+    "library": "NCBIFAM"
+   },
+   "evalue": 5.012e-133,
+   "score": 455.9,
+   "locations": [
+    {
+     "start": 31,
+     "end": 470,
+     "hmm_start": 2,
+     "hmm_end": 434,
+     "hmm_length": 437,
+     "hmm_bounds": "..",
+     "envelope_start": 30,
+     "envelope_end": 472,
+     "evalue": 6.026e-133,
+     "score": 455.6,
+     "fragments": [
+      {
+       "start": 31,
+       "end": 470,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  }
+ ],
+ "983BE40C44F323D17C0749252BAD00C8": [
+  {
+   "model_accession": "TIGR00231",
+   "signature": {
+    "accession": "TIGR00231",
+    "library": "NCBIFAM"
+   },
+   "evalue": 7.393e-28,
+   "score": 108.8,
+   "locations": [
+    {
+     "start": 10,
+     "end": 162,
+     "hmm_start": 5,
+     "hmm_end": 159,
+     "hmm_length": 164,
+     "hmm_bounds": "..",
+     "envelope_start": 7,
+     "envelope_end": 167,
+     "evalue": 9.694e-28,
+     "score": 108.4,
+     "fragments": [
+      {
+       "start": 10,
+       "end": 162,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  }
+ ],
+ "9F091040FF08DC9AC416E9618B0333E6": [
+  {
+   "model_accession": "TIGR01574",
+   "signature": {
+    "accession": "TIGR01574",
+    "library": "NCBIFAM"
+   },
+   "evalue": 1.099e-132,
+   "score": 454.7,
+   "locations": [
+    {
+     "start": 31,
+     "end": 470,
+     "hmm_start": 2,
+     "hmm_end": 434,
+     "hmm_length": 437,
+     "hmm_bounds": "..",
+     "envelope_start": 30,
+     "envelope_end": 472,
+     "evalue": 1.317e-132,
+     "score": 454.5,
+     "fragments": [
+      {
+       "start": 31,
+       "end": 470,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  }
+ ],
+ "AB3C540CEF51E498F53CF250D2AAA612": [
+  {
+   "model_accession": "TIGR00423",
+   "signature": {
+    "accession": "TIGR00423",
+    "library": "NCBIFAM"
+   },
+   "evalue": 2.688e-141,
+   "score": 481.8,
+   "locations": [
+    {
+     "start": 39,
+     "end": 342,
+     "hmm_start": 1,
+     "hmm_end": 310,
+     "hmm_length": 310,
+     "hmm_bounds": "[]",
+     "envelope_start": 39,
+     "envelope_end": 342,
+     "evalue": 3.061e-141,
+     "score": 481.6,
+     "fragments": [
+      {
+       "start": 39,
+       "end": 342,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  }
+ ],
+ "AC3483AA727CE415BE1D04F6E07731E0": [
+  {
+   "model_accession": "TIGR00423",
+   "signature": {
+    "accession": "TIGR00423",
+    "library": "NCBIFAM"
+   },
+   "evalue": 4.531e-143,
+   "score": 487.6,
+   "locations": [
+    {
+     "start": 54,
+     "end": 364,
+     "hmm_start": 1,
+     "hmm_end": 310,
+     "hmm_length": 310,
+     "hmm_bounds": "[]",
+     "envelope_start": 54,
+     "envelope_end": 364,
+     "evalue": 5.375e-143,
+     "score": 487.4,
+     "fragments": [
+      {
+       "start": 54,
+       "end": 364,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  }
+ ],
+ "B5BA84349BD3ADFACB3C4217FF6FE5A1": [
+  {
+   "model_accession": "TIGR00423",
+   "signature": {
+    "accession": "TIGR00423",
+    "library": "NCBIFAM"
+   },
+   "evalue": 9.369e-119,
+   "score": 407.8,
+   "locations": [
+    {
+     "start": 528,
+     "end": 836,
+     "hmm_start": 1,
+     "hmm_end": 308,
+     "hmm_length": 310,
+     "hmm_bounds": "[.",
+     "envelope_start": 528,
+     "envelope_end": 838,
+     "evalue": 5.174e-106,
+     "score": 365.9,
+     "fragments": [
+      {
+       "start": 528,
+       "end": 836,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  }
+ ],
+ "CD605FFD34020EF48057DDB0A2762612": [
+  {
+   "model_accession": "TIGR00231",
+   "signature": {
+    "accession": "TIGR00231",
+    "library": "NCBIFAM"
+   },
+   "evalue": 1.574e-11,
+   "score": 55.69,
+   "locations": [
+    {
+     "start": 13,
+     "end": 145,
+     "hmm_start": 4,
+     "hmm_end": 128,
+     "hmm_length": 164,
+     "hmm_bounds": "..",
+     "envelope_start": 10,
+     "envelope_end": 155,
+     "evalue": 6.241e-11,
+     "score": 53.75,
+     "fragments": [
+      {
+       "start": 13,
+       "end": 145,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  }
+ ],
+ "D50400559D434606ADEF3596B7C69598": [
+  {
+   "model_accession": "TIGR00423",
+   "signature": {
+    "accession": "TIGR00423",
+    "library": "NCBIFAM"
+   },
+   "evalue": 6.292e-122,
+   "score": 418.2,
+   "locations": [
+    {
+     "start": 555,
+     "end": 863,
+     "hmm_start": 1,
+     "hmm_end": 308,
+     "hmm_length": 310,
+     "hmm_bounds": "[.",
+     "envelope_start": 555,
+     "envelope_end": 865,
+     "evalue": 4.446e-109,
+     "score": 376.0,
+     "fragments": [
+      {
+       "start": 555,
+       "end": 863,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  }
+ ],
+ "D8F6E1B7E1D94B263FD8E7C9030F0277": [
+  {
+   "model_accession": "TIGR00423",
+   "signature": {
+    "accession": "TIGR00423",
+    "library": "NCBIFAM"
+   },
+   "evalue": 3.631e-120,
+   "score": 412.4,
+   "locations": [
+    {
+     "start": 544,
+     "end": 852,
+     "hmm_start": 1,
+     "hmm_end": 308,
+     "hmm_length": 310,
+     "hmm_bounds": "[.",
+     "envelope_start": 544,
+     "envelope_end": 854,
+     "evalue": 3.558e-109,
+     "score": 376.3,
+     "fragments": [
+      {
+       "start": 544,
+       "end": 852,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  }
+ ],
+ "D955B3C9C0A37AF3DAAAE5167BF1F231": [
+  {
+   "model_accession": "TIGR00423",
+   "signature": {
+    "accession": "TIGR00423",
+    "library": "NCBIFAM"
+   },
+   "evalue": 1.29e-127,
+   "score": 436.9,
+   "locations": [
+    {
+     "start": 56,
+     "end": 364,
+     "hmm_start": 1,
+     "hmm_end": 308,
+     "hmm_length": 310,
+     "hmm_bounds": "[.",
+     "envelope_start": 56,
+     "envelope_end": 366,
+     "evalue": 1.577e-127,
+     "score": 436.6,
+     "fragments": [
+      {
+       "start": 56,
+       "end": 364,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  }
+ ],
+ "E3A756C09456AABF02D289F081AA1FEB": [
+  {
+   "model_accession": "TIGR01574",
+   "signature": {
+    "accession": "TIGR01574",
+    "library": "NCBIFAM"
+   },
+   "evalue": 7.655e-128,
+   "score": 438.8,
+   "locations": [
+    {
+     "start": 4,
+     "end": 435,
+     "hmm_start": 1,
+     "hmm_end": 435,
+     "hmm_length": 437,
+     "hmm_bounds": "[.",
+     "envelope_start": 4,
+     "envelope_end": 437,
+     "evalue": 9.404e-128,
+     "score": 438.5,
+     "fragments": [
+      {
+       "start": 4,
+       "end": 435,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  }
+ ],
+ "EF950D012453182DAA885CCE5F857F69": [
+  {
+   "model_accession": "TIGR00423",
+   "signature": {
+    "accession": "TIGR00423",
+    "library": "NCBIFAM"
+   },
+   "evalue": 3.02e-123,
+   "score": 422.5,
+   "locations": [
+    {
+     "start": 544,
+     "end": 853,
+     "hmm_start": 1,
+     "hmm_end": 309,
+     "hmm_length": 310,
+     "hmm_bounds": "[.",
+     "envelope_start": 544,
+     "envelope_end": 854,
+     "evalue": 1.701e-109,
+     "score": 377.4,
+     "fragments": [
+      {
+       "start": 544,
+       "end": 853,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  }
+ ]
+}
