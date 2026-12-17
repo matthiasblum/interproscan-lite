@@ -166,10 +166,21 @@ def _write_sfld(match: Match) -> dict:
             {
                 "description": site.description,
                 "numLocations": len(site.locations),
-                "siteLocations": [{"start": s.start, "end": s.end, "residue": s.residue} for s in site.locations],
+                "siteLocations": [
+                    {"start": s.start, "end": s.end, "residue": s.residue}
+                    for s in site.locations
+                ],
             }
             for site in loc.sites
         ]
+    return data
+
+
+def _write_smart(match: Match) -> dict:
+    data = _write_default(match)
+    for location in data["locations"]:
+        del location["envelopeStart"]
+        del location["envelopeEnd"]
     return data
 
 
@@ -185,6 +196,7 @@ _WRITERS = {
     "prosite patterns": _write_pftools,
     "prosite profiles": _write_pftools,
     "sfld": _write_sfld,
+    "smart": _write_smart,
 }
 
 

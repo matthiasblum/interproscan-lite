@@ -5,9 +5,6 @@ from pathlib import Path
 from typing import TextIO
 
 
-from .errors import ExternalToolError
-
-
 def decode(raw: bytes) -> str:
     try:
         return raw.decode("utf-8").strip()
@@ -32,16 +29,14 @@ def find_program(*names: str) -> str:
         if path := shutil.which(name):
             return path
 
-    raise ExternalToolError(f"{' or '.join(names)} not found on the PATH")
+    raise RuntimeError(f"{' or '.join(names)} not found on the PATH")
 
 
-def run_command(
-    *command: str | Path, env: dict[str, str] | None = None
-) -> subprocess.CompletedProcess[str]:
-    proc = subprocess.run(command, capture_output=True, text=True, env=env, check=False)
+def run_command(*command: str | Path) -> subprocess.CompletedProcess[str]:
+    proc = subprocess.run(command, capture_output=True, text=True, check=False)
     if proc.returncode != 0:
         cmd = " ".join(map(str, command))
-        raise ExternalToolError(
+        raise RuntimeError(
             f"'{cmd}' failed (exit code {proc.returncode}): {proc.stderr.strip()}"
         )
 

@@ -7,6 +7,7 @@ _DOMAIN_LIBRARIES = {
     "CATH-Gene3D",
     "CDD",
     "PROSITE profiles",
+    "SMART",
 }
 _MOTIF_LIBRARIES = {"PRINTS", "PROSITE patterns"}
 

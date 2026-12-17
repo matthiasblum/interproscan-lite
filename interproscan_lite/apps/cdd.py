@@ -5,8 +5,7 @@ from tempfile import TemporaryFile
 
 
 from .base import Application, MatchesBySequence
-from ..errors import ExternalToolError
-from ..model import Location, Match, Protein, Signature, Site, SiteLocation
+from ..model import Location, Match, Signature, Site, SiteLocation
 from ..utils import find_program
 from ..sequences import write_fasta
 
@@ -76,7 +75,7 @@ def run_tools(fasta: Path, database: Path, data: Path, threads: int) -> Iterator
                 )
 
         if errors:
-            raise ExternalToolError("\n".join(errors))
+            raise RuntimeError("\n".join(errors))
 
 
 def parse_rpsbproc(lines: Iterable[str], library: str) -> MatchesBySequence:
