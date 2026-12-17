@@ -180,7 +180,7 @@ def _site_lines(family: SiteFamily, dom: Domain) -> list[list[tuple[str, str]] |
     for feature in family.features:
         fully_matched = True
         for f, expected in zip(found, feature):
-            if f is not None or f[0] != expected:
+            if f is None or f[0] != expected:
                 fully_matched = False
                 break
 
