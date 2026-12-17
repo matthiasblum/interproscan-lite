@@ -1,0 +1,56 @@
+"""Download the latest InterPro release, and SFLD (smallest database with HMMs)"""
+
+import shutil
+
+import pytest
+
+from interproscan_lite import download as module
+from interproscan_lite.apps.hmmer3 import digitize
+from interproscan_lite.apps.sfld import SFLD
+from interproscan_lite.datadir import DataDir
+from interproscan_lite.download import download
+from interproscan_lite.sequences import read_fasta
+
+
+pytestmark = pytest.mark.network
+
+
+@pytest.fixture(scope="module")
+def root(tmp_path_factory):
+    path = tmp_path_factory.mktemp("download") / "data"
+    download(path, quiet=True, applications=[SFLD])
+    return path
+
+
+def test_files(root):
+    """Everything needed by a scan, and no temporary files"""
+    data = DataDir.open(root)  # checks the InterPro files
+    assert data.missing_files(SFLD) == []
+    assert {path.name for path in root.iterdir()} == {"interpro", "sfld"}
+
+
+def test_pressed_hmms(root, test_fasta, tmp_path):
+    """Same matches with the pressed HMMs as with the text file"""
+    pressed = SFLD(DataDir.open(root).app_files(SFLD))
+    assert pressed.hmm_path().suffix == ".h3m"
+
+    hmm = tmp_path / "sfld.hmm"
+    shutil.copy(pressed.files["hmm"], hmm)
+    text = SFLD({**pressed.files, "hmm": hmm})
+    assert text.hmm_path() == hmm
+
+    proteins = read_fasta(test_fasta)
+    sequences = digitize(proteins)
+    matches = pressed.run(proteins, sequences, cpus=1)
+    assert any(matches.values())
+    assert matches == text.run(proteins, sequences, cpus=1)
+
+
+def test_download_again(root, monkeypatch):
+    """Nothing is downloaded if the data directory is complete"""
+
+    def fail(*args):
+        pytest.fail("downloaded again")
+
+    monkeypatch.setattr(module, "_install", fail)
+    download(root, quiet=True, applications=[SFLD])
