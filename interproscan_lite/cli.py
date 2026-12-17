@@ -4,12 +4,12 @@ from pathlib import Path
 
 import click
 
-from . import __version__
 from .apps import APPLICATIONS, Application, resolve_applications
 from .download import download
 from .errors import DataError, FastaError
 from .output import FORMATS
 from .pipeline import search
+from .versions import get_versions
 
 
 def _applications(ctx, param, value: str | None):
@@ -63,7 +63,6 @@ def _log(level: int):
 
 
 @click.group(context_settings={"help_option_names": ["-h", "--help"]})
-@click.version_option(__version__)
 def cli():
     """InterProScan-lite"""
 
@@ -160,6 +159,20 @@ def search_command(
 ):
     _log(logging.WARNING if quiet else logging.INFO)
     search(input, datadir, applications, formats, output, interpro, cpus, quiet)
+
+
+@cli.command("version")
+@click.option(
+    "--full",
+    is_flag=True,
+    help="Also print the versions of the packages used by applications.",
+)
+def version_command(full: bool):
+    """Print the version of InterProScan-lite."""
+    versions = get_versions(full)
+    width = max(map(len, versions))
+    for name, version in versions.items():
+        click.echo(f"{name:<{width}}  {version}")
 
 
 def main(args: list[str] | None = None) -> int:
