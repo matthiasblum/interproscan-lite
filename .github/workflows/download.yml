@@ -1,6 +1,5 @@
 name: Download
 
-# Downloads InterPro and SFLD: only if the code used to download changed
 on:
   push:
     # branches: [main]
