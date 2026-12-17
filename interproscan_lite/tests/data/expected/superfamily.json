@@ -1,0 +1,967 @@
+{
+ "0001C5D32DCCB8E03267C370872E1694": [
+  {
+   "model_accession": "0053854",
+   "signature": {
+    "accession": "SSF57184",
+    "library": "SUPERFAMILY"
+   },
+   "locations": [
+    {
+     "start": 438,
+     "end": 567,
+     "hmm_length": 155,
+     "evalue": 1.199e-14,
+     "fragments": [
+      {
+       "start": 438,
+       "end": 567,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 324,
+     "end": 454,
+     "hmm_length": 155,
+     "evalue": 2.339e-11,
+     "fragments": [
+      {
+       "start": 324,
+       "end": 454,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 654,
+     "end": 786,
+     "hmm_length": 155,
+     "evalue": 7.059e-09,
+     "fragments": [
+      {
+       "start": 654,
+       "end": 786,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  },
+  {
+   "model_accession": "0046526",
+   "signature": {
+    "accession": "SSF57196",
+    "library": "SUPERFAMILY"
+   },
+   "locations": [
+    {
+     "start": 629,
+     "end": 665,
+     "hmm_length": 39,
+     "evalue": 1.685e-09,
+     "fragments": [
+      {
+       "start": 629,
+       "end": 665,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 820,
+     "end": 856,
+     "hmm_length": 39,
+     "evalue": 3.233e-07,
+     "fragments": [
+      {
+       "start": 820,
+       "end": 856,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 782,
+     "end": 818,
+     "hmm_length": 39,
+     "evalue": 5.15e-07,
+     "fragments": [
+      {
+       "start": 782,
+       "end": 818,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  }
+ ],
+ "10BFD190BC1C845B75939C3D21797971": [
+  {
+   "model_accession": "0053854",
+   "signature": {
+    "accession": "SSF57184",
+    "library": "SUPERFAMILY"
+   },
+   "locations": [
+    {
+     "start": 74,
+     "end": 530,
+     "hmm_length": 155,
+     "evalue": 1.499e-06,
+     "fragments": [
+      {
+       "start": 74,
+       "end": 142,
+       "dc_status": "C_TERMINAL_DISC"
+      },
+      {
+       "start": 193,
+       "end": 206,
+       "dc_status": "NC_TERMINAL_DISC"
+      },
+      {
+       "start": 492,
+       "end": 530,
+       "dc_status": "N_TERMINAL_DISC"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  }
+ ],
+ "296F39735673CE7C45BF7390258B68F2": [
+  {
+   "model_accession": "0038012",
+   "signature": {
+    "accession": "SSF56502",
+    "library": "SUPERFAMILY"
+   },
+   "locations": [
+    {
+     "start": 83,
+     "end": 492,
+     "hmm_length": 317,
+     "evalue": 1.173e-169,
+     "fragments": [
+      {
+       "start": 83,
+       "end": 131,
+       "dc_status": "C_TERMINAL_DISC"
+      },
+      {
+       "start": 196,
+       "end": 301,
+       "dc_status": "NC_TERMINAL_DISC"
+      },
+      {
+       "start": 331,
+       "end": 492,
+       "dc_status": "N_TERMINAL_DISC"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  }
+ ],
+ "427B0012F5464BDD5B2C4F015A5CB648": [
+  {
+   "model_accession": "0053854",
+   "signature": {
+    "accession": "SSF57184",
+    "library": "SUPERFAMILY"
+   },
+   "locations": [
+    {
+     "start": 181,
+     "end": 330,
+     "hmm_length": 155,
+     "evalue": 5.158e-06,
+     "fragments": [
+      {
+       "start": 181,
+       "end": 330,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 495,
+     "end": 638,
+     "hmm_length": 155,
+     "evalue": 5.381e-05,
+     "fragments": [
+      {
+       "start": 495,
+       "end": 638,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  }
+ ],
+ "48AB71842F2E858E651CCA640E8E9A71": [
+  {
+   "model_accession": "0047005",
+   "signature": {
+    "accession": "SSF51338",
+    "library": "SUPERFAMILY"
+   },
+   "locations": [
+    {
+     "start": 2,
+     "end": 425,
+     "hmm_length": 127,
+     "evalue": 3.319e-25,
+     "fragments": [
+      {
+       "start": 2,
+       "end": 52,
+       "dc_status": "C_TERMINAL_DISC"
+      },
+      {
+       "start": 365,
+       "end": 425,
+       "dc_status": "N_TERMINAL_DISC"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  }
+ ],
+ "581FA790C6CF5C710B0DD735833153AD": [
+  {
+   "model_accession": "0053854",
+   "signature": {
+    "accession": "SSF57184",
+    "library": "SUPERFAMILY"
+   },
+   "locations": [
+    {
+     "start": 734,
+     "end": 864,
+     "hmm_length": 155,
+     "evalue": 1.83e-16,
+     "fragments": [
+      {
+       "start": 734,
+       "end": 864,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 622,
+     "end": 750,
+     "hmm_length": 155,
+     "evalue": 2.743e-14,
+     "fragments": [
+      {
+       "start": 622,
+       "end": 750,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 505,
+     "end": 636,
+     "hmm_length": 155,
+     "evalue": 1.198e-13,
+     "fragments": [
+      {
+       "start": 505,
+       "end": 636,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 178,
+     "end": 295,
+     "hmm_length": 155,
+     "evalue": 2.073e-12,
+     "fragments": [
+      {
+       "start": 178,
+       "end": 295,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 406,
+     "end": 522,
+     "hmm_length": 155,
+     "evalue": 5.343e-12,
+     "fragments": [
+      {
+       "start": 406,
+       "end": 522,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 290,
+     "end": 408,
+     "hmm_length": 155,
+     "evalue": 6.06e-12,
+     "fragments": [
+      {
+       "start": 290,
+       "end": 408,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  },
+  {
+   "model_accession": "0046526",
+   "signature": {
+    "accession": "SSF57196",
+    "library": "SUPERFAMILY"
+   },
+   "locations": [
+    {
+     "start": 898,
+     "end": 934,
+     "hmm_length": 39,
+     "evalue": 1.042e-09,
+     "fragments": [
+      {
+       "start": 898,
+       "end": 934,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 860,
+     "end": 897,
+     "hmm_length": 39,
+     "evalue": 8.796e-08,
+     "fragments": [
+      {
+       "start": 860,
+       "end": 897,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 20,
+     "end": 55,
+     "hmm_length": 39,
+     "evalue": 1.082e-06,
+     "fragments": [
+      {
+       "start": 20,
+       "end": 55,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  }
+ ],
+ "6A1824AF6F5E142831D213F1B827420A": [
+  {
+   "model_accession": "0053854",
+   "signature": {
+    "accession": "SSF57184",
+    "library": "SUPERFAMILY"
+   },
+   "locations": [
+    {
+     "start": 173,
+     "end": 305,
+     "hmm_length": 155,
+     "evalue": 1.636e-10,
+     "fragments": [
+      {
+       "start": 173,
+       "end": 305,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 1136,
+     "end": 1250,
+     "hmm_length": 155,
+     "evalue": 1.353e-07,
+     "fragments": [
+      {
+       "start": 1136,
+       "end": 1250,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 377,
+     "end": 480,
+     "hmm_length": 155,
+     "evalue": 3.1e-06,
+     "fragments": [
+      {
+       "start": 377,
+       "end": 480,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  },
+  {
+   "model_accession": "0046526",
+   "signature": {
+    "accession": "SSF57196",
+    "library": "SUPERFAMILY"
+   },
+   "locations": [
+    {
+     "start": 147,
+     "end": 183,
+     "hmm_length": 39,
+     "evalue": 6.437e-09,
+     "fragments": [
+      {
+       "start": 147,
+       "end": 183,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 1296,
+     "end": 1332,
+     "hmm_length": 39,
+     "evalue": 9.568e-09,
+     "fragments": [
+      {
+       "start": 1296,
+       "end": 1332,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 1139,
+     "end": 1175,
+     "hmm_length": 39,
+     "evalue": 1.297e-07,
+     "fragments": [
+      {
+       "start": 1139,
+       "end": 1175,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 303,
+     "end": 337,
+     "hmm_length": 39,
+     "evalue": 1.405e-07,
+     "fragments": [
+      {
+       "start": 303,
+       "end": 337,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 672,
+     "end": 706,
+     "hmm_length": 39,
+     "evalue": 3.39e-06,
+     "fragments": [
+      {
+       "start": 672,
+       "end": 706,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 888,
+     "end": 922,
+     "hmm_length": 39,
+     "evalue": 1.67e-05,
+     "fragments": [
+      {
+       "start": 888,
+       "end": 922,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  }
+ ],
+ "84706F0EE2A4D23AE4050036E62DAC5D": [
+  {
+   "model_accession": "0053854",
+   "signature": {
+    "accession": "SSF57184",
+    "library": "SUPERFAMILY"
+   },
+   "locations": [
+    {
+     "start": 438,
+     "end": 567,
+     "hmm_length": 155,
+     "evalue": 1.207e-14,
+     "fragments": [
+      {
+       "start": 438,
+       "end": 567,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 731,
+     "end": 857,
+     "hmm_length": 155,
+     "evalue": 2.764e-10,
+     "fragments": [
+      {
+       "start": 731,
+       "end": 857,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 324,
+     "end": 458,
+     "hmm_length": 155,
+     "evalue": 4.247e-10,
+     "fragments": [
+      {
+       "start": 324,
+       "end": 458,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  },
+  {
+   "model_accession": "0046526",
+   "signature": {
+    "accession": "SSF57196",
+    "library": "SUPERFAMILY"
+   },
+   "locations": [
+    {
+     "start": 629,
+     "end": 666,
+     "hmm_length": 39,
+     "evalue": 1.858e-09,
+     "fragments": [
+      {
+       "start": 629,
+       "end": 666,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 667,
+     "end": 703,
+     "hmm_length": 39,
+     "evalue": 4.039e-08,
+     "fragments": [
+      {
+       "start": 667,
+       "end": 703,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 707,
+     "end": 741,
+     "hmm_length": 39,
+     "evalue": 8.782e-05,
+     "fragments": [
+      {
+       "start": 707,
+       "end": 741,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  }
+ ],
+ "99D03B567DBCDD7FB0DD21FB40D5D283": [
+  {
+   "model_accession": "0053854",
+   "signature": {
+    "accession": "SSF57184",
+    "library": "SUPERFAMILY"
+   },
+   "locations": [
+    {
+     "start": 183,
+     "end": 333,
+     "hmm_length": 155,
+     "evalue": 1.699e-06,
+     "fragments": [
+      {
+       "start": 183,
+       "end": 333,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  }
+ ],
+ "AD6ADF8B04AF1A4FA637C778C1440187": [
+  {
+   "model_accession": "0038012",
+   "signature": {
+    "accession": "SSF56502",
+    "library": "SUPERFAMILY"
+   },
+   "locations": [
+    {
+     "start": 83,
+     "end": 492,
+     "hmm_length": 317,
+     "evalue": 1.988e-169,
+     "fragments": [
+      {
+       "start": 83,
+       "end": 131,
+       "dc_status": "C_TERMINAL_DISC"
+      },
+      {
+       "start": 196,
+       "end": 301,
+       "dc_status": "NC_TERMINAL_DISC"
+      },
+      {
+       "start": 331,
+       "end": 492,
+       "dc_status": "N_TERMINAL_DISC"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  }
+ ],
+ "E144A5C53A9A5EA745B9E066433859A1": [
+  {
+   "model_accession": "0053854",
+   "signature": {
+    "accession": "SSF57184",
+    "library": "SUPERFAMILY"
+   },
+   "locations": [
+    {
+     "start": 475,
+     "end": 591,
+     "hmm_length": 155,
+     "evalue": 3.987e-11,
+     "fragments": [
+      {
+       "start": 475,
+       "end": 591,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 340,
+     "end": 477,
+     "hmm_length": 155,
+     "evalue": 9.024e-11,
+     "fragments": [
+      {
+       "start": 340,
+       "end": 477,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 924,
+     "end": 1046,
+     "hmm_length": 155,
+     "evalue": 1.848e-09,
+     "fragments": [
+      {
+       "start": 924,
+       "end": 1046,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 807,
+     "end": 930,
+     "hmm_length": 155,
+     "evalue": 1.329e-08,
+     "fragments": [
+      {
+       "start": 807,
+       "end": 930,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 675,
+     "end": 810,
+     "hmm_length": 155,
+     "evalue": 3.924e-08,
+     "fragments": [
+      {
+       "start": 675,
+       "end": 810,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 101,
+     "end": 240,
+     "hmm_length": 155,
+     "evalue": 1.199e-07,
+     "fragments": [
+      {
+       "start": 101,
+       "end": 240,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 235,
+     "end": 356,
+     "hmm_length": 155,
+     "evalue": 3.938e-07,
+     "fragments": [
+      {
+       "start": 235,
+       "end": 356,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  },
+  {
+   "model_accession": "0046526",
+   "signature": {
+    "accession": "SSF57196",
+    "library": "SUPERFAMILY"
+   },
+   "locations": [
+    {
+     "start": 586,
+     "end": 622,
+     "hmm_length": 39,
+     "evalue": 1.114e-06,
+     "fragments": [
+      {
+       "start": 586,
+       "end": 622,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  }
+ ],
+ "E3CA42C1029FAEB031FE9B49E9744670": [
+  {
+   "model_accession": "0053854",
+   "signature": {
+    "accession": "SSF57184",
+    "library": "SUPERFAMILY"
+   },
+   "locations": [
+    {
+     "start": 438,
+     "end": 567,
+     "hmm_length": 155,
+     "evalue": 1.284e-14,
+     "fragments": [
+      {
+       "start": 438,
+       "end": 567,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 324,
+     "end": 454,
+     "hmm_length": 155,
+     "evalue": 1.009e-10,
+     "fragments": [
+      {
+       "start": 324,
+       "end": 454,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 731,
+     "end": 857,
+     "hmm_length": 155,
+     "evalue": 1.03e-09,
+     "fragments": [
+      {
+       "start": 731,
+       "end": 857,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  },
+  {
+   "model_accession": "0046526",
+   "signature": {
+    "accession": "SSF57196",
+    "library": "SUPERFAMILY"
+   },
+   "locations": [
+    {
+     "start": 629,
+     "end": 665,
+     "hmm_length": 39,
+     "evalue": 6.094e-09,
+     "fragments": [
+      {
+       "start": 629,
+       "end": 665,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 667,
+     "end": 703,
+     "hmm_length": 39,
+     "evalue": 3.054e-07,
+     "fragments": [
+      {
+       "start": 667,
+       "end": 703,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 707,
+     "end": 741,
+     "hmm_length": 39,
+     "evalue": 1.635e-05,
+     "fragments": [
+      {
+       "start": 707,
+       "end": 741,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  }
+ ],
+ "EE9CDDCA84C66D7FB465CC609FD0DCCD": [
+  {
+   "model_accession": "0053854",
+   "signature": {
+    "accession": "SSF57184",
+    "library": "SUPERFAMILY"
+   },
+   "locations": [
+    {
+     "start": 549,
+     "end": 748,
+     "hmm_length": 155,
+     "evalue": 8.427e-10,
+     "fragments": [
+      {
+       "start": 549,
+       "end": 587,
+       "dc_status": "C_TERMINAL_DISC"
+      },
+      {
+       "start": 702,
+       "end": 748,
+       "dc_status": "N_TERMINAL_DISC"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  }
+ ]
+}
