@@ -1,0 +1,413 @@
+{
+ "10BFD190BC1C845B75939C3D21797971": [
+  {
+   "model_accession": "1f5yA02",
+   "signature": {
+    "accession": "G3DSA:4.10.400.10",
+    "library": "CATH-Gene3D"
+   },
+   "evalue": 7.206e-07,
+   "score": 31.28,
+   "locations": [
+    {
+     "start": 74,
+     "end": 130,
+     "hmm_start": 9,
+     "hmm_end": 41,
+     "hmm_length": 41,
+     "hmm_bounds": ".]",
+     "envelope_start": 74,
+     "envelope_end": 130,
+     "evalue": 7.206e-07,
+     "score": 31.28,
+     "fragments": [
+      {
+       "start": 74,
+       "end": 130,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  }
+ ],
+ "161AC74360AD311A731B16369BF9081A": [
+  {
+   "model_accession": "2ztgA04",
+   "signature": {
+    "accession": "G3DSA:3.30.980.10",
+    "library": "CATH-Gene3D"
+   },
+   "evalue": 7.969e-54,
+   "score": 183.6,
+   "locations": [
+    {
+     "start": 552,
+     "end": 688,
+     "hmm_start": 1,
+     "hmm_end": 137,
+     "hmm_length": 137,
+     "hmm_bounds": "[]",
+     "envelope_start": 552,
+     "envelope_end": 689,
+     "evalue": 1.898e-53,
+     "score": 182.4,
+     "fragments": [
+      {
+       "start": 552,
+       "end": 613,
+       "dc_status": "C_TERMINAL_DISC"
+      },
+      {
+       "start": 668,
+       "end": 688,
+       "dc_status": "N_TERMINAL_DISC"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  },
+  {
+   "model_accession": "2ztgA05",
+   "signature": {
+    "accession": "G3DSA:3.30.54.20",
+    "library": "CATH-Gene3D"
+   },
+   "evalue": 7.969e-54,
+   "score": 183.6,
+   "locations": [
+    {
+     "start": 614,
+     "end": 667,
+     "hmm_start": 1,
+     "hmm_end": 137,
+     "hmm_length": 137,
+     "hmm_bounds": "[]",
+     "envelope_start": 552,
+     "envelope_end": 689,
+     "evalue": 1.898e-53,
+     "score": 182.4,
+     "fragments": [
+      {
+       "start": 614,
+       "end": 667,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  },
+  {
+   "model_accession": "3g98A00",
+   "signature": {
+    "accession": "G3DSA:3.10.310.40",
+    "library": "CATH-Gene3D"
+   },
+   "evalue": 9.565e-19,
+   "score": 69.43,
+   "locations": [
+    {
+     "start": 744,
+     "end": 845,
+     "hmm_start": 6,
+     "hmm_end": 104,
+     "hmm_length": 111,
+     "hmm_bounds": "..",
+     "envelope_start": 744,
+     "envelope_end": 845,
+     "evalue": 3.432e-18,
+     "score": 67.64,
+     "fragments": [
+      {
+       "start": 744,
+       "end": 845,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  }
+ ],
+ "663F987304BDCA488BE65E4C67F256B6": [
+  {
+   "model_accession": "1f5yA02",
+   "signature": {
+    "accession": "G3DSA:4.10.400.10",
+    "library": "CATH-Gene3D"
+   },
+   "evalue": 4.047e-29,
+   "score": 102.5,
+   "locations": [
+    {
+     "start": 1247,
+     "end": 1285,
+     "hmm_start": 4,
+     "hmm_end": 41,
+     "hmm_length": 41,
+     "hmm_bounds": ".]",
+     "envelope_start": 1247,
+     "envelope_end": 1285,
+     "evalue": 3.236e-10,
+     "score": 41.99,
+     "fragments": [
+      {
+       "start": 1247,
+       "end": 1285,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 1287,
+     "end": 1322,
+     "hmm_start": 5,
+     "hmm_end": 41,
+     "hmm_length": 41,
+     "hmm_bounds": ".]",
+     "envelope_start": 1287,
+     "envelope_end": 1322,
+     "evalue": 1.279e-09,
+     "score": 40.08,
+     "fragments": [
+      {
+       "start": 1287,
+       "end": 1322,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    },
+    {
+     "start": 1324,
+     "end": 1360,
+     "hmm_start": 5,
+     "hmm_end": 41,
+     "hmm_length": 41,
+     "hmm_bounds": ".]",
+     "envelope_start": 1324,
+     "envelope_end": 1360,
+     "evalue": 1.013e-08,
+     "score": 37.21,
+     "fragments": [
+      {
+       "start": 1324,
+       "end": 1360,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  }
+ ],
+ "E3BF58CFA4245D3C4FB974A14D27D975": [
+  {
+   "model_accession": "3fcsD05",
+   "signature": {
+    "accession": "G3DSA:2.10.25.10",
+    "library": "CATH-Gene3D"
+   },
+   "evalue": 1.358e-24,
+   "score": 87.85,
+   "locations": [
+    {
+     "start": 501,
+     "end": 548,
+     "hmm_start": 2,
+     "hmm_end": 48,
+     "hmm_length": 48,
+     "hmm_bounds": ".]",
+     "envelope_start": 501,
+     "envelope_end": 548,
+     "evalue": 8.996e-15,
+     "score": 56.41,
+     "fragments": [
+      {
+       "start": 501,
+       "end": 548,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  },
+  {
+   "model_accession": "1u8cB04",
+   "signature": {
+    "accession": "G3DSA:2.10.25.10",
+    "library": "CATH-Gene3D"
+   },
+   "evalue": 2.488e-31,
+   "score": 109.6,
+   "locations": [
+    {
+     "start": 549,
+     "end": 588,
+     "hmm_start": 1,
+     "hmm_end": 39,
+     "hmm_length": 40,
+     "hmm_bounds": "[.",
+     "envelope_start": 549,
+     "envelope_end": 588,
+     "evalue": 1.202e-11,
+     "score": 46.58,
+     "fragments": [
+      {
+       "start": 549,
+       "end": 588,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  },
+  {
+   "model_accession": "3fcsB05",
+   "signature": {
+    "accession": "G3DSA:2.10.25.10",
+    "library": "CATH-Gene3D"
+   },
+   "evalue": 4.608e-32,
+   "score": 111.9,
+   "locations": [
+    {
+     "start": 589,
+     "end": 630,
+     "hmm_start": 2,
+     "hmm_end": 42,
+     "hmm_length": 42,
+     "hmm_bounds": ".]",
+     "envelope_start": 589,
+     "envelope_end": 630,
+     "evalue": 2.79e-13,
+     "score": 51.78,
+     "fragments": [
+      {
+       "start": 589,
+       "end": 630,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  }
+ ],
+ "ED56C66BBDE5F484A728318575909D57": [
+  {
+   "model_accession": "5fbkB01",
+   "signature": {
+    "accession": "G3DSA:3.40.50.2300",
+    "library": "CATH-Gene3D"
+   },
+   "evalue": 4.25e-191,
+   "score": 637.1,
+   "locations": [
+    {
+     "start": 30,
+     "end": 498,
+     "hmm_start": 1,
+     "hmm_end": 434,
+     "hmm_length": 434,
+     "hmm_bounds": "[]",
+     "envelope_start": 30,
+     "envelope_end": 525,
+     "evalue": 5.434e-191,
+     "score": 636.7,
+     "fragments": [
+      {
+       "start": 30,
+       "end": 200,
+       "dc_status": "C_TERMINAL_DISC"
+      },
+      {
+       "start": 336,
+       "end": 360,
+       "dc_status": "NC_TERMINAL_DISC"
+      },
+      {
+       "start": 385,
+       "end": 498,
+       "dc_status": "N_TERMINAL_DISC"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  },
+  {
+   "model_accession": "5fbkB02",
+   "signature": {
+    "accession": "G3DSA:3.40.50.2300",
+    "library": "CATH-Gene3D"
+   },
+   "evalue": 4.25e-191,
+   "score": 637.1,
+   "locations": [
+    {
+     "start": 201,
+     "end": 525,
+     "hmm_start": 1,
+     "hmm_end": 434,
+     "hmm_length": 434,
+     "hmm_bounds": "[]",
+     "envelope_start": 30,
+     "envelope_end": 525,
+     "evalue": 5.434e-191,
+     "score": 636.7,
+     "fragments": [
+      {
+       "start": 201,
+       "end": 335,
+       "dc_status": "C_TERMINAL_DISC"
+      },
+      {
+       "start": 499,
+       "end": 525,
+       "dc_status": "N_TERMINAL_DISC"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  },
+  {
+   "model_accession": "2e4uA03",
+   "signature": {
+    "accession": "G3DSA:2.10.50.30",
+    "library": "CATH-Gene3D"
+   },
+   "evalue": 2.626e-22,
+   "score": 80.37,
+   "locations": [
+    {
+     "start": 536,
+     "end": 613,
+     "hmm_start": 2,
+     "hmm_end": 73,
+     "hmm_length": 77,
+     "hmm_bounds": "..",
+     "envelope_start": 536,
+     "envelope_end": 613,
+     "evalue": 8.477e-22,
+     "score": 78.74,
+     "fragments": [
+      {
+       "start": 536,
+       "end": 613,
+       "dc_status": "CONTINUOUS"
+      }
+     ],
+     "representative": false
+    }
+   ]
+  }
+ ]
+}
