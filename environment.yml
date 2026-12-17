@@ -1,0 +1,10 @@
+name: interproscan-lite
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - blast
+  - hmmer2
+  - pftools
+  - rpsbproc
+  - pip

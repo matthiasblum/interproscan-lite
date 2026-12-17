@@ -1,0 +1,39 @@
+name: Tests
+
+on:
+  push:
+    # branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  tests:
+    name: Python ${{ matrix.python-version }}
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.12", "3.13", "3.14"]
+    defaults:
+      run:
+        shell: bash -el {0}  # activates the conda environment
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: conda-incubator/setup-miniconda@v4
+        with:
+          miniforge-version: latest
+          python-version: ${{ matrix.python-version }}
+          environment-file: environment.yml
+          activate-environment: interproscan-lite
+          conda-remove-defaults: "true"
+
+      - name: Install
+        run: pip install -e ".[test]"
+
+      - name: Test (without downloads)
+        run: pytest -m "not network"
