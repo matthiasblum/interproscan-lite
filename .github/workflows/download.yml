@@ -1,0 +1,44 @@
+name: Download
+
+# Downloads InterPro and SFLD: only if the code used to download changed
+on:
+  push:
+    # branches: [main]
+    paths: &paths
+      - "interproscan_lite/**"
+      - "!interproscan_lite/__main__.py"
+      - "!interproscan_lite/cli.py"
+      - "!interproscan_lite/domains.py"
+      - "!interproscan_lite/output/**"
+      - "!interproscan_lite/pipeline.py"
+      - "!interproscan_lite/versions.py"
+      - "!interproscan_lite/xrefs.py"
+      - "tests/__init__.py"
+      - "tests/conftest.py"
+      - "tests/helpers.py"
+      - "tests/test_download.py"
+      - "pyproject.toml"
+      - ".github/workflows/download.yml"
+  pull_request:
+    paths: *paths
+  workflow_dispatch:
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  download:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.14"
+
+      - name: Install
+        run: pip install -e ".[test]"
+
+      - name: Test
+        run: pytest -m network
