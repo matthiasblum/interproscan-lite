@@ -349,7 +349,8 @@ def _download_paint(directory: Path):
 
 def _press(hmm: Path, update: Callable[[int], object] = lambda size: None):
     """Press an HMM file."""
-    # .h3m last: if it exists, HMMER expects the others
+    # TODO: evaluate writing only the binary HMMs (.h3m), the only file that we read.
+    # It would need another name: HMMER cannot open X if X.h3m exists without the others
     suffixes = (".h3f", ".h3i", ".h3p", ".h3m")
     if all(Path(f"{hmm}{suffix}").exists() for suffix in suffixes):
         return
