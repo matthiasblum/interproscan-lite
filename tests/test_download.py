@@ -11,6 +11,7 @@ from interproscan_lite.apps.hmmer3 import digitize
 from interproscan_lite.apps.sfld import SFLD
 from interproscan_lite.datadir import DataDir
 from interproscan_lite.download import download
+from interproscan_lite.errors import DataError
 from interproscan_lite.sequences import read_fasta
 
 
@@ -62,3 +63,18 @@ def test_download_again(root, monkeypatch):
 
     monkeypatch.setattr(module, "_install", fail)
     download(root, quiet=True, applications=[SFLD])
+
+
+def test_server(monkeypatch):
+    """Globus by default, or the server chosen with IPRSCNLT_DOWNLOAD_SERVER"""
+    monkeypatch.delenv("IPRSCNLT_DOWNLOAD_SERVER", raising=False)
+    assert module._url("versions.json").startswith(module.SERVERS["globus"])
+    for mode, server in module.SERVERS.items():
+        monkeypatch.setenv("IPRSCNLT_DOWNLOAD_SERVER", mode)
+        assert module._url("versions.json").startswith(f"{server}/")
+
+
+def test_unknown_server(root, monkeypatch):
+    monkeypatch.setenv("IPRSCNLT_DOWNLOAD_SERVER", "ftp")
+    with pytest.raises(DataError, match="IPRSCNLT_DOWNLOAD_SERVER"):
+        download(root, quiet=True, applications=[SFLD])

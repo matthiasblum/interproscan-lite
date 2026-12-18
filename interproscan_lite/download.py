@@ -1,3 +1,4 @@
+import argparse
 import hashlib
 import json
 import logging
@@ -29,13 +30,18 @@ from .errors import DataError
 
 
 logger = logging.getLogger(__name__)
-# Servers with the same files, in DIRECTORY
-SERVERS = (
-    "https://g-a8b222.dd271.03c0.data.globus.org",
-    "https://ftp.ebi.ac.uk",
-    "http://ftp.ebi.ac.uk",
-)
+# Servers with the same files, in DIRECTORY. The first one is used by default:
+# set the environment variable IPRSCNLT_DOWNLOAD_SERVER to use another one
+# (python -m interproscan_lite.download compares their speeds)
+SERVERS = {
+    "globus": "https://g-a8b222.dd271.03c0.data.globus.org",
+    "https": "https://ftp.ebi.ac.uk",
+    "http": "http://ftp.ebi.ac.uk",
+}
 DIRECTORY = "pub/software/unix/iprscan/6/6.0"
+# Always from PANTHER's own server, whatever IPRSCNLT_DOWNLOAD_SERVER is.
+# Not downloaded if the environment variable IPRSCNLT_DOWNLOAD_PAINT is 0:
+# the PAINT annotations of the PANTHER archive are used instead
 PAINT_URL = "https://data.pantherdb.org/ftp/downloads/paint"
 ATTEMPTS = 10
 CONNECTIONS = 8
@@ -61,18 +67,10 @@ def download(
             f"InterPro {interpro} is not available (choose from: {', '.join(versions)})"
         )
 
-    server = None
-
-    def install(databases: list[tuple[str, str]], press_hmms: bool):
-        nonlocal server
-        if server is None:  # only if something has to be downloaded
-            server = _select_server(f"interpro/interpro-{interpro}.tar.gz")
-        _install(server, root, databases, quiet, press_hmms)
-
     if not all(
         (root / "interpro" / interpro / name).is_file() for name in INTERPRO_FILES
     ):
-        install([("interpro", interpro)], False)
+        _install(root, [("interpro", interpro)], quiet, press=False)
 
     data = DataDir.open(root, interpro)
     for app in applications:
@@ -84,7 +82,7 @@ def download(
     ]
     if missing:
         # some applications share an archive
-        install(list(dict.fromkeys(missing)), press)
+        _install(root, list(dict.fromkeys(missing)), quiet, press)
 
     for app in applications:
         files = data.app_files(app)  # check that nothing is missing
@@ -92,72 +90,29 @@ def download(
             _press(files["hmm"])  # also the HMM files of earlier downloads
 
     if panther.PANTHER in applications:
-        _download_paint(data.app_dir(panther.PANTHER))
+        if os.environ.get("IPRSCNLT_DOWNLOAD_PAINT") == "0":
+            logger.info("PAINT: not downloaded (IPRSCNLT_DOWNLOAD_PAINT=0)")
+        else:
+            _download_paint(data.app_dir(panther.PANTHER))
 
     logger.info("InterPro %s: ready", interpro)
 
 
-def _url(server: str, path: str) -> str:
-    return f"{server}/{DIRECTORY}/{path}"
+def _url(path: str) -> str:
+    """URL of a file on the server chosen with IPRSCNLT_DOWNLOAD_SERVER"""
+    mode = os.environ.get("IPRSCNLT_DOWNLOAD_SERVER") or next(iter(SERVERS))
+    if mode not in SERVERS:
+        raise DataError(
+            f"IPRSCNLT_DOWNLOAD_SERVER: '{mode}' is not one of {', '.join(SERVERS)}"
+        )
+
+    return f"{SERVERS[mode]}/{DIRECTORY}/{path}"
 
 
 def _get_interpro_versions() -> list[str]:
-    _, data = _request(_url(SERVERS[0], "versions.json"))
+    _, data = _request(_url("versions.json"))
     _versions = json.loads(data)["interpro"]
     return sorted([str(v) for v in _versions], key=version_key)
-
-
-def measure_speeds(
-    path: str | None = None, seconds: float = 10.0
-) -> dict[str, float | None]:
-    """Download speed of each server, in MB/s, or None if the download failed.
-    Reads `path` (default: the archive of the latest InterPro release)
-    without saving it, for at most `seconds` per server, with one connection.
-    """
-    if path is None:
-        path = f"interpro/interpro-{_get_interpro_versions()[-1]}.tar.gz"
-
-    speeds = {}
-    for server in SERVERS:
-        start = time.perf_counter()
-        size = 0
-        try:
-            with urlopen(_url(server, path), timeout=60) as response:
-                connected = time.perf_counter() - start
-                while chunk := response.read(65536):
-                    size += len(chunk)
-                    if time.perf_counter() - start >= seconds:
-                        break
-        except (OSError, HTTPException) as exc:  # OSError: also URLError, timeouts
-            logger.warning("%s: %s", server, exc)
-            speeds[server] = None
-            continue
-
-        elapsed = time.perf_counter() - start
-        speeds[server] = size / elapsed / 1e6
-        logger.info(
-            "%s: %.1f MB/s (%.1f MB in %.1f s, connected after %.1f s)",
-            server,
-            speeds[server],
-            size / 1e6,
-            elapsed,
-            connected,
-        )
-
-    return speeds
-
-
-def _select_server(path: str) -> str:
-    """Server from which `path` downloads the fastest"""
-    logger.info("Measuring the download speed of each server")
-    speeds = {s: v for s, v in measure_speeds(path).items() if v is not None}
-    if not speeds:
-        logger.warning("no download speed measured: using %s", SERVERS[0])
-        return SERVERS[0]
-
-    server = max(speeds, key=speeds.get)
-    logger.info("Downloading from %s", server)
-    return server
 
 
 def _request(url: str, **options) -> tuple[HTTPMessage, bytes]:
@@ -188,7 +143,6 @@ def _request(url: str, **options) -> tuple[HTTPMessage, bytes]:
 
 
 def _install(
-    server: str,
     root: Path,
     databases: list[tuple[str, str]],
     quiet: bool,
@@ -198,7 +152,7 @@ def _install(
     paths = [f"{name}/{name}-{version}.tar.gz" for name, version in databases]
     sizes = []
     for path in paths:
-        headers, _ = _request(_url(server, path), method="HEAD")
+        headers, _ = _request(_url(path), method="HEAD")
         sizes.append(int(headers["Content-Length"]))
 
     logger.info(
@@ -246,7 +200,7 @@ def _install(
             ):
                 downloaded.set_postfix_str(f"{name} {version}")
                 archive = Path(tmp, f"{name}.tar.gz")
-                _download(_url(server, path), size, archive, downloaded)
+                _download(_url(path), size, archive, downloaded)
                 futures.append(extractor.submit(extract, name, version, archive))
             for future in futures:
                 future.result()
@@ -372,3 +326,44 @@ def _press(hmm: Path, update: Callable[[int], object] = lambda size: None):
     finally:
         for suffix in suffixes:
             Path(f"{tmp}{suffix}").unlink(missing_ok=True)
+
+
+def speedtest(interpro: str = "111.0", seconds: float = 10.0):
+    """Print the download speed of each server: python -m interproscan_lite.download
+    Reads the archive of an InterPro release (or "latest") without saving it,
+    for at most `seconds` per server, with one connection.
+    """
+    if interpro == "latest":
+        interpro = _get_interpro_versions()[-1]
+
+    path = f"interpro/interpro-{interpro}.tar.gz"
+    for mode, server in SERVERS.items():
+        print(f"{mode:8}{server:45}", end="", flush=True)
+        size = 0
+        start = time.perf_counter()
+        try:
+            with urlopen(f"{server}/{DIRECTORY}/{path}", timeout=30) as response:
+                connected = time.perf_counter() - start
+                while chunk := response.read(65536):
+                    size += len(chunk)
+                    if time.perf_counter() - start >= seconds:
+                        break
+        except (OSError, HTTPException) as exc:  # OSError: also URLError, timeouts
+            print(f"failed: {exc}")
+            continue
+
+        elapsed = time.perf_counter() - start
+        print(
+            f"{size / elapsed / 1e6:6.1f} MB/s ({size / 1e6:.1f} MB in {elapsed:.1f} s, "
+            f"connected after {connected:.1f} s)"
+        )
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description="Compare the speed of the servers")
+    parser.add_argument(
+        "--interpro",
+        default="111.0",
+        help="InterPro release, or latest [default: %(default)s]",
+    )
+    speedtest(parser.parse_args().interpro)
