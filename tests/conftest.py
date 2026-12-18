@@ -17,6 +17,11 @@ def pytest_addoption(parser):
         action="store_true",
         help="write the expected results to data/expected",
     )
+    parser.addoption(
+        "--full-datadir",
+        type=Path,
+        help="full data directory, for test_full_scan.py (skipped without it)",
+    )
 
 
 @pytest.fixture(scope="session")

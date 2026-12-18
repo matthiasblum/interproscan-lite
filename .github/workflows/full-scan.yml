@@ -1,0 +1,76 @@
+name: Full scan
+
+on:
+  schedule:
+    - cron: "0 4 * * 1"  # weekly, so that the cache is kept (deleted after 7 days unused)
+  workflow_dispatch:
+
+env:
+  DATADIR: datadir
+  TQDM_MININTERVAL: "60"  # progress bars: one line per minute
+
+jobs:
+  full-scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    defaults:
+      run:
+        shell: bash -el {0}  # activates the conda environment
+    steps:
+      - name: Free disk space
+        run: |
+          # the data takes about 20 GB, and a compressed copy is made to cache it
+          sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL
+          df -h .
+
+      - uses: actions/checkout@v7
+
+      - name: InterPro release of the expected results
+        run: |
+          release=$(python3 -c 'import gzip, json; print(json.load(gzip.open("tests/data/expected/full.json.gz"))["interpro-version"])')
+          echo "INTERPRO=$release" >> "$GITHUB_ENV"
+
+      - uses: conda-incubator/setup-miniconda@v4
+        with:
+          miniforge-version: latest
+          python-version: "3.14"
+          environment-file: environment.yml
+          activate-environment: interproscan-lite
+          conda-remove-defaults: "true"
+
+      - name: Install
+        run: pip install -e ".[test]"
+
+      - name: Restore the data
+        id: cache
+        uses: actions/cache/restore@v6
+        with:
+          path: ${{ env.DATADIR }}
+          key: datadir-${{ env.INTERPRO }}
+
+      - name: Download the data
+        run: |
+          interproscan-lite download -d "$DATADIR" --interpro "$INTERPRO" --no-press
+          du -sh "$DATADIR"
+          df -h .
+
+      - name: Save the data
+        if: steps.cache.outputs.cache-hit != 'true'
+        continue-on-error: true  # the cache may be too large
+        uses: actions/cache/save@v6
+        with:
+          path: ${{ env.DATADIR }}
+          key: datadir-${{ env.INTERPRO }}
+
+      - name: Scan and compare
+        run: |
+          pytest tests/test_full_scan.py --full-datadir "$DATADIR" \
+            --log-cli-level=INFO --basetemp=pytest-tmp
+
+      - name: Keep the output
+        if: failure()
+        uses: actions/upload-artifact@v7
+        with:
+          name: full-scan
+          path: pytest-tmp/**/full.json
+          if-no-files-found: ignore
