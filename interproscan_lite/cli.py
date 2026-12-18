@@ -32,9 +32,15 @@ def _formats(ctx, param, value: str) -> list[str]:
     return formats
 
 
-def _output(ctx, param, value: Path | None) -> Path:
+def _output(ctx, param, text: str) -> Path:
     basename = Path(ctx.params["input"].name.removesuffix(".gz")).stem
-    if value.is_dir():
+    value = Path(text)  # without the trailing slash
+    if text.endswith(("/", os.sep)) or value.is_dir():
+        try:
+            value.mkdir(parents=True, exist_ok=True)
+        except OSError:  # no permission, or a file
+            raise click.BadParameter(f"'{value}' cannot be created")
+
         if not os.access(value, os.W_OK):
             raise click.BadParameter(f"'{value}' is not writable")
 
@@ -144,8 +150,9 @@ def download_command(datadir: Path, interpro: str, quiet: bool, press: bool):
     callback=_output,
     default=".",
     show_default=True,
-    type=click.Path(file_okay=True, dir_okay=True, path_type=Path),
-    help="Output prefix or directory.",
+    # str: Path would remove the trailing slash
+    type=click.Path(file_okay=True, dir_okay=True, path_type=str),
+    help="Output directory (if it exists or ends with /), or prefix.",
 )
 @click.option("-q", "--quiet", is_flag=True, help="Set quiet mode.")
 def scan_command(

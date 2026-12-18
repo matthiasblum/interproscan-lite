@@ -36,6 +36,20 @@ def test_output_directory(scan, test_fasta, tmp_path):
     assert _files(output) == {"test.gff3", "test.json", "test.jsonl"}
 
 
+def test_output_new_directory(scan, test_fasta, tmp_path):
+    """A path ending with / is a directory, created if needed"""
+    output = tmp_path / "new" / "results"
+    assert scan("-i", test_fasta, "-o", f"{output}/", "--formats", "json") == 0
+    assert _files(output) == {"test.json"}
+
+
+def test_output_file_as_directory(scan, tmp_path, capsys):
+    path = tmp_path / "results"
+    path.touch()
+    assert scan("-o", f"{path}/", "--formats", "json") != 0
+    assert "cannot be created" in capsys.readouterr().err
+
+
 def test_output_prefix(scan, test_fasta, tmp_path):
     """The parent directories of a prefix are created."""
     output = tmp_path / "new" / "results"
