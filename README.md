@@ -80,6 +80,7 @@ Available in InterProScan 6, but not in InterProScan-lite:
 
 ## License
 
-InterProScan is licensed under the GPL-3.0-or-later license.
+InterProScan-lite is released under the GNU General Public License, version 3
+or later.
 
 See [LICENSE](LICENSE) for details.
