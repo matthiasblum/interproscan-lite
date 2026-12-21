@@ -24,7 +24,7 @@ pip install interproscan-lite
 interproscan-lite download -d DATADIR
 ```
 
-About 37 GB.
+About 40 GB of free disk space is required.
 
 ### Scan
 
