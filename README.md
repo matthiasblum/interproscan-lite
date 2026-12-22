@@ -11,7 +11,7 @@ Create a conda environment with the programs that CDD, HAMAP, PROSITE and SMART 
 from [Bioconda](https://bioconda.github.io/), then install InterProScan-lite:
 
 ```bash
-conda create -n interproscan-lite -c conda-forge -c bioconda python blast hmmer2 pftools rpsbproc
+conda create -n interproscan-lite -c conda-forge -c bioconda python blast hmmer2 "pftools>=3" rpsbproc
 conda activate interproscan-lite
 pip install interproscan-lite
 ```

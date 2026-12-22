@@ -5,6 +5,6 @@ channels:
 dependencies:
   - blast
   - hmmer2
-  - pftools
+  - "pftools>=3"
   - rpsbproc
   - pip
