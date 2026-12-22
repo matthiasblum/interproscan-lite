@@ -51,6 +51,7 @@ Common options:
 | CATH-Gene3D | structural domains, from CATH superfamilies | UCL |
 | CDD | conserved domains | NCBI |
 | HAMAP | families of microbial and organellar proteins | SIB |
+| IDRPred | intrinsically disordered regions, and their sequence features | |
 | NCBIFAM | families and domains, including TIGRFAMs | NCBI |
 | PANTHER | families and subfamilies, with their GO terms | USC |
 | Pfam | families and domains | EMBL-EBI |
@@ -72,7 +73,6 @@ Available in InterProScan 6, but not in InterProScan-lite:
 | CATH-FunFam | functional families of CATH domains |
 | COILS | coiled coils |
 | DeepTMHMM, DeepTMHMM2 | transmembrane helices |
-| MobiDB-lite | disordered regions |
 | Phobius | transmembrane helices and signal peptides |
 | PIRSR | conserved residues, from PIRSF site rules |
 | SignalP-Euk, SignalP-Prok | signal peptides |

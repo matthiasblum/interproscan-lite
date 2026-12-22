@@ -26,7 +26,10 @@ class XRefs:
 
     def apply(self, match: Match):
         sig = match.signature
-        info = self.entries[sig.accession]
+        info = self.entries.get(sig.accession)
+        if info is None:
+            # Not a signature/model of InterPro
+            return
 
         if not sig.version:
             sig.version = self.databases[info["database"]]

@@ -5,7 +5,7 @@ from . import __version__
 from .utils import find_program, run_command
 
 
-PACKAGES = ("fingerprintscan", "pyhmmer", "treegrafter")
+PACKAGES = ("fingerprintscan", "idrpred", "pyhmmer", "treegrafter")
 
 # Program -> option to print its version, text before the version
 PROGRAMS = {

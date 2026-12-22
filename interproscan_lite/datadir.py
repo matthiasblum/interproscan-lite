@@ -80,6 +80,9 @@ class DataDir:
         return self.root / app.directory / self.member_version(app)
 
     def missing_files(self, app: "type[Application]") -> list[Path]:
+        if not app.data_files:
+            return []
+
         directory = self.app_dir(app)
         return [
             directory / name
@@ -88,6 +91,9 @@ class DataDir:
         ]
 
     def app_files(self, app: "type[Application]") -> dict[str, Path]:
+        if not app.data_files:
+            return {}
+
         missing = self.missing_files(app)
         if missing:
             raise DataError(

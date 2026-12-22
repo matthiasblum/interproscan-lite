@@ -3,6 +3,7 @@ from .base import Application
 from .cath import CATHGene3D
 from .cdd import CDD
 from .hamap import HAMAP
+from .idrpred import IDRPred
 from .ncbifam import NCBIfam
 from .panther import PANTHER
 from .pfam import Pfam
@@ -16,8 +17,8 @@ from .superfamily import SUPERFAMILY
 
 APPLICATIONS: dict[str, type[Application]] = {
     normalize(app.name): app 
-    for app in (CATHGene3D, CDD, HAMAP, NCBIfam, PANTHER, Pfam,
-                PIRSF, PRINTS, PROSITEPatterns, PROSITEProfiles,
+    for app in (CATHGene3D, CDD, HAMAP, IDRPred, NCBIfam, PANTHER,
+                Pfam, PIRSF, PRINTS, PROSITEPatterns, PROSITEProfiles,
                 SFLD, SMART, SUPERFAMILY)
 }  # fmt: skip
 

@@ -72,7 +72,8 @@ def _get_label(item: Any) -> str | None:
     if not isinstance(item, dict):
         return None
     elif "fragments" in item or "location-fragments" in item:
-        return f"{item['start']}-{item['end']}"
+        feature = item.get("sequence_feature") or item.get("sequence-feature")
+        return f"{item['start']}-{item['end']}" + (f" {feature}" if feature else "")
 
     return item.get("md5") or item.get("model_accession") or item.get("model-ac")
 

@@ -35,6 +35,7 @@ classifiers = [
 dependencies = [
     "click>=8.1",
     "fingerprintscan>=3.598",
+    "idrpred>=2.0.2",
     "pyhmmer>=0.12.3",
     "tqdm>=4.66",
     "treegrafter>=0.1.0",

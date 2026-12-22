@@ -16,6 +16,8 @@ sp|Q63722|JAG1_RAT	CDD	polypeptide_domain	750	780	6.005e-08	.	.	Name=EGF_CA;Alia
 sp|Q63722|JAG1_RAT	CDD	polypeptide_domain	343	371	1.919e-07	.	.	Name=EGF_CA;Alias=cd00054;Dbxref=InterPro:IPR000742;type=Domain;representative=true
 sp|Q63722|JAG1_RAT	CDD	polypeptide_domain	714	740	2.456e-07	.	.	Name=EGF_CA;Alias=cd00054;Dbxref=InterPro:IPR000742;type=Domain;representative=true
 sp|Q63722|JAG1_RAT	CDD	polypeptide_domain	595	626	1.537e-05	.	.	Name=EGF_CA;Alias=cd00054;Dbxref=InterPro:IPR000742;type=Domain;representative=true
+sp|Q63722|JAG1_RAT	IDRPred	polypeptide_region	1182	1219	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|Q63722|JAG1_RAT	IDRPred	polypeptide_region	1189	1200	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
 sp|Q63722|JAG1_RAT	PRINTS	polypeptide_motif	923	938	.	.	.	Name=JAGGEDFAMILY;Alias=PR02059;Dbxref=InterPro:IPR026219;Ontology_term=GO:0005112,GO:0007219;type=Family;representative=false
 sp|Q63722|JAG1_RAT	PRINTS	polypeptide_motif	958	973	.	.	.	Name=JAGGEDFAMILY;Alias=PR02059;Dbxref=InterPro:IPR026219;Ontology_term=GO:0005112,GO:0007219;type=Family;representative=false
 sp|Q63722|JAG1_RAT	PRINTS	polypeptide_motif	973	995	.	.	.	Name=JAGGEDFAMILY;Alias=PR02059;Dbxref=InterPro:IPR026219;Ontology_term=GO:0005112,GO:0007219;type=Family;representative=false
@@ -86,7 +88,24 @@ sp|Q9ES45|DUOX2_RAT	Pfam	polypeptide_domain	1347	1500	5.592e-25	.	.	Name=NAD_bin
 sp|Q9ES45|DUOX2_RAT	PROSITE patterns	polypeptide_motif	832	844	.	.	.	Name=EF_HAND_1;Alias=PS00018;Dbxref=InterPro:IPR018247;type=Conserved_site;representative=false
 sp|Q9ES45|DUOX2_RAT	PROSITE patterns	polypeptide_motif	868	880	.	.	.	Name=EF_HAND_1;Alias=PS00018;Dbxref=InterPro:IPR018247;type=Conserved_site;representative=false
 ##sequence-region sp|P48552|NRIP1_HUMAN 1 1158
+sp|P48552|NRIP1_HUMAN	IDRPred	polypeptide_region	33	56	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|P48552|NRIP1_HUMAN	IDRPred	polypeptide_region	37	47	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|P48552|NRIP1_HUMAN	IDRPred	polypeptide_region	393	435	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|P48552|NRIP1_HUMAN	IDRPred	polypeptide_region	406	435	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|P48552|NRIP1_HUMAN	IDRPred	polypeptide_region	540	563	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|P48552|NRIP1_HUMAN	IDRPred	polypeptide_region	540	563	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|P48552|NRIP1_HUMAN	IDRPred	polypeptide_region	548	560	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|P48552|NRIP1_HUMAN	IDRPred	polypeptide_region	592	622	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|P48552|NRIP1_HUMAN	IDRPred	polypeptide_region	601	610	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|P48552|NRIP1_HUMAN	IDRPred	polypeptide_region	641	663	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|P48552|NRIP1_HUMAN	IDRPred	polypeptide_region	641	659	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|P48552|NRIP1_HUMAN	IDRPred	polypeptide_region	716	745	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|P48552|NRIP1_HUMAN	IDRPred	polypeptide_region	723	745	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|P48552|NRIP1_HUMAN	IDRPred	polypeptide_region	950	974	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
 ##sequence-region sp|O15350|P73_HUMAN 1 636
+sp|O15350|P73_HUMAN	IDRPred	polypeptide_region	78	104	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|O15350|P73_HUMAN	IDRPred	polypeptide_region	94	104	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|O15350|P73_HUMAN	IDRPred	polypeptide_region	314	345	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
 sp|O15350|P73_HUMAN	PANTHER	polypeptide_region	3	598	1.699e-231	.	.	Name=PTHR11447;Dbxref=InterPro:IPR002117;Ontology_term=GO:0003677,GO:0003700,GO:0005634,GO:0006355,GO:0006915;type=Family;representative=false
 sp|O15350|P73_HUMAN	PROSITE patterns	polypeptide_motif	257	269	.	.	.	Name=P53;Alias=PS00348;Dbxref=InterPro:IPR057064;type=Conserved_site;representative=false
 ##sequence-region sp|A3CRI3|COFH_METMJ 1 367
@@ -99,10 +118,13 @@ sp|A3CRI3|COFH_METMJ	SFLD	polypeptide_region	8	363	2.718e-112	.	.	Name=F420__men
 sp|A3CRI3|COFH_METMJ	SFLD	polypeptide_region	8	363	2.718e-112	.	.	Name=menaquinone_synthsis_involved;Alias=SFLDG01389;type=Family;representative=false
 ##sequence-region sp|Q03898|FIN1_YEAST 1 291
 ##sequence-region sp|Q9GZV5|WWTR1_HUMAN 1 400
+sp|Q9GZV5|WWTR1_HUMAN	IDRPred	polypeptide_region	52	117	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|Q9GZV5|WWTR1_HUMAN	IDRPred	polypeptide_region	61	70	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
 sp|Q9GZV5|WWTR1_HUMAN	PROSITE patterns	polypeptide_motif	130	155	.	.	.	Name=WW_DOMAIN_1;Alias=PS01159;Dbxref=InterPro:IPR001202;Ontology_term=GO:0005515;type=Conserved_site;representative=false
 ##sequence-region sp|Q73WP9|FBIC_MYCPA 1 867
 sp|Q73WP9|FBIC_MYCPA	HAMAP	polypeptide_region	92	424	51.2	.	.	Name=FO_synth_sub1;Alias=MF_01611;Dbxref=InterPro:IPR019939;Ontology_term=GO:0016765,GO:0051539;type=Family;representative=false
 sp|Q73WP9|FBIC_MYCPA	HAMAP	polypeptide_region	507	866	50.8	.	.	Name=FO_synth_sub2;Alias=MF_01612;Dbxref=InterPro:IPR019940;Ontology_term=GO:0016765;type=Family;representative=false
+sp|Q73WP9|FBIC_MYCPA	IDRPred	polypeptide_region	1	28	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
 sp|Q73WP9|FBIC_MYCPA	NCBIFAM	polypeptide_region	555	863	4.446e-109	.	.	Name=TIGR00423;Dbxref=InterPro:IPR020050;Ontology_term=GO:0016765;type=Family;representative=false
 sp|Q73WP9|FBIC_MYCPA	PANTHER	polypeptide_region	503	865	1.109e-158	.	.	Name=PTHR43076;Dbxref=InterPro:IPR034405;type=Family;representative=false
 sp|Q73WP9|FBIC_MYCPA	SFLD	polypeptide_region	92	426	4.234e-137	.	.	Name=7_8-didemethyl-8-hydroxy-5-dea;Alias=SFLDF00294;Dbxref=InterPro:IPR019939;Ontology_term=GO:0016765,GO:0051539;type=Family;representative=false
@@ -117,7 +139,11 @@ sp|Q73WP9|FBIC_MYCPA	SFLD	polypeptide_region	532	865	1.224e-98	.	.	Name=menaquin
 sp|P36033|FRE2_YEAST	Pfam	polypeptide_domain	537	690	1.288e-31	.	.	Name=NAD_binding_6;Alias=PF08030;Dbxref=InterPro:IPR013121;Ontology_term=GO:0016491;type=Domain;representative=true
 sp|P36033|FRE2_YEAST	SFLD	polypeptide_region	109	711	1.85e-265	.	.	Name=Ferric/cupric_reductase;Alias=SFLDF00464;type=Family;representative=false
 ##sequence-region sp|P38634|SIC1_YEAST 1 284
+sp|P38634|SIC1_YEAST	IDRPred	polypeptide_region	1	89	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|P38634|SIC1_YEAST	IDRPred	polypeptide_region	18	52	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|P38634|SIC1_YEAST	IDRPred	polypeptide_region	61	79	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
 ##sequence-region sp|P50542|PEX5_HUMAN 1 639
+sp|P50542|PEX5_HUMAN	IDRPred	polypeptide_region	33	53	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
 sp|P50542|PEX5_HUMAN	Pfam	polypeptide_domain	502	555	0.003376	.	.	Name=TPR_16;Alias=PF13432;type=Repeat;representative=false
 sp|P50542|PEX5_HUMAN	Pfam	polypeptide_domain	340	402	4.624	.	.	Name=TPR_16;Alias=PF13432;type=Repeat;representative=false
 sp|P50542|PEX5_HUMAN	Pfam	polypeptide_domain	557	588	250.3	.	.	Name=TPR_8;Alias=PF13181;Dbxref=InterPro:IPR019734;Ontology_term=GO:0005515;type=Repeat;representative=false
@@ -133,15 +159,24 @@ sp|P40189|IL6RB_HUMAN	CDD	polypeptide_domain	222	321	4.325e-22	.	.	Name=FN3;Alia
 sp|P40189|IL6RB_HUMAN	CDD	polypeptide_domain	519	610	4.159e-14	.	.	Name=FN3;Alias=cd00063;Dbxref=InterPro:IPR003961;Ontology_term=GO:0005515;type=Domain;representative=true
 sp|P40189|IL6RB_HUMAN	CDD	polypeptide_domain	436	507	3.275e-05	.	.	Name=FN3;Alias=cd00063;Dbxref=InterPro:IPR003961;Ontology_term=GO:0005515;type=Domain;representative=true
 sp|P40189|IL6RB_HUMAN	CDD	polypeptide_domain	345	412	5.332e-05	.	.	Name=FN3;Alias=cd00063;Dbxref=InterPro:IPR003961;Ontology_term=GO:0005515;type=Domain;representative=true
+sp|P40189|IL6RB_HUMAN	IDRPred	polypeptide_region	660	681	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|P40189|IL6RB_HUMAN	IDRPred	polypeptide_region	722	758	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|P40189|IL6RB_HUMAN	IDRPred	polypeptide_region	723	755	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|P40189|IL6RB_HUMAN	IDRPred	polypeptide_region	732	758	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
 sp|P40189|IL6RB_HUMAN	PROSITE patterns	polypeptide_motif	404	457	.	.	.	Name=HEMATOPO_REC_L_F2;Alias=PS01353;Dbxref=InterPro:IPR003529;Ontology_term=GO:0004896,GO:0016020;type=Conserved_site;representative=false
 ##sequence-region sp|P07357|CO8A_HUMAN 1 584
 sp|P07357|CO8A_HUMAN	CATH-Gene3D	polypeptide_domain	74	130	7.206e-07	.	.	Name=G3DSA:4.10.400.10;Dbxref=InterPro:IPR036055;Ontology_term=GO:0005515;type=Homologous_superfamily;representative=false
+sp|P07357|CO8A_HUMAN	IDRPred	polypeptide_region	562	584	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
 sp|P07357|CO8A_HUMAN	PROSITE patterns	polypeptide_motif	330	341	.	.	.	Name=MACPF_1;Alias=PS00279;Dbxref=InterPro:IPR020863;type=Conserved_site;representative=false
 sp|P07357|CO8A_HUMAN	PROSITE patterns	polypeptide_motif	108	130	.	.	.	Name=LDLRA_1;Alias=PS01209;Dbxref=InterPro:IPR023415;type=Conserved_site;representative=false
 sp|P07357|CO8A_HUMAN	SUPERFAMILY	polypeptide_domain	74	530	1.499e-06	.	.	Name=SSF57184;Dbxref=InterPro:IPR009030;type=Homologous_superfamily;representative=false
 ##sequence-region sp|P13497|BMP1_HUMAN 1 986
 sp|P13497|BMP1_HUMAN	CDD	polypeptide_domain	548	588	1.674e-11	.	.	Name=EGF_CA;Alias=cd00054;Dbxref=InterPro:IPR000742;type=Domain;representative=true
 sp|P13497|BMP1_HUMAN	CDD	polypeptide_domain	703	736	1.254e-09	.	.	Name=EGF_CA;Alias=cd00054;Dbxref=InterPro:IPR000742;type=Domain;representative=true
+sp|P13497|BMP1_HUMAN	IDRPred	polypeptide_region	83	125	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|P13497|BMP1_HUMAN	IDRPred	polypeptide_region	90	104	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|P13497|BMP1_HUMAN	IDRPred	polypeptide_region	106	125	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|P13497|BMP1_HUMAN	IDRPred	polypeptide_region	112	122	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
 sp|P13497|BMP1_HUMAN	PROSITE patterns	polypeptide_motif	563	574	.	.	.	Name=ASX_HYDROXYL;Alias=PS00010;Dbxref=InterPro:IPR000152;type=Conserved_site;representative=false
 sp|P13497|BMP1_HUMAN	PROSITE patterns	polypeptide_motif	718	729	.	.	.	Name=ASX_HYDROXYL;Alias=PS00010;Dbxref=InterPro:IPR000152;type=Conserved_site;representative=false
 sp|P13497|BMP1_HUMAN	PROSITE patterns	polypeptide_motif	572	587	.	.	.	Name=EGF_2;Alias=PS01186;Dbxref=InterPro:IPR000742;type=Conserved_site;representative=false
@@ -152,6 +187,9 @@ sp|P13497|BMP1_HUMAN	SUPERFAMILY	polypeptide_domain	549	748	8.427e-10	.	.	Name=S
 ##sequence-region sp|Q9KZZ7|FBIC_STRCO 1 867
 sp|Q9KZZ7|FBIC_STRCO	HAMAP	polypeptide_region	75	406	50.88	.	.	Name=FO_synth_sub1;Alias=MF_01611;Dbxref=InterPro:IPR019939;Ontology_term=GO:0016765,GO:0051539;type=Family;representative=false
 sp|Q9KZZ7|FBIC_STRCO	HAMAP	polypeptide_region	485	845	48.57	.	.	Name=FO_synth_sub2;Alias=MF_01612;Dbxref=InterPro:IPR019940;Ontology_term=GO:0016765;type=Family;representative=false
+sp|Q9KZZ7|FBIC_STRCO	IDRPred	polypeptide_region	1	22	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|Q9KZZ7|FBIC_STRCO	IDRPred	polypeptide_region	835	867	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|Q9KZZ7|FBIC_STRCO	IDRPred	polypeptide_region	845	859	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
 sp|Q9KZZ7|FBIC_STRCO	NCBIFAM	polypeptide_region	534	841	3.482e-104	.	.	Name=TIGR00423;Dbxref=InterPro:IPR020050;Ontology_term=GO:0016765;type=Family;representative=false
 sp|Q9KZZ7|FBIC_STRCO	PANTHER	polypeptide_region	482	847	1.717e-161	.	.	Name=PTHR43076;Dbxref=InterPro:IPR034405;type=Family;representative=false
 sp|Q9KZZ7|FBIC_STRCO	SFLD	polypeptide_region	73	409	4.313e-135	.	.	Name=7_8-didemethyl-8-hydroxy-5-dea;Alias=SFLDF00294;Dbxref=InterPro:IPR019939;Ontology_term=GO:0016765,GO:0051539;type=Family;representative=false
@@ -174,6 +212,8 @@ sp|Q9QXX0|JAG1_MOUSE	CDD	polypeptide_domain	750	780	6e-08	.	.	Name=EGF_CA;Alias=
 sp|Q9QXX0|JAG1_MOUSE	CDD	polypeptide_domain	343	371	1.918e-07	.	.	Name=EGF_CA;Alias=cd00054;Dbxref=InterPro:IPR000742;type=Domain;representative=true
 sp|Q9QXX0|JAG1_MOUSE	CDD	polypeptide_domain	714	740	2.454e-07	.	.	Name=EGF_CA;Alias=cd00054;Dbxref=InterPro:IPR000742;type=Domain;representative=true
 sp|Q9QXX0|JAG1_MOUSE	CDD	polypeptide_domain	595	626	1.337e-05	.	.	Name=EGF_CA;Alias=cd00054;Dbxref=InterPro:IPR000742;type=Domain;representative=true
+sp|Q9QXX0|JAG1_MOUSE	IDRPred	polypeptide_region	1181	1218	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|Q9QXX0|JAG1_MOUSE	IDRPred	polypeptide_region	1188	1199	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
 sp|Q9QXX0|JAG1_MOUSE	PRINTS	polypeptide_motif	923	938	.	.	.	Name=JAGGEDFAMILY;Alias=PR02059;Dbxref=InterPro:IPR026219;Ontology_term=GO:0005112,GO:0007219;type=Family;representative=false
 sp|Q9QXX0|JAG1_MOUSE	PRINTS	polypeptide_motif	958	973	.	.	.	Name=JAGGEDFAMILY;Alias=PR02059;Dbxref=InterPro:IPR026219;Ontology_term=GO:0005112,GO:0007219;type=Family;representative=false
 sp|Q9QXX0|JAG1_MOUSE	PRINTS	polypeptide_motif	973	995	.	.	.	Name=JAGGEDFAMILY;Alias=PR02059;Dbxref=InterPro:IPR026219;Ontology_term=GO:0005112,GO:0007219;type=Family;representative=false
@@ -238,10 +278,24 @@ sp|Q9QXX0|JAG1_MOUSE	SUPERFAMILY	polypeptide_domain	629	665	1.685e-09	.	.	Name=S
 sp|Q9QXX0|JAG1_MOUSE	SUPERFAMILY	polypeptide_domain	820	856	3.233e-07	.	.	Name=SSF57196;type=Homologous_superfamily;representative=false
 sp|Q9QXX0|JAG1_MOUSE	SUPERFAMILY	polypeptide_domain	782	818	5.15e-07	.	.	Name=SSF57196;type=Homologous_superfamily;representative=false
 ##sequence-region sp|O88339|EPN1_RAT 1 575
+sp|O88339|EPN1_RAT	IDRPred	polypeptide_region	149	186	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|O88339|EPN1_RAT	IDRPred	polypeptide_region	157	174	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|O88339|EPN1_RAT	IDRPred	polypeptide_region	264	283	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|O88339|EPN1_RAT	IDRPred	polypeptide_region	293	575	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|O88339|EPN1_RAT	IDRPred	polypeptide_region	293	316	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|O88339|EPN1_RAT	IDRPred	polypeptide_region	333	346	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|O88339|EPN1_RAT	IDRPred	polypeptide_region	363	379	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|O88339|EPN1_RAT	IDRPred	polypeptide_region	453	467	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|O88339|EPN1_RAT	IDRPred	polypeptide_region	454	466	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|O88339|EPN1_RAT	IDRPred	polypeptide_region	536	566	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|O88339|EPN1_RAT	IDRPred	polypeptide_region	556	569	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
 sp|O88339|EPN1_RAT	SMART	polypeptide_domain	183	202	0.24	.	.	Name=UIM;Alias=SM00726;Dbxref=InterPro:IPR003903;type=Domain;representative=false
 sp|O88339|EPN1_RAT	SMART	polypeptide_domain	208	227	0.32	.	.	Name=UIM;Alias=SM00726;Dbxref=InterPro:IPR003903;type=Domain;representative=false
 sp|O88339|EPN1_RAT	SMART	polypeptide_domain	233	252	0.43	.	.	Name=UIM;Alias=SM00726;Dbxref=InterPro:IPR003903;type=Domain;representative=false
 ##sequence-region sp|Q8N8Z6|DCBD1_HUMAN 1 715
+sp|Q8N8Z6|DCBD1_HUMAN	IDRPred	polypeptide_region	278	312	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|Q8N8Z6|DCBD1_HUMAN	IDRPred	polypeptide_region	295	307	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|Q8N8Z6|DCBD1_HUMAN	IDRPred	polypeptide_region	619	702	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
 sp|Q8N8Z6|DCBD1_HUMAN	PROSITE patterns	polypeptide_motif	298	331	.	.	.	Name=FA58C_1;Alias=PS01285;Dbxref=InterPro:IPR000421;type=Conserved_site;representative=false
 ##sequence-region sp|P05412|JUN_HUMAN 1 331
 sp|P05412|JUN_HUMAN	PROSITE patterns	polypeptide_motif	257	272	.	.	.	Name=BZIP_BASIC;Alias=PS00036;Dbxref=InterPro:IPR004827;Ontology_term=GO:0003700,GO:0006355;type=Conserved_site;representative=false
@@ -285,6 +339,15 @@ sp|Q7U0G9|FBIC_MYCBO	SFLD	polypeptide_region	521	854	2.014e-99	.	.	Name=F420__me
 sp|Q7U0G9|FBIC_MYCBO	SFLD	polypeptide_region	83	418	2.364e-136	.	.	Name=7_8-didemethyl-8-hydroxy-5-dea;Alias=SFLDG01388;type=Family;representative=false
 sp|Q7U0G9|FBIC_MYCBO	SFLD	polypeptide_region	521	854	2.014e-99	.	.	Name=menaquinone_synthsis_involved;Alias=SFLDG01389;type=Family;representative=false
 ##sequence-region sp|O35305|TNR11_MOUSE 1 625
+sp|O35305|TNR11_MOUSE	IDRPred	polypeptide_region	331	356	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|O35305|TNR11_MOUSE	IDRPred	polypeptide_region	388	413	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|O35305|TNR11_MOUSE	IDRPred	polypeptide_region	479	524	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|O35305|TNR11_MOUSE	IDRPred	polypeptide_region	495	511	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|O35305|TNR11_MOUSE	IDRPred	polypeptide_region	499	524	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|O35305|TNR11_MOUSE	IDRPred	polypeptide_region	542	625	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|O35305|TNR11_MOUSE	IDRPred	polypeptide_region	543	558	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|O35305|TNR11_MOUSE	IDRPred	polypeptide_region	561	571	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|O35305|TNR11_MOUSE	IDRPred	polypeptide_region	603	625	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
 sp|O35305|TNR11_MOUSE	PROSITE patterns	polypeptide_motif	35	69	.	.	.	Name=TNFR_NGFR_1;Alias=PS00652;Dbxref=InterPro:IPR001368;Ontology_term=GO:0005515;type=Conserved_site;representative=false
 ##sequence-region sp|Q8DII8|COFH_THEVB 1 393
 sp|Q8DII8|COFH_THEVB	HAMAP	polypeptide_region	6	390	51.44	.	.	Name=FO_synth_sub2;Alias=MF_01612;Dbxref=InterPro:IPR019940;Ontology_term=GO:0016765;type=Family;representative=false
@@ -292,9 +355,11 @@ sp|Q8DII8|COFH_THEVB	NCBIFAM	polypeptide_region	67	387	3.292e-115	.	.	Name=TIGR0
 sp|Q8DII8|COFH_THEVB	PANTHER	polypeptide_region	19	390	1.754e-122	.	.	Name=PTHR43076;Dbxref=InterPro:IPR034405;type=Family;representative=false
 sp|Q8DII8|COFH_THEVB	SFLD	polypeptide_region	75	249	1.169e-11	.	.	Name=Radical_SAM;Alias=SFLDS00029;Dbxref=InterPro:IPR007197;Ontology_term=GO:0003824,GO:0051536;type=Family;representative=false
 ##sequence-region sp|P27918|PROP_HUMAN 1 469
+sp|P27918|PROP_HUMAN	IDRPred	polypeptide_region	219	238	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
 ##sequence-region sp|Q5YQD7|FBIC_NOCFA 1 865
 sp|Q5YQD7|FBIC_NOCFA	HAMAP	polypeptide_region	76	408	50.93	.	.	Name=FO_synth_sub1;Alias=MF_01611;Dbxref=InterPro:IPR019939;Ontology_term=GO:0016765,GO:0051539;type=Family;representative=false
 sp|Q5YQD7|FBIC_NOCFA	HAMAP	polypeptide_region	496	855	49.81	.	.	Name=FO_synth_sub2;Alias=MF_01612;Dbxref=InterPro:IPR019940;Ontology_term=GO:0016765;type=Family;representative=false
+sp|Q5YQD7|FBIC_NOCFA	IDRPred	polypeptide_region	1	21	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
 sp|Q5YQD7|FBIC_NOCFA	NCBIFAM	polypeptide_region	544	852	3.558e-109	.	.	Name=TIGR00423;Dbxref=InterPro:IPR020050;Ontology_term=GO:0016765;type=Family;representative=false
 sp|Q5YQD7|FBIC_NOCFA	PANTHER	polypeptide_region	492	854	7.74e-153	.	.	Name=PTHR43076;Dbxref=InterPro:IPR034405;type=Family;representative=false
 sp|Q5YQD7|FBIC_NOCFA	SFLD	polypeptide_region	74	410	1.787e-136	.	.	Name=7_8-didemethyl-8-hydroxy-5-dea;Alias=SFLDF00294;Dbxref=InterPro:IPR019939;Ontology_term=GO:0016765,GO:0051539;type=Family;representative=false
@@ -321,6 +386,14 @@ sp|Q8TWY4|COFH_METKA	SFLD	polypeptide_region	34	369	7.633e-121	.	.	Name=menaquin
 sp|P41180|CASR_HUMAN	CATH-Gene3D	polypeptide_domain	30	498	5.434e-191	.	.	Name=G3DSA:3.40.50.2300;type=Homologous_superfamily;representative=false
 sp|P41180|CASR_HUMAN	CATH-Gene3D	polypeptide_domain	201	525	5.434e-191	.	.	Name=G3DSA:3.40.50.2300;type=Homologous_superfamily;representative=false
 sp|P41180|CASR_HUMAN	CATH-Gene3D	polypeptide_domain	536	613	8.477e-22	.	.	Name=G3DSA:2.10.50.30;Dbxref=InterPro:IPR038550;type=Homologous_superfamily;representative=false
+sp|P41180|CASR_HUMAN	IDRPred	polypeptide_region	892	963	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|P41180|CASR_HUMAN	IDRPred	polypeptide_region	892	920	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|P41180|CASR_HUMAN	IDRPred	polypeptide_region	900	918	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|P41180|CASR_HUMAN	IDRPred	polypeptide_region	930	960	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|P41180|CASR_HUMAN	IDRPred	polypeptide_region	932	961	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|P41180|CASR_HUMAN	IDRPred	polypeptide_region	986	1006	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|P41180|CASR_HUMAN	IDRPred	polypeptide_region	993	1006	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|P41180|CASR_HUMAN	IDRPred	polypeptide_region	1030	1055	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
 sp|P41180|CASR_HUMAN	PROSITE patterns	polypeptide_motif	153	171	.	.	.	Name=G_PROTEIN_RECEP_F3_1;Alias=PS00979;Dbxref=InterPro:IPR017979;Ontology_term=GO:0004930,GO:0007186,GO:0016020;type=Conserved_site;representative=false
 sp|P41180|CASR_HUMAN	PROSITE patterns	polypeptide_motif	561	585	.	.	.	Name=G_PROTEIN_RECEP_F3_2;Alias=PS00980;Dbxref=InterPro:IPR017979;Ontology_term=GO:0004930,GO:0007186,GO:0016020;type=Conserved_site;representative=false
 sp|P41180|CASR_HUMAN	PROSITE patterns	polypeptide_motif	801	811	.	.	.	Name=G_PROTEIN_RECEP_F3_3;Alias=PS00981;Dbxref=InterPro:IPR017979;Ontology_term=GO:0004930,GO:0007186,GO:0016020;type=Conserved_site;representative=false
@@ -553,6 +626,11 @@ sp|P31695|NOTC4_MOUSE	CDD	polypeptide_domain	842	876	1.315e-05	.	.	Name=EGF_CA;A
 sp|P31695|NOTC4_MOUSE	CDD	polypeptide_domain	275	308	1.341e-05	.	.	Name=EGF_CA;Alias=cd00054;Dbxref=InterPro:IPR000742;type=Domain;representative=true
 sp|P31695|NOTC4_MOUSE	CDD	polypeptide_domain	236	271	3.607e-05	.	.	Name=EGF_CA;Alias=cd00054;Dbxref=InterPro:IPR000742;type=Domain;representative=true
 sp|P31695|NOTC4_MOUSE	CDD	polypeptide_domain	63	112	4.143e-05	.	.	Name=EGF_CA;Alias=cd00054;Dbxref=InterPro:IPR000742;type=Domain;representative=true
+sp|P31695|NOTC4_MOUSE	IDRPred	polypeptide_region	1345	1369	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|P31695|NOTC4_MOUSE	IDRPred	polypeptide_region	1516	1535	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|P31695|NOTC4_MOUSE	IDRPred	polypeptide_region	1525	1535	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|P31695|NOTC4_MOUSE	IDRPred	polypeptide_region	1879	1907	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|P31695|NOTC4_MOUSE	IDRPred	polypeptide_region	1889	1906	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
 sp|P31695|NOTC4_MOUSE	Pfam	polypeptide_domain	1700	1786	6.777e-12	.	.	Name=Ank_2;Alias=PF12796;Dbxref=InterPro:IPR002110;Ontology_term=GO:0005515;type=Repeat;representative=true
 sp|P31695|NOTC4_MOUSE	Pfam	polypeptide_domain	1626	1684	1.481e-06	.	.	Name=Ank_2;Alias=PF12796;Dbxref=InterPro:IPR002110;Ontology_term=GO:0005515;type=Repeat;representative=true
 sp|P31695|NOTC4_MOUSE	PRINTS	polypeptide_motif	1076	1103	.	.	.	Name=NOTCH4;Alias=PR01987;Dbxref=InterPro:IPR022355;Ontology_term=GO:0006355,GO:0007219,GO:0038023;type=Family;representative=false
@@ -660,10 +738,40 @@ sp|P31695|NOTC4_MOUSE	SUPERFAMILY	polypeptide_domain	101	240	1.199e-07	.	.	Name=
 sp|P31695|NOTC4_MOUSE	SUPERFAMILY	polypeptide_domain	235	356	3.938e-07	.	.	Name=SSF57184;Dbxref=InterPro:IPR009030;type=Homologous_superfamily;representative=false
 sp|P31695|NOTC4_MOUSE	SUPERFAMILY	polypeptide_domain	586	622	1.114e-06	.	.	Name=SSF57196;type=Homologous_superfamily;representative=false
 ##sequence-region sp|O76024|WFS1_HUMAN 1 890
+sp|O76024|WFS1_HUMAN	IDRPred	polypeptide_region	1	86	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|O76024|WFS1_HUMAN	IDRPred	polypeptide_region	1	23	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|O76024|WFS1_HUMAN	IDRPred	polypeptide_region	10	20	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|O76024|WFS1_HUMAN	IDRPred	polypeptide_region	22	33	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|O76024|WFS1_HUMAN	IDRPred	polypeptide_region	40	53	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
 ##sequence-region sp|P40225|TPO_HUMAN 1 353
+sp|P40225|TPO_HUMAN	IDRPred	polypeptide_region	257	353	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|P40225|TPO_HUMAN	IDRPred	polypeptide_region	275	304	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|P40225|TPO_HUMAN	IDRPred	polypeptide_region	305	342	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|P40225|TPO_HUMAN	IDRPred	polypeptide_region	324	335	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|P40225|TPO_HUMAN	IDRPred	polypeptide_region	336	353	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
 sp|P40225|TPO_HUMAN	PROSITE patterns	polypeptide_motif	23	50	.	.	.	Name=EPO_TPO;Alias=PS00817;Dbxref=InterPro:IPR019767;Ontology_term=GO:0005179,GO:0005576;type=Conserved_site;representative=false
 ##sequence-region sp|P56524|HDAC4_HUMAN 1 1084
+sp|P56524|HDAC4_HUMAN	IDRPred	polypeptide_region	133	166	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|P56524|HDAC4_HUMAN	IDRPred	polypeptide_region	133	163	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|P56524|HDAC4_HUMAN	IDRPred	polypeptide_region	149	163	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|P56524|HDAC4_HUMAN	IDRPred	polypeptide_region	206	226	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|P56524|HDAC4_HUMAN	IDRPred	polypeptide_region	206	226	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|P56524|HDAC4_HUMAN	IDRPred	polypeptide_region	240	315	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|P56524|HDAC4_HUMAN	IDRPred	polypeptide_region	259	274	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|P56524|HDAC4_HUMAN	IDRPred	polypeptide_region	290	312	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|P56524|HDAC4_HUMAN	IDRPred	polypeptide_region	290	312	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|P56524|HDAC4_HUMAN	IDRPred	polypeptide_region	509	531	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|P56524|HDAC4_HUMAN	IDRPred	polypeptide_region	516	531	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|P56524|HDAC4_HUMAN	IDRPred	polypeptide_region	519	531	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|P56524|HDAC4_HUMAN	IDRPred	polypeptide_region	548	585	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|P56524|HDAC4_HUMAN	IDRPred	polypeptide_region	561	578	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|P56524|HDAC4_HUMAN	IDRPred	polypeptide_region	626	646	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|P56524|HDAC4_HUMAN	IDRPred	polypeptide_region	629	641	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|P56524|HDAC4_HUMAN	IDRPred	polypeptide_region	1061	1084	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|P56524|HDAC4_HUMAN	IDRPred	polypeptide_region	1070	1084	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
 ##sequence-region sp|P03375|ENV_HV1B1 1 856
+sp|P03375|ENV_HV1B1	IDRPred	polypeptide_region	721	740	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|P03375|ENV_HV1B1	IDRPred	polypeptide_region	724	740	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
 sp|P03375|ENV_HV1B1	SUPERFAMILY	polypeptide_domain	83	492	1.988e-169	.	.	Name=SSF56502;Dbxref=InterPro:IPR036377;Ontology_term=GO:0019031;type=Homologous_superfamily;representative=false
 ##sequence-region sp|B3QR49|MIAB_CHLP8 1 443
 sp|B3QR49|MIAB_CHLP8	NCBIFAM	polypeptide_region	4	435	9.404e-128	.	.	Name=miaB-methiolase;Alias=TIGR01574;type=Family;representative=false
@@ -672,6 +780,21 @@ sp|B3QR49|MIAB_CHLP8	SFLD	polypeptide_region	3	438	2.49e-163	.	.	Name=(dimethyla
 sp|B3QR49|MIAB_CHLP8	SFLD	polypeptide_region	3	438	2.49e-163	.	.	Name=Radical_SAM;Alias=SFLDS00029;Dbxref=InterPro:IPR007197;Ontology_term=GO:0003824,GO:0051536;type=Family;representative=false
 sp|B3QR49|MIAB_CHLP8	SFLD	polypeptide_region	3	438	2.49e-163	.	.	Name=methylthiotransferase;Alias=SFLDG01061;Dbxref=InterPro:IPR005839;Ontology_term=GO:0006400,GO:0016740,GO:0051539;type=Family;representative=false
 ##sequence-region sp|B6KJ32|RON4_TOXGO 1 984
+sp|B6KJ32|RON4_TOXGO	IDRPred	polypeptide_region	24	300	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|B6KJ32|RON4_TOXGO	IDRPred	polypeptide_region	66	85	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|B6KJ32|RON4_TOXGO	IDRPred	polypeptide_region	92	105	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|B6KJ32|RON4_TOXGO	IDRPred	polypeptide_region	106	117	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|B6KJ32|RON4_TOXGO	IDRPred	polypeptide_region	135	156	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|B6KJ32|RON4_TOXGO	IDRPred	polypeptide_region	182	194	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|B6KJ32|RON4_TOXGO	IDRPred	polypeptide_region	188	202	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|B6KJ32|RON4_TOXGO	IDRPred	polypeptide_region	214	228	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|B6KJ32|RON4_TOXGO	IDRPred	polypeptide_region	216	226	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|B6KJ32|RON4_TOXGO	IDRPred	polypeptide_region	242	285	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|B6KJ32|RON4_TOXGO	IDRPred	polypeptide_region	882	984	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|B6KJ32|RON4_TOXGO	IDRPred	polypeptide_region	892	901	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|B6KJ32|RON4_TOXGO	IDRPred	polypeptide_region	899	920	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|B6KJ32|RON4_TOXGO	IDRPred	polypeptide_region	902	914	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|B6KJ32|RON4_TOXGO	IDRPred	polypeptide_region	967	984	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
 sp|B6KJ32|RON4_TOXGO	PROSITE profiles	polypeptide_domain	1	20	5.0	.	.	Name=PROKAR_LIPOPROTEIN;Alias=PS51257;type=Domain;representative=true
 ##sequence-region sp|O29460|COFH_ARCFU 1 343
 sp|O29460|COFH_ARCFU	HAMAP	polypeptide_region	4	343	52.88	.	.	Name=FO_synth_sub2;Alias=MF_01612;Dbxref=InterPro:IPR019940;Ontology_term=GO:0016765;type=Family;representative=false
@@ -687,16 +810,27 @@ sp|O75581|LRP6_HUMAN	CATH-Gene3D	polypeptide_domain	1247	1285	3.236e-10	.	.	Name
 sp|O75581|LRP6_HUMAN	CATH-Gene3D	polypeptide_domain	1287	1322	1.279e-09	.	.	Name=G3DSA:4.10.400.10;Dbxref=InterPro:IPR036055;Ontology_term=GO:0005515;type=Homologous_superfamily;representative=false
 sp|O75581|LRP6_HUMAN	CATH-Gene3D	polypeptide_domain	1324	1360	1.013e-08	.	.	Name=G3DSA:4.10.400.10;Dbxref=InterPro:IPR036055;Ontology_term=GO:0005515;type=Homologous_superfamily;representative=false
 sp|O75581|LRP6_HUMAN	CDD	polypeptide_domain	891	929	5.528e-05	.	.	Name=EGF_CA;Alias=cd00054;Dbxref=InterPro:IPR000742;type=Domain;representative=true
+sp|O75581|LRP6_HUMAN	IDRPred	polypeptide_region	1556	1613	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|O75581|LRP6_HUMAN	IDRPred	polypeptide_region	1596	1613	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|O75581|LRP6_HUMAN	IDRPred	polypeptide_region	1602	1613	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
 sp|O75581|LRP6_HUMAN	PROSITE patterns	polypeptide_motif	1263	1288	.	.	.	Name=LDLRA_1;Alias=PS01209;Dbxref=InterPro:IPR023415;type=Conserved_site;representative=false
 sp|O75581|LRP6_HUMAN	PROSITE patterns	polypeptide_motif	1300	1322	.	.	.	Name=LDLRA_1;Alias=PS01209;Dbxref=InterPro:IPR023415;type=Conserved_site;representative=false
 sp|O75581|LRP6_HUMAN	PROSITE patterns	polypeptide_motif	1338	1360	.	.	.	Name=LDLRA_1;Alias=PS01209;Dbxref=InterPro:IPR023415;type=Conserved_site;representative=false
 ##sequence-region sp|C6UYI3|ESPFU_ECO5T 1 337
+sp|C6UYI3|ESPFU_ECO5T	IDRPred	polypeptide_region	291	312	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|C6UYI3|ESPFU_ECO5T	IDRPred	polypeptide_region	295	306	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|C6UYI3|ESPFU_ECO5T	IDRPred	polypeptide_region	295	306	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
 ##sequence-region sp|O93384|RSAD2_ONCMY 1 348
 sp|O93384|RSAD2_ONCMY	SFLD	polypeptide_region	44	348	1.439e-174	.	.	Name=Viperin;Alias=SFLDF00318;type=Family;representative=false
 sp|O93384|RSAD2_ONCMY	SFLD	polypeptide_region	57	227	9.81e-26	.	.	Name=SPASM/twitch_domain_containing;Alias=SFLDG01067;type=Family;representative=false
 sp|O93384|RSAD2_ONCMY	SFLD	polypeptide_region	44	348	1.439e-174	.	.	Name=Radical_SAM;Alias=SFLDS00029;Dbxref=InterPro:IPR007197;Ontology_term=GO:0003824,GO:0051536;type=Family;representative=false
 sp|O93384|RSAD2_ONCMY	SFLD	polypeptide_region	44	348	1.439e-174	.	.	Name=antiviral_proteins;Alias=SFLDG01088;type=Family;representative=false
 ##sequence-region sp|P18828|SDC1_MOUSE 1 311
+sp|P18828|SDC1_MOUSE	IDRPred	polypeptide_region	29	59	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|P18828|SDC1_MOUSE	IDRPred	polypeptide_region	32	42	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|P18828|SDC1_MOUSE	IDRPred	polypeptide_region	33	50	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|P18828|SDC1_MOUSE	IDRPred	polypeptide_region	152	184	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|P18828|SDC1_MOUSE	IDRPred	polypeptide_region	285	311	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
 sp|P18828|SDC1_MOUSE	PROSITE patterns	polypeptide_motif	277	287	.	.	.	Name=SYNDECAN;Alias=PS00964;Dbxref=InterPro:IPR030479;type=Conserved_site;representative=false
 ##sequence-region sp|A2CB74|MIAB_PROM3 1 480
 sp|A2CB74|MIAB_PROM3	NCBIFAM	polypeptide_region	31	470	1.317e-132	.	.	Name=miaB-methiolase;Alias=TIGR01574;type=Family;representative=false
@@ -716,9 +850,23 @@ sp|Q58826|COFH_METJA	SFLD	polypeptide_region	7	359	5.096e-114	.	.	Name=menaquino
 ##sequence-region sp|Q16665|HIF1A_HUMAN 1 826
 sp|Q16665|HIF1A_HUMAN	CDD	polypeptide_domain	239	338	1.805e-21	.	.	Name=PAS;Alias=cd00130;Dbxref=InterPro:IPR000014;type=Domain;representative=true
 sp|Q16665|HIF1A_HUMAN	CDD	polypeptide_domain	96	150	1.847e-14	.	.	Name=PAS;Alias=cd00130;Dbxref=InterPro:IPR000014;type=Domain;representative=true
+sp|Q16665|HIF1A_HUMAN	IDRPred	polypeptide_region	1	30	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|Q16665|HIF1A_HUMAN	IDRPred	polypeptide_region	8	30	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|Q16665|HIF1A_HUMAN	IDRPred	polypeptide_region	10	30	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|Q16665|HIF1A_HUMAN	IDRPred	polypeptide_region	494	520	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|Q16665|HIF1A_HUMAN	IDRPred	polypeptide_region	494	517	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|Q16665|HIF1A_HUMAN	IDRPred	polypeptide_region	642	688	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|Q16665|HIF1A_HUMAN	IDRPred	polypeptide_region	652	669	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
 sp|Q16665|HIF1A_HUMAN	NCBIFAM	polypeptide_domain	100	153	0.1001	.	.	Name=sensory_box;Alias=TIGR00229;Dbxref=InterPro:IPR000014;type=Domain;representative=false
 sp|Q16665|HIF1A_HUMAN	NCBIFAM	polypeptide_domain	249	330	0.0003173	.	.	Name=sensory_box;Alias=TIGR00229;Dbxref=InterPro:IPR000014;type=Domain;representative=false
 ##sequence-region sp|O08808|DIAP1_MOUSE 1 1255
+sp|O08808|DIAP1_MOUSE	IDRPred	polypeptide_region	1	73	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|O08808|DIAP1_MOUSE	IDRPred	polypeptide_region	1	12	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|O08808|DIAP1_MOUSE	IDRPred	polypeptide_region	1	13	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|O08808|DIAP1_MOUSE	IDRPred	polypeptide_region	58	73	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|O08808|DIAP1_MOUSE	IDRPred	polypeptide_region	567	737	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|O08808|DIAP1_MOUSE	IDRPred	polypeptide_region	567	737	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|O08808|DIAP1_MOUSE	IDRPred	polypeptide_region	585	736	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
 sp|O08808|DIAP1_MOUSE	Pfam	polypeptide_region	1180	1194	0.004788	.	.	Name=Drf_DAD;Alias=PF06345;Dbxref=InterPro:IPR010465;type=Conserved_site;representative=true
 ##sequence-region sp|Q09316|CK5P1_CAEEL 1 547
 sp|Q09316|CK5P1_CAEEL	PROSITE patterns	polypeptide_motif	226	246	.	.	.	Name=MTTASE_RADICAL;Alias=PS01278;Dbxref=InterPro:IPR020612;Ontology_term=GO:0051539;type=Conserved_site;representative=false
@@ -726,6 +874,17 @@ sp|Q09316|CK5P1_CAEEL	SFLD	polypeptide_region	77	545	1.325e-154	.	.	Name=(dimeth
 sp|Q09316|CK5P1_CAEEL	SFLD	polypeptide_region	77	545	1.325e-154	.	.	Name=Radical_SAM;Alias=SFLDS00029;Dbxref=InterPro:IPR007197;Ontology_term=GO:0003824,GO:0051536;type=Family;representative=false
 sp|Q09316|CK5P1_CAEEL	SFLD	polypeptide_region	77	545	1.325e-154	.	.	Name=methylthiotransferase;Alias=SFLDG01061;Dbxref=InterPro:IPR005839;Ontology_term=GO:0006400,GO:0016740,GO:0051539;type=Family;representative=false
 ##sequence-region sp|Q00987|MDM2_HUMAN 1 491
+sp|Q00987|MDM2_HUMAN	IDRPred	polypeptide_region	141	187	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|Q00987|MDM2_HUMAN	IDRPred	polypeptide_region	149	159	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|Q00987|MDM2_HUMAN	IDRPred	polypeptide_region	211	237	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|Q00987|MDM2_HUMAN	IDRPred	polypeptide_region	211	221	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|Q00987|MDM2_HUMAN	IDRPred	polypeptide_region	253	274	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|Q00987|MDM2_HUMAN	IDRPred	polypeptide_region	253	264	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|Q00987|MDM2_HUMAN	IDRPred	polypeptide_region	253	274	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|Q00987|MDM2_HUMAN	IDRPred	polypeptide_region	371	427	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|Q00987|MDM2_HUMAN	IDRPred	polypeptide_region	383	408	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|Q00987|MDM2_HUMAN	IDRPred	polypeptide_region	394	408	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|Q00987|MDM2_HUMAN	IDRPred	polypeptide_region	409	425	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
 sp|Q00987|MDM2_HUMAN	PIRSF	polypeptide_region	1	491	4.423e-237	.	.	Name=p53_MDM_2/4;Alias=PIRSF006748;Dbxref=InterPro:IPR016495;Ontology_term=GO:0005634,GO:0043066,GO:0051726;type=Family;representative=false
 sp|Q00987|MDM2_HUMAN	PIRSF	polypeptide_region	4	491	7.986e-277	.	.	Name=MDM2;Alias=PIRSF500700;Dbxref=InterPro:IPR028340;Ontology_term=GO:0043066,GO:0061630;type=Family;representative=false
 sp|Q00987|MDM2_HUMAN	PROSITE patterns	polypeptide_motif	303	322	.	.	.	Name=ZF_RANBP2_1;Alias=PS01358;Dbxref=InterPro:IPR001876;type=Conserved_site;representative=false
@@ -749,8 +908,42 @@ sp|Q82GV2|FBIC_STRAW	SFLD	polypeptide_region	482	838	5.702e-95	.	.	Name=F420__me
 sp|Q82GV2|FBIC_STRAW	SFLD	polypeptide_region	67	402	4.182e-135	.	.	Name=7_8-didemethyl-8-hydroxy-5-dea;Alias=SFLDG01388;type=Family;representative=false
 sp|Q82GV2|FBIC_STRAW	SFLD	polypeptide_region	482	838	5.702e-95	.	.	Name=menaquinone_synthsis_involved;Alias=SFLDG01389;type=Family;representative=false
 ##sequence-region sp|Q9UBC2|EP15R_HUMAN 1 864
+sp|Q9UBC2|EP15R_HUMAN	IDRPred	polypeptide_region	221	261	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|Q9UBC2|EP15R_HUMAN	IDRPred	polypeptide_region	237	261	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|Q9UBC2|EP15R_HUMAN	IDRPred	polypeptide_region	241	255	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|Q9UBC2|EP15R_HUMAN	IDRPred	polypeptide_region	349	381	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|Q9UBC2|EP15R_HUMAN	IDRPred	polypeptide_region	365	378	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|Q9UBC2|EP15R_HUMAN	IDRPred	polypeptide_region	614	864	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|Q9UBC2|EP15R_HUMAN	IDRPred	polypeptide_region	624	638	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|Q9UBC2|EP15R_HUMAN	IDRPred	polypeptide_region	684	698	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|Q9UBC2|EP15R_HUMAN	IDRPred	polypeptide_region	703	724	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|Q9UBC2|EP15R_HUMAN	IDRPred	polypeptide_region	709	720	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|Q9UBC2|EP15R_HUMAN	IDRPred	polypeptide_region	776	798	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|Q9UBC2|EP15R_HUMAN	IDRPred	polypeptide_region	778	792	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|Q9UBC2|EP15R_HUMAN	IDRPred	polypeptide_region	794	803	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|Q9UBC2|EP15R_HUMAN	IDRPred	polypeptide_region	843	855	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
 sp|Q9UBC2|EP15R_HUMAN	PROSITE patterns	polypeptide_motif	172	184	.	.	.	Name=EF_HAND_1;Alias=PS00018;Dbxref=InterPro:IPR018247;type=Conserved_site;representative=false
 ##sequence-region sp|Q24212|STNB_DROME 1 1262
+sp|Q24212|STNB_DROME	IDRPred	polypeptide_region	17	36	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|Q24212|STNB_DROME	IDRPred	polypeptide_region	49	189	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|Q24212|STNB_DROME	IDRPred	polypeptide_region	50	60	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|Q24212|STNB_DROME	IDRPred	polypeptide_region	101	127	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|Q24212|STNB_DROME	IDRPred	polypeptide_region	115	124	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|Q24212|STNB_DROME	IDRPred	polypeptide_region	125	145	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|Q24212|STNB_DROME	IDRPred	polypeptide_region	172	189	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|Q24212|STNB_DROME	IDRPred	polypeptide_region	225	452	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|Q24212|STNB_DROME	IDRPred	polypeptide_region	228	275	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|Q24212|STNB_DROME	IDRPred	polypeptide_region	233	272	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|Q24212|STNB_DROME	IDRPred	polypeptide_region	288	298	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|Q24212|STNB_DROME	IDRPred	polypeptide_region	325	345	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|Q24212|STNB_DROME	IDRPred	polypeptide_region	328	345	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|Q24212|STNB_DROME	IDRPred	polypeptide_region	384	401	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|Q24212|STNB_DROME	IDRPred	polypeptide_region	417	429	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|Q24212|STNB_DROME	IDRPred	polypeptide_region	474	507	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|Q24212|STNB_DROME	IDRPred	polypeptide_region	643	709	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|Q24212|STNB_DROME	IDRPred	polypeptide_region	646	656	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|Q24212|STNB_DROME	IDRPred	polypeptide_region	1226	1262	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|Q24212|STNB_DROME	IDRPred	polypeptide_region	1240	1254	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
 ##sequence-region sp|Q9CBX6|FBIC_MYCLE 1 863
 sp|Q9CBX6|FBIC_MYCLE	HAMAP	polypeptide_region	91	423	49.11	.	.	Name=FO_synth_sub1;Alias=MF_01611;Dbxref=InterPro:IPR019939;Ontology_term=GO:0016765,GO:0051539;type=Family;representative=false
 sp|Q9CBX6|FBIC_MYCLE	HAMAP	polypeptide_region	503	862	50.67	.	.	Name=FO_synth_sub2;Alias=MF_01612;Dbxref=InterPro:IPR019940;Ontology_term=GO:0016765;type=Family;representative=false
@@ -765,6 +958,13 @@ sp|Q9CBX6|FBIC_MYCLE	SFLD	polypeptide_region	527	859	4.286e-100	.	.	Name=F420__m
 sp|Q9CBX6|FBIC_MYCLE	SFLD	polypeptide_region	91	425	1.315e-133	.	.	Name=7_8-didemethyl-8-hydroxy-5-dea;Alias=SFLDG01388;type=Family;representative=false
 sp|Q9CBX6|FBIC_MYCLE	SFLD	polypeptide_region	527	859	4.286e-100	.	.	Name=menaquinone_synthsis_involved;Alias=SFLDG01389;type=Family;representative=false
 ##sequence-region sp|P29590|PML_HUMAN 1 882
+sp|P29590|PML_HUMAN	IDRPred	polypeptide_region	1	48	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|P29590|PML_HUMAN	IDRPred	polypeptide_region	15	29	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|P29590|PML_HUMAN	IDRPred	polypeptide_region	467	589	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|P29590|PML_HUMAN	IDRPred	polypeptide_region	468	484	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|P29590|PML_HUMAN	IDRPred	polypeptide_region	489	501	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|P29590|PML_HUMAN	IDRPred	polypeptide_region	505	516	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|P29590|PML_HUMAN	IDRPred	polypeptide_region	560	588	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
 sp|P29590|PML_HUMAN	PROSITE patterns	polypeptide_motif	72	81	.	.	.	Name=ZF_RING_1;Alias=PS00518;Dbxref=InterPro:IPR017907;type=Conserved_site;representative=false
 sp|P29590|PML_HUMAN	SMART	polypeptide_domain	57	91	0.0014	.	.	Name=RING;Alias=SM00184;Dbxref=InterPro:IPR001841;type=Domain;representative=true
 ##sequence-region sp|Q08905|FRE3_YEAST 1 711
@@ -772,12 +972,25 @@ sp|Q08905|FRE3_YEAST	Pfam	polypeptide_domain	537	690	1.816e-29	.	.	Name=NAD_bind
 sp|Q08905|FRE3_YEAST	SFLD	polypeptide_region	109	711	4.645e-223	.	.	Name=Ferric/cupric_reductase;Alias=SFLDF00464;type=Family;representative=false
 ##sequence-region sp|P00533|EGFR_HUMAN 1 1210
 sp|P00533|EGFR_HUMAN	CDD	polypeptide_domain	634	677	1.207e-16	.	.	Name=TM_ErbB1;Alias=cd12093;type=Domain;representative=true
+sp|P00533|EGFR_HUMAN	IDRPred	polypeptide_region	1097	1137	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|P00533|EGFR_HUMAN	IDRPred	polypeptide_region	1104	1115	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|P00533|EGFR_HUMAN	IDRPred	polypeptide_region	1128	1137	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
 sp|P00533|EGFR_HUMAN	PIRSF	polypeptide_region	6	1204	0.0	.	.	Name=TyrPK_EGF-R;Alias=PIRSF000619;Dbxref=InterPro:IPR016245;Ontology_term=GO:0004713,GO:0005524,GO:0006468,GO:0007169,GO:0016020;type=Family;representative=false
 sp|P00533|EGFR_HUMAN	PROSITE patterns	polypeptide_motif	718	745	.	.	.	Name=PROTEIN_KINASE_ATP;Alias=PS00107;Dbxref=InterPro:IPR017441;Ontology_term=GO:0005524;type=Conserved_site;representative=false
 sp|P00533|EGFR_HUMAN	PROSITE patterns	polypeptide_motif	833	845	.	.	.	Name=PROTEIN_KINASE_TYR;Alias=PS00109;Dbxref=InterPro:IPR008266;Ontology_term=GO:0004672,GO:0006468;type=Conserved_site;representative=false
 sp|P00533|EGFR_HUMAN	SMART	polypeptide_domain	712	968	1.4e-128	.	.	Name=TyrKc;Alias=SM00219;Dbxref=InterPro:IPR020635;Ontology_term=GO:0004713,GO:0006468;type=Domain;representative=true
 sp|P00533|EGFR_HUMAN	SUPERFAMILY	polypeptide_domain	183	333	1.699e-06	.	.	Name=SSF57184;Dbxref=InterPro:IPR009030;type=Homologous_superfamily;representative=false
 ##sequence-region sp|O95644|NFAC1_HUMAN 1 943
+sp|O95644|NFAC1_HUMAN	IDRPred	polypeptide_region	22	48	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|O95644|NFAC1_HUMAN	IDRPred	polypeptide_region	200	298	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|O95644|NFAC1_HUMAN	IDRPred	polypeptide_region	200	214	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|O95644|NFAC1_HUMAN	IDRPred	polypeptide_region	236	248	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|O95644|NFAC1_HUMAN	IDRPred	polypeptide_region	275	291	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|O95644|NFAC1_HUMAN	IDRPred	polypeptide_region	276	288	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|O95644|NFAC1_HUMAN	IDRPred	polypeptide_region	787	912	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|O95644|NFAC1_HUMAN	IDRPred	polypeptide_region	811	830	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|O95644|NFAC1_HUMAN	IDRPred	polypeptide_region	841	853	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|O95644|NFAC1_HUMAN	IDRPred	polypeptide_region	846	855	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
 ##sequence-region sp|P05106|ITB3_HUMAN 1 788
 sp|P05106|ITB3_HUMAN	CATH-Gene3D	polypeptide_domain	501	548	8.996e-15	.	.	Name=G3DSA:2.10.25.10;type=Homologous_superfamily;representative=false
 sp|P05106|ITB3_HUMAN	CATH-Gene3D	polypeptide_domain	549	588	1.202e-11	.	.	Name=G3DSA:2.10.25.10;type=Homologous_superfamily;representative=false
@@ -831,6 +1044,8 @@ sp|P78504|JAG1_HUMAN	CDD	polypeptide_domain	750	779	1.207e-07	.	.	Name=EGF_CA;Al
 sp|P78504|JAG1_HUMAN	CDD	polypeptide_domain	343	371	6.017e-07	.	.	Name=EGF_CA;Alias=cd00054;Dbxref=InterPro:IPR000742;type=Domain;representative=true
 sp|P78504|JAG1_HUMAN	CDD	polypeptide_domain	714	740	1.567e-06	.	.	Name=EGF_CA;Alias=cd00054;Dbxref=InterPro:IPR000742;type=Domain;representative=true
 sp|P78504|JAG1_HUMAN	CDD	polypeptide_domain	595	626	1.337e-05	.	.	Name=EGF_CA;Alias=cd00054;Dbxref=InterPro:IPR000742;type=Domain;representative=true
+sp|P78504|JAG1_HUMAN	IDRPred	polypeptide_region	1152	1218	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|P78504|JAG1_HUMAN	IDRPred	polypeptide_region	1189	1199	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
 sp|P78504|JAG1_HUMAN	PRINTS	polypeptide_motif	923	938	.	.	.	Name=JAGGEDFAMILY;Alias=PR02059;Dbxref=InterPro:IPR026219;Ontology_term=GO:0005112,GO:0007219;type=Family;representative=false
 sp|P78504|JAG1_HUMAN	PRINTS	polypeptide_motif	958	973	.	.	.	Name=JAGGEDFAMILY;Alias=PR02059;Dbxref=InterPro:IPR026219;Ontology_term=GO:0005112,GO:0007219;type=Family;representative=false
 sp|P78504|JAG1_HUMAN	PRINTS	polypeptide_motif	973	995	.	.	.	Name=JAGGEDFAMILY;Alias=PR02059;Dbxref=InterPro:IPR026219;Ontology_term=GO:0005112,GO:0007219;type=Family;representative=false
@@ -905,8 +1120,12 @@ sp|P02613|MLR_PATSP	PROSITE patterns	polypeptide_motif	28	40	.	.	.	Name=EF_HAND_
 sp|C6DKH0|ARGR_PECCP	HAMAP	polypeptide_region	1	155	60.48	.	.	Name=Arg_repressor;Alias=MF_00173;Dbxref=InterPro:IPR001669;Ontology_term=GO:0003700,GO:0006355;type=Family;representative=false
 sp|C6DKH0|ARGR_PECCP	PANTHER	polypeptide_region	5	153	5.865e-49	.	.	Name=PTHR34471;Dbxref=InterPro:IPR001669;Ontology_term=GO:0003700,GO:0006355;type=Family;representative=false
 ##sequence-region sp|B0KS71|RSMJ_PSEPG 1 258
+sp|B0KS71|RSMJ_PSEPG	IDRPred	polypeptide_region	232	258	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|B0KS71|RSMJ_PSEPG	IDRPred	polypeptide_region	239	252	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
 ##sequence-region sp|B1KMW4|RL15_SHEWM 1 144
 sp|B1KMW4|RL15_SHEWM	HAMAP	polypeptide_region	3	144	18.73	.	.	Name=Ribosomal_uL15;Alias=MF_01341;Dbxref=InterPro:IPR030878;Ontology_term=GO:0003735,GO:0006412,GO:0015934;type=Family;representative=false
+sp|B1KMW4|RL15_SHEWM	IDRPred	polypeptide_region	1	48	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|B1KMW4|RL15_SHEWM	IDRPred	polypeptide_region	21	31	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
 sp|B1KMW4|RL15_SHEWM	PROSITE patterns	polypeptide_motif	109	139	.	.	.	Name=RIBOSOMAL_L15;Alias=PS00475;Dbxref=InterPro:IPR001196;Ontology_term=GO:0003735,GO:0005840,GO:0006412;type=Conserved_site;representative=false
 ##sequence-region sp|P24244|APPX_ECOLI 1 30
 ##sequence-region sp|P45888|ARP2_DROME 1 399
@@ -921,12 +1140,19 @@ sp|B0T019|SYR_CAUSK	PROSITE patterns	polypeptide_motif	123	134	.	.	.	Name=AA_TRN
 sp|B3PMU1|EFTU_META1	NCBIFAM	polypeptide_domain	13	145	6.241e-11	.	.	Name=small_GTP;Alias=TIGR00231;Dbxref=InterPro:IPR005225;Ontology_term=GO:0005525;type=Domain;representative=true
 sp|B3PMU1|EFTU_META1	PROSITE patterns	polypeptide_motif	51	66	.	.	.	Name=G_TR_1;Alias=PS00301;Dbxref=InterPro:IPR031157;type=Conserved_site;representative=false
 ##sequence-region sp|P53197|CDH1_YEAST 1 566
+sp|P53197|CDH1_YEAST	IDRPred	polypeptide_region	1	56	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|P53197|CDH1_YEAST	IDRPred	polypeptide_region	1	18	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|P53197|CDH1_YEAST	IDRPred	polypeptide_region	23	50	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|P53197|CDH1_YEAST	IDRPred	polypeptide_region	30	44	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
 sp|P53197|CDH1_YEAST	PROSITE patterns	polypeptide_motif	445	459	.	.	.	Name=WD_REPEATS_1;Alias=PS00678;Dbxref=InterPro:IPR019775;type=Conserved_site;representative=false
 ##sequence-region sp|Q87SZ9|RS8_VIBPA 1 130
 sp|Q87SZ9|RS8_VIBPA	HAMAP	polypeptide_region	2	130	31.21	.	.	Name=Ribosomal_uS8_B;Alias=MF_01302_B;Dbxref=InterPro:IPR000630;Ontology_term=GO:0003735,GO:0005840,GO:0006412;type=Family;representative=false
 sp|Q87SZ9|RS8_VIBPA	PANTHER	polypeptide_region	1	129	8.965e-17	.	.	Name=PTHR11758;Dbxref=InterPro:IPR000630;Ontology_term=GO:0003735,GO:0005840,GO:0006412;type=Family;representative=false
 sp|Q87SZ9|RS8_VIBPA	PROSITE patterns	polypeptide_motif	100	117	.	.	.	Name=RIBOSOMAL_S8;Alias=PS00053;Dbxref=InterPro:IPR047863;type=Conserved_site;representative=false
 ##sequence-region sp|P42566|EPS15_HUMAN 1 896
+sp|P42566|EPS15_HUMAN	IDRPred	polypeptide_region	542	606	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|P42566|EPS15_HUMAN	IDRPred	polypeptide_region	585	599	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|P42566|EPS15_HUMAN	IDRPred	polypeptide_region	760	848	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
 sp|P42566|EPS15_HUMAN	PROSITE patterns	polypeptide_motif	173	185	.	.	.	Name=EF_HAND_1;Alias=PS00018;Dbxref=InterPro:IPR018247;type=Conserved_site;representative=false
 sp|P42566|EPS15_HUMAN	PROSITE patterns	polypeptide_motif	236	248	.	.	.	Name=EF_HAND_1;Alias=PS00018;Dbxref=InterPro:IPR018247;type=Conserved_site;representative=false
 sp|P42566|EPS15_HUMAN	SMART	polypeptide_domain	442	462	820.0	.	.	Name=UIM;Alias=SM00726;Dbxref=InterPro:IPR003903;type=Domain;representative=false
@@ -936,6 +1162,7 @@ sp|P42566|EPS15_HUMAN	SMART	polypeptide_domain	877	896	1.3	.	.	Name=UIM;Alias=SM
 sp|Q03ST8|RL1_LEVBA	PROSITE patterns	polypeptide_motif	122	140	.	.	.	Name=RIBOSOMAL_L1;Alias=PS01199;Dbxref=InterPro:IPR023673;type=Conserved_site;representative=false
 ##sequence-region sp|Q8K386|RAB15_MOUSE 1 212
 sp|Q8K386|RAB15_MOUSE	CDD	polypeptide_domain	9	172	8.707e-131	.	.	Name=Rab15;Alias=cd04117;Dbxref=InterPro:IPR041826;Ontology_term=GO:0003924,GO:0032482;type=Domain;representative=false
+sp|Q8K386|RAB15_MOUSE	IDRPred	polypeptide_region	192	212	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
 sp|Q8K386|RAB15_MOUSE	NCBIFAM	polypeptide_domain	10	162	9.694e-28	.	.	Name=small_GTP;Alias=TIGR00231;Dbxref=InterPro:IPR005225;Ontology_term=GO:0005525;type=Domain;representative=true
 ##sequence-region sp|Q57GJ6|ULAD_SALCH 1 216
 ##sequence-region sp|A7ICI5|APAG_XANP2 1 130
@@ -944,19 +1171,46 @@ sp|A7ZE62|SYA_CAMC1	CATH-Gene3D	polypeptide_domain	552	688	1.898e-53	.	.	Name=G3
 sp|A7ZE62|SYA_CAMC1	CATH-Gene3D	polypeptide_domain	614	667	1.898e-53	.	.	Name=G3DSA:3.30.54.20;type=Homologous_superfamily;representative=false
 sp|A7ZE62|SYA_CAMC1	CATH-Gene3D	polypeptide_domain	744	845	3.432e-18	.	.	Name=G3DSA:3.10.310.40;type=Homologous_superfamily;representative=false
 ##sequence-region sp|P04637|P53_HUMAN 1 393
+sp|P04637|P53_HUMAN	IDRPred	polypeptide_region	50	96	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|P04637|P53_HUMAN	IDRPred	polypeptide_region	63	89	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|P04637|P53_HUMAN	IDRPred	polypeptide_region	69	90	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|P04637|P53_HUMAN	IDRPred	polypeptide_region	282	325	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|P04637|P53_HUMAN	IDRPred	polypeptide_region	282	299	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|P04637|P53_HUMAN	IDRPred	polypeptide_region	351	393	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|P04637|P53_HUMAN	IDRPred	polypeptide_region	365	384	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
 sp|P04637|P53_HUMAN	PANTHER	polypeptide_region	3	369	5.232e-136	.	.	Name=PTHR11447;Dbxref=InterPro:IPR002117;Ontology_term=GO:0003677,GO:0003700,GO:0005634,GO:0006355,GO:0006915;type=Family;representative=false
 sp|P04637|P53_HUMAN	PROSITE patterns	polypeptide_motif	237	249	.	.	.	Name=P53;Alias=PS00348;Dbxref=InterPro:IPR057064;type=Conserved_site;representative=false
 ##sequence-region sp|P38398|BRCA1_HUMAN 1 1863
+sp|P38398|BRCA1_HUMAN	IDRPred	polypeptide_region	230	270	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|P38398|BRCA1_HUMAN	IDRPred	polypeptide_region	248	260	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|P38398|BRCA1_HUMAN	IDRPred	polypeptide_region	306	338	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|P38398|BRCA1_HUMAN	IDRPred	polypeptide_region	327	338	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|P38398|BRCA1_HUMAN	IDRPred	polypeptide_region	534	570	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|P38398|BRCA1_HUMAN	IDRPred	polypeptide_region	534	544	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|P38398|BRCA1_HUMAN	IDRPred	polypeptide_region	534	552	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|P38398|BRCA1_HUMAN	IDRPred	polypeptide_region	654	709	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|P38398|BRCA1_HUMAN	IDRPred	polypeptide_region	1181	1216	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|P38398|BRCA1_HUMAN	IDRPred	polypeptide_region	1322	1387	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|P38398|BRCA1_HUMAN	IDRPred	polypeptide_region	1373	1387	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|P38398|BRCA1_HUMAN	IDRPred	polypeptide_region	1440	1505	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|P38398|BRCA1_HUMAN	IDRPred	polypeptide_region	1445	1470	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|P38398|BRCA1_HUMAN	IDRPred	polypeptide_region	1565	1596	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|P38398|BRCA1_HUMAN	IDRPred	polypeptide_region	1572	1587	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
 sp|P38398|BRCA1_HUMAN	PROSITE patterns	polypeptide_motif	39	48	.	.	.	Name=ZF_RING_1;Alias=PS00518;Dbxref=InterPro:IPR017907;type=Conserved_site;representative=false
 sp|P38398|BRCA1_HUMAN	SMART	polypeptide_domain	24	64	2.4e-07	.	.	Name=RING;Alias=SM00184;Dbxref=InterPro:IPR001841;type=Domain;representative=true
 ##sequence-region sp|P56539|CAV3_HUMAN 1 151
 sp|P56539|CAV3_HUMAN	PANTHER	polypeptide_region	5	150	8.343e-72	.	.	Name=PTHR10844;Dbxref=InterPro:IPR001612;Ontology_term=GO:0070836;type=Family;representative=false
 sp|P56539|CAV3_HUMAN	PROSITE patterns	polypeptide_motif	41	48	.	.	.	Name=CAVEOLIN;Alias=PS01210;Dbxref=InterPro:IPR018361;type=Conserved_site;representative=false
 ##sequence-region sp|P04578|ENV_HV1H2 1 856
+sp|P04578|ENV_HV1H2	IDRPred	polypeptide_region	718	742	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|P04578|ENV_HV1H2	IDRPred	polypeptide_region	724	742	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
 sp|P04578|ENV_HV1H2	SUPERFAMILY	polypeptide_domain	83	492	1.173e-169	.	.	Name=SSF56502;Dbxref=InterPro:IPR036377;Ontology_term=GO:0019031;type=Homologous_superfamily;representative=false
 ##sequence-region sp|O60566|BUB1B_HUMAN 1 1050
+sp|O60566|BUB1B_HUMAN	IDRPred	polypeptide_region	368	393	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|O60566|BUB1B_HUMAN	IDRPred	polypeptide_region	456	480	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
 ##sequence-region sp|Q15303|ERBB4_HUMAN 1 1308
 sp|Q15303|ERBB4_HUMAN	CDD	polypeptide_domain	642	685	3.121e-25	.	.	Name=TM_ErbB4;Alias=cd12092;type=Domain;representative=true
+sp|Q15303|ERBB4_HUMAN	IDRPred	polypeptide_region	1117	1150	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
 sp|Q15303|ERBB4_HUMAN	PIRSF	polypeptide_region	4	1290	0.0	.	.	Name=TyrPK_EGF-R;Alias=PIRSF000619;Dbxref=InterPro:IPR016245;Ontology_term=GO:0004713,GO:0005524,GO:0006468,GO:0007169,GO:0016020;type=Family;representative=false
 sp|Q15303|ERBB4_HUMAN	PROSITE patterns	polypeptide_motif	724	751	.	.	.	Name=PROTEIN_KINASE_ATP;Alias=PS00107;Dbxref=InterPro:IPR017441;Ontology_term=GO:0005524;type=Conserved_site;representative=false
 sp|Q15303|ERBB4_HUMAN	PROSITE patterns	polypeptide_motif	839	851	.	.	.	Name=PROTEIN_KINASE_TYR;Alias=PS00109;Dbxref=InterPro:IPR008266;Ontology_term=GO:0004672,GO:0006468;type=Conserved_site;representative=false
@@ -973,8 +1227,16 @@ sp|Q71YH9|PYRC_LISMF	PROSITE patterns	polypeptide_motif	56	64	.	.	.	Name=DIHYDRO
 sp|Q71YH9|PYRC_LISMF	PROSITE patterns	polypeptide_motif	301	312	.	.	.	Name=DIHYDROOROTASE_2;Alias=PS00483;Dbxref=InterPro:IPR002195;Ontology_term=GO:0016812;type=Conserved_site;representative=false
 sp|Q71YH9|PYRC_LISMF	SUPERFAMILY	polypeptide_domain	2	425	3.319e-25	.	.	Name=SSF51338;Dbxref=InterPro:IPR011059;Ontology_term=GO:0016810;type=Homologous_superfamily;representative=false
 ##sequence-region sp|P06400|RB_HUMAN 1 928
+sp|P06400|RB_HUMAN	IDRPred	polypeptide_region	1	42	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|P06400|RB_HUMAN	IDRPred	polypeptide_region	1	31	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|P06400|RB_HUMAN	IDRPred	polypeptide_region	29	39	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|P06400|RB_HUMAN	IDRPred	polypeptide_region	610	632	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|P06400|RB_HUMAN	IDRPred	polypeptide_region	619	632	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|P06400|RB_HUMAN	IDRPred	polypeptide_region	860	928	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|P06400|RB_HUMAN	IDRPred	polypeptide_region	915	928	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
 ##sequence-region sp|Q32AN6|GLPG_SHIDS 1 276
 ##sequence-region sp|Q9FMA3|PEX5_ARATH 1 728
+sp|Q9FMA3|PEX5_ARATH	IDRPred	polypeptide_region	1	58	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
 sp|Q9FMA3|PEX5_ARATH	Pfam	polypeptide_domain	659	690	0.0002177	.	.	Name=TPR_1;Alias=PF00515;Dbxref=InterPro:IPR019734;Ontology_term=GO:0005515;type=Repeat;representative=false
 sp|Q9FMA3|PEX5_ARATH	Pfam	polypeptide_domain	462	524	0.002914	.	.	Name=TPR_16;Alias=PF13432;type=Repeat;representative=false
 sp|Q9FMA3|PEX5_ARATH	Pfam	polypeptide_domain	576	623	5.717	.	.	Name=TPR_16;Alias=PF13432;type=Repeat;representative=false
@@ -1004,14 +1266,30 @@ sp|O26911|COFH_METTH	SFLD	polypeptide_region	5	366	1.198e-116	.	.	Name=menaquino
 ##sequence-region sp|B8ZP43|TRMFO_STRPJ 1 444
 sp|B8ZP43|TRMFO_STRPJ	PROSITE patterns	polypeptide_motif	346	369	.	.	.	Name=GIDA_2;Alias=PS01281;Dbxref=InterPro:IPR020595;type=Conserved_site;representative=false
 ##sequence-region sp|P05067|A4_HUMAN 1 770
+sp|P05067|A4_HUMAN	IDRPred	polypeptide_region	194	284	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|P05067|A4_HUMAN	IDRPred	polypeptide_region	194	207	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|P05067|A4_HUMAN	IDRPred	polypeptide_region	194	208	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|P05067|A4_HUMAN	IDRPred	polypeptide_region	222	284	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|P05067|A4_HUMAN	IDRPred	polypeptide_region	228	264	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|P05067|A4_HUMAN	IDRPred	polypeptide_region	268	281	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
 sp|P05067|A4_HUMAN	PROSITE patterns	polypeptide_motif	319	337	.	.	.	Name=BPTI_KUNITZ_1;Alias=PS00280;Dbxref=InterPro:IPR020901;type=Conserved_site;representative=false
 sp|P05067|A4_HUMAN	PROSITE patterns	polypeptide_motif	181	188	.	.	.	Name=APP_CUBD;Alias=PS00319;Dbxref=InterPro:IPR019744;type=Conserved_site;representative=false
 sp|P05067|A4_HUMAN	PROSITE patterns	polypeptide_motif	756	763	.	.	.	Name=APP_INTRA;Alias=PS00320;Dbxref=InterPro:IPR019745;type=Conserved_site;representative=false
 ##sequence-region sp|P05067|A4_HUMAN|Extended 1 780
+sp|P05067|A4_HUMAN|Extended	IDRPred	polypeptide_region	194	284	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|P05067|A4_HUMAN|Extended	IDRPred	polypeptide_region	194	207	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|P05067|A4_HUMAN|Extended	IDRPred	polypeptide_region	194	208	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|P05067|A4_HUMAN|Extended	IDRPred	polypeptide_region	222	284	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|P05067|A4_HUMAN|Extended	IDRPred	polypeptide_region	228	264	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|P05067|A4_HUMAN|Extended	IDRPred	polypeptide_region	268	281	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
 sp|P05067|A4_HUMAN|Extended	PROSITE patterns	polypeptide_motif	319	337	.	.	.	Name=BPTI_KUNITZ_1;Alias=PS00280;Dbxref=InterPro:IPR020901;type=Conserved_site;representative=false
 sp|P05067|A4_HUMAN|Extended	PROSITE patterns	polypeptide_motif	181	188	.	.	.	Name=APP_CUBD;Alias=PS00319;Dbxref=InterPro:IPR019744;type=Conserved_site;representative=false
 sp|P05067|A4_HUMAN|Extended	PROSITE patterns	polypeptide_motif	756	763	.	.	.	Name=APP_INTRA;Alias=PS00320;Dbxref=InterPro:IPR019745;type=Conserved_site;representative=false
 ##sequence-region sp|O67358|TIG_AQUAE 1 478
+sp|O67358|TIG_AQUAE	IDRPred	polypeptide_region	1	41	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|O67358|TIG_AQUAE	IDRPred	polypeptide_region	455	478	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|O67358|TIG_AQUAE	IDRPred	polypeptide_region	455	472	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
+sp|O67358|TIG_AQUAE	IDRPred	polypeptide_region	455	478	.	.	.	Name=disorder_prediction;Alias=idrpred;type=Region;representative=false
 ##FASTA
 >sp|Q63722|JAG1_RAT
 MRSPRTRGRPGRPLSLLLALLCALRAKVCGASGQFELEILSMQNVNGELQNGNCCGGARN

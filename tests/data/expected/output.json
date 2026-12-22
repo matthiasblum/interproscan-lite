@@ -468,6 +468,49 @@
         },
         {
           "signature": {
+            "accession": "idrpred",
+            "name": "disorder_prediction",
+            "description": "Consensus disorder prediction",
+            "type": "Region",
+            "signatureLibraryRelease": {
+              "library": "IDRPred",
+              "version": "2.0.2"
+            },
+            "entry": null
+          },
+          "model-ac": "idrpred",
+          "source": "IDRPred",
+          "locations": [
+            {
+              "start": 1182,
+              "end": 1219,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 1182,
+                  "end": 1219,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": null
+            },
+            {
+              "start": 1189,
+              "end": 1200,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 1189,
+                  "end": 1200,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": "Polar"
+            }
+          ]
+        },
+        {
+          "signature": {
             "accession": "PR02059",
             "name": "JAGGEDFAMILY",
             "description": "Jagged/Serrate protein family",
@@ -1882,7 +1925,207 @@
       ],
       "sequence": "MTHGEELGSDVHQDSIVLTYLEGLLMHQAAGGSGTAVDKKSAGHNEEDQNFNISGSAFPTCQSNGPVLNTHTYQGSGMLHLKKARLLQSSEDWNAAKRKRLSDSIMNLNVKKEALLAGMVDSVPKGKQDSTLLASLLQSFSSRLQTVALSQQIRQSLKEQGYALSHDSLKVEKDLRCYGVASSHLKTLLKKSKVKDQKPDTNLPDVTKNLIRDRFAESPHHVGQSGTKVMSEPLSCAARLQAVASMVEKRASPATSPKPSVACSQLALLLSSEAHLQQYSREHALKTQNANQAASERLAAMARLQENGQKDVGSYQLPKGMSSHLNGQARTSSSKLMASKSSATVFQNPMGIIPSSPKNAGYKNSLERNNIKQAANNSLLLHLLKSQTIPKPMNGHSHSERGSIFEESSTPTTIDEYSDNNPSFTDDSSGDESSYSNCVPIDLSCKHRTEKSESDQPVSLDNFTQSLLNTWDPKVPDVDIKEDQDTSKNSKLNSHQKVTLLQLLLGHKNEENVEKNTSPQGVHNDVSKFNTQNYARTSVIESPSTNRTTPVSTPPLLTSSKAGSPINLSQHSLVIKWNSPPYVCSTQSEKLTNTASNHSMDLTKSKDPPGEKPAQNEGAQNSATFSASKLLQNLAQCGMQSSMSVEEQRPSKQLLTGNTDKPIGMIDRLNSPLLSNKTNAVEENKAFSSQPTGPEPGLSGSEIENLLERRTVLQLLLGNPNKGKSEKKEKTPLRDESTQEHSERALSEQILMVKIKSEPCDDLQIPNTNVHLSHDAKSAPFLGMAPAVQRSAPALPVSEDFKSEPVSPQDFSFSKNGLLSRLLRQNQDSYLADDSDRSHRNNEMALLESKNLCMVPKKRKLYTEPLENPFKKMKNNIVDAANNHSAPEVLYGSLLNQEELKFSRNDLEFKYPAGHGSASESEHRSWARESKSFNVLKQLLLSENCVRDLSPHRSNSVADSKKKGHKNNVTNSKPEFSISSLNGLMYSSTQPSSCMDNRTFSYPGVVKTPVSPTFPEHLGCAGSRPESGLLNGCSMPSEKGPIKWVITDAEKNEYEKDSPRLTKTNPILYYMLQKGGNSVTSRETQDKDIWREASSAESVSQVTAKEELLPTAETKASFFNLRSPYNSHMGNNASRPHSANGEVYGLLGSVLTIKKESE",
       "md5": "0102132689FC3F3FAF541CAB2E6969B6",
-      "matches": []
+      "matches": [
+        {
+          "signature": {
+            "accession": "idrpred",
+            "name": "disorder_prediction",
+            "description": "Consensus disorder prediction",
+            "type": "Region",
+            "signatureLibraryRelease": {
+              "library": "IDRPred",
+              "version": "2.0.2"
+            },
+            "entry": null
+          },
+          "model-ac": "idrpred",
+          "source": "IDRPred",
+          "locations": [
+            {
+              "start": 33,
+              "end": 56,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 33,
+                  "end": 56,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": null
+            },
+            {
+              "start": 37,
+              "end": 47,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 37,
+                  "end": 47,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": "Polyampholyte"
+            },
+            {
+              "start": 393,
+              "end": 435,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 393,
+                  "end": 435,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": null
+            },
+            {
+              "start": 406,
+              "end": 435,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 406,
+                  "end": 435,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": "Polar"
+            },
+            {
+              "start": 540,
+              "end": 563,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 540,
+                  "end": 563,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": null
+            },
+            {
+              "start": 540,
+              "end": 563,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 540,
+                  "end": 563,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": "Polar"
+            },
+            {
+              "start": 548,
+              "end": 560,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 548,
+                  "end": 560,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": "Low complexity"
+            },
+            {
+              "start": 592,
+              "end": 622,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 592,
+                  "end": 622,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": null
+            },
+            {
+              "start": 601,
+              "end": 610,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 601,
+                  "end": 610,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": "Polyampholyte"
+            },
+            {
+              "start": 641,
+              "end": 663,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 641,
+                  "end": 663,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": null
+            },
+            {
+              "start": 641,
+              "end": 659,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 641,
+                  "end": 659,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": "Polar"
+            },
+            {
+              "start": 716,
+              "end": 745,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 716,
+                  "end": 745,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": null
+            },
+            {
+              "start": 723,
+              "end": 745,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 723,
+                  "end": 745,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": "Polyampholyte"
+            },
+            {
+              "start": 950,
+              "end": 974,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 950,
+                  "end": 974,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": null
+            }
+          ]
+        }
+      ]
     },
     {
       "xref": [
@@ -1894,6 +2137,62 @@
       "sequence": "MAQSTATSPDGGTTFEHLWSSLEPDSTYFDLPQSSRGNNEVVGGTDSSMDVFHLEGMTTSVMAQFNLLSSTMDQMSSRAASASPYTPEHAASVPTHSPYAQPSSTFDTMSPAPVIPSNTDYPGPHHFEVTFQQSSTAKSATWTYSPLLKKLYCQIAKTCPIQIKVSTPPPPGTAIRAMPVYKKAEHVTDVVKRCPNHELGRDFNEGQSAPASHLIRVEGNNLSQYVDDPVTGRQSVVVPYEPPQVGTEFTTILYNFMCNSSCVGGMNRRPILIIITLEMRDGQVLGRRSFEGRICACPGRDRKADEDHYREQQALNESSAKNGAASKRAFKQSPPAVPALGAGVKKRRHGDEDTYYLQVRGRENFEILMKLKESLELMELVPQPLVDSYRQQQQLLQRPSHLQPPSYGPVLSPMNKVHGGMNKLPSVNQLVGQPPPHSSAATPNLGPVGPGMLNNHGHAVPANGEMSSSHSAQSMVSGSHCTPPPPYHADPSLVSFLTGLGCPNCIEYFTSQGLQSIYHLQNLTIEDLGALKIPEQYRMTIWRGLQDLKQGHDYSTAQQLLRSSNAATISIGGSGELQRQRVMEAVHFRVRHTITIPNRGGPGGGPDEWADFGFDLPDCKARKQPIKEEFTEAEIH",
       "md5": "DD2023415F9444DE876AEDA6AF37E478",
       "matches": [
+        {
+          "signature": {
+            "accession": "idrpred",
+            "name": "disorder_prediction",
+            "description": "Consensus disorder prediction",
+            "type": "Region",
+            "signatureLibraryRelease": {
+              "library": "IDRPred",
+              "version": "2.0.2"
+            },
+            "entry": null
+          },
+          "model-ac": "idrpred",
+          "source": "IDRPred",
+          "locations": [
+            {
+              "start": 78,
+              "end": 104,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 78,
+                  "end": 104,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": null
+            },
+            {
+              "start": 94,
+              "end": 104,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 94,
+                  "end": 104,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": "Polar"
+            },
+            {
+              "start": 314,
+              "end": 345,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 314,
+                  "end": 345,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": null
+            }
+          ]
+        },
         {
           "signature": {
             "accession": "PTHR11447",
@@ -2476,6 +2775,49 @@
       "matches": [
         {
           "signature": {
+            "accession": "idrpred",
+            "name": "disorder_prediction",
+            "description": "Consensus disorder prediction",
+            "type": "Region",
+            "signatureLibraryRelease": {
+              "library": "IDRPred",
+              "version": "2.0.2"
+            },
+            "entry": null
+          },
+          "model-ac": "idrpred",
+          "source": "IDRPred",
+          "locations": [
+            {
+              "start": 52,
+              "end": 117,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 52,
+                  "end": 117,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": null
+            },
+            {
+              "start": 61,
+              "end": 70,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 61,
+                  "end": 70,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": "Polar"
+            }
+          ]
+        },
+        {
+          "signature": {
             "accession": "PS01159",
             "name": "WW_DOMAIN_1",
             "description": "WW/rsp5/WWP domain signature",
@@ -2627,6 +2969,36 @@
                   "dc-status": "CONTINUOUS"
                 }
               ]
+            }
+          ]
+        },
+        {
+          "signature": {
+            "accession": "idrpred",
+            "name": "disorder_prediction",
+            "description": "Consensus disorder prediction",
+            "type": "Region",
+            "signatureLibraryRelease": {
+              "library": "IDRPred",
+              "version": "2.0.2"
+            },
+            "entry": null
+          },
+          "model-ac": "idrpred",
+          "source": "IDRPred",
+          "locations": [
+            {
+              "start": 1,
+              "end": 28,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 1,
+                  "end": 28,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": null
             }
           ]
         },
@@ -3238,7 +3610,64 @@
       ],
       "sequence": "MTPSTPPRSRGTRYLAQPSGNTSSSALMQGQKTPQKPSQNLVPVTPSTTKSFKNAPLLAPPNSNMGMTSPFNGLTSPQRSPFPKSSVKRTLFQFESHDNGTVREEQEPLGRVNRILFPTQQNVDIDAAEEEEEGEVLLPPSRPTSARQLHLSLERDEFDQTHRKKIIKDVPGTPSDKVITFELAKNWNNNSPKNDARSQESEDEEDIIINPVRVGKNPFASDELVTQEIRNERKRAMLRENPDIEDVITYVNKKGEVVEKRRLTDEEKRRFKPKALFQSRDQEH",
       "md5": "185708C92172B2513560D86711D7CCAA",
-      "matches": []
+      "matches": [
+        {
+          "signature": {
+            "accession": "idrpred",
+            "name": "disorder_prediction",
+            "description": "Consensus disorder prediction",
+            "type": "Region",
+            "signatureLibraryRelease": {
+              "library": "IDRPred",
+              "version": "2.0.2"
+            },
+            "entry": null
+          },
+          "model-ac": "idrpred",
+          "source": "IDRPred",
+          "locations": [
+            {
+              "start": 1,
+              "end": 89,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 1,
+                  "end": 89,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": null
+            },
+            {
+              "start": 18,
+              "end": 52,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 18,
+                  "end": 52,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": "Polar"
+            },
+            {
+              "start": 61,
+              "end": 79,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 61,
+                  "end": 79,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": "Polar"
+            }
+          ]
+        }
+      ]
     },
     {
       "xref": [
@@ -3250,6 +3679,36 @@
       "sequence": "MAMRELVEAECGGANPLMKLAGHFTQDKALRQEGLRPGPWPPGAPASEAASKPLGVASEDELVAEFLQDQNAPLVSRAPQTFKMDDLLAEMQQIEQSNFRQAPQRAPGVADLALSENWAQEFLAAGDAVDVTQDYNETDWSQEFISEVTDPLSVSPARWAEEYLEQSEEKLWLGEPEGTATDRWYDEYHPEEDLQHTASDFVAKVDDPKLANSEFLKFVRQIGEGQVSLESGAGSGRAQAEQWAAEFIQQQGTSDAWVDQFTRPVNTSALDMEFERAKSAIESDVDFWDKLQAELEEMAKRDAEAHPWLSDYDDLTSATYDKGYQFEEENPLRDHPQPFEEGLRRLQEGDLPNAVLLFEAAVQQDPKHMEAWQYLGTTQAENEQELLAISALRRCLELKPDNQTALMALAVSFTNESLQRQACETLRDWLRYTPAYAHLVTPAEEGAGGAGLGPSKRILGSLLSDSLFLEVKELFLAAVRLDPTSIDPDVQCGLGVLFNLSGEYDKAVDCFTAALSVRPNDYLLWNKLGATLANGNQSEEAVAAYRRALELQPGYIRSRYNLGISCINLGAHREAVEHFLEALNMQRKSRGPRGEGGAMSENIWSTLRLALSMLGQSDAYGAADARDLSTLLTMFGLPQ",
       "md5": "A0ED3D44336B943126CC1E29C2BE57D6",
       "matches": [
+        {
+          "signature": {
+            "accession": "idrpred",
+            "name": "disorder_prediction",
+            "description": "Consensus disorder prediction",
+            "type": "Region",
+            "signatureLibraryRelease": {
+              "library": "IDRPred",
+              "version": "2.0.2"
+            },
+            "entry": null
+          },
+          "model-ac": "idrpred",
+          "source": "IDRPred",
+          "locations": [
+            {
+              "start": 33,
+              "end": 53,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 33,
+                  "end": 53,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": null
+            }
+          ]
+        },
         {
           "signature": {
             "accession": "PF13432",
@@ -3745,6 +4204,75 @@
         },
         {
           "signature": {
+            "accession": "idrpred",
+            "name": "disorder_prediction",
+            "description": "Consensus disorder prediction",
+            "type": "Region",
+            "signatureLibraryRelease": {
+              "library": "IDRPred",
+              "version": "2.0.2"
+            },
+            "entry": null
+          },
+          "model-ac": "idrpred",
+          "source": "IDRPred",
+          "locations": [
+            {
+              "start": 660,
+              "end": 681,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 660,
+                  "end": 681,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": null
+            },
+            {
+              "start": 722,
+              "end": 758,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 722,
+                  "end": 758,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": null
+            },
+            {
+              "start": 723,
+              "end": 755,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 723,
+                  "end": 755,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": "Low complexity"
+            },
+            {
+              "start": 732,
+              "end": 758,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 732,
+                  "end": 758,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": "Polar"
+            }
+          ]
+        },
+        {
+          "signature": {
             "accession": "PS01353",
             "name": "HEMATOPO_REC_L_F2",
             "description": "Long hematopoietin receptor, gp130 family signature",
@@ -3857,6 +4385,36 @@
                   "dc-status": "CONTINUOUS"
                 }
               ]
+            }
+          ]
+        },
+        {
+          "signature": {
+            "accession": "idrpred",
+            "name": "disorder_prediction",
+            "description": "Consensus disorder prediction",
+            "type": "Region",
+            "signatureLibraryRelease": {
+              "library": "IDRPred",
+              "version": "2.0.2"
+            },
+            "entry": null
+          },
+          "model-ac": "idrpred",
+          "source": "IDRPred",
+          "locations": [
+            {
+              "start": 562,
+              "end": 584,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 562,
+                  "end": 584,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": null
             }
           ]
         },
@@ -4071,6 +4629,75 @@
                   ]
                 }
               ]
+            }
+          ]
+        },
+        {
+          "signature": {
+            "accession": "idrpred",
+            "name": "disorder_prediction",
+            "description": "Consensus disorder prediction",
+            "type": "Region",
+            "signatureLibraryRelease": {
+              "library": "IDRPred",
+              "version": "2.0.2"
+            },
+            "entry": null
+          },
+          "model-ac": "idrpred",
+          "source": "IDRPred",
+          "locations": [
+            {
+              "start": 83,
+              "end": 125,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 83,
+                  "end": 125,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": null
+            },
+            {
+              "start": 90,
+              "end": 104,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 90,
+                  "end": 104,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": "Polar"
+            },
+            {
+              "start": 106,
+              "end": 125,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 106,
+                  "end": 125,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": "Low complexity"
+            },
+            {
+              "start": 112,
+              "end": 122,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 112,
+                  "end": 122,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": "Positive Polyelectrolyte"
             }
           ]
         },
@@ -4393,6 +5020,62 @@
                   "dc-status": "CONTINUOUS"
                 }
               ]
+            }
+          ]
+        },
+        {
+          "signature": {
+            "accession": "idrpred",
+            "name": "disorder_prediction",
+            "description": "Consensus disorder prediction",
+            "type": "Region",
+            "signatureLibraryRelease": {
+              "library": "IDRPred",
+              "version": "2.0.2"
+            },
+            "entry": null
+          },
+          "model-ac": "idrpred",
+          "source": "IDRPred",
+          "locations": [
+            {
+              "start": 1,
+              "end": 22,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 1,
+                  "end": 22,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": null
+            },
+            {
+              "start": 835,
+              "end": 867,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 835,
+                  "end": 867,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": null
+            },
+            {
+              "start": 845,
+              "end": 859,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 845,
+                  "end": 859,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": "Polyampholyte"
             }
           ]
         },
@@ -5236,6 +5919,49 @@
                 }
               ],
               "sites": []
+            }
+          ]
+        },
+        {
+          "signature": {
+            "accession": "idrpred",
+            "name": "disorder_prediction",
+            "description": "Consensus disorder prediction",
+            "type": "Region",
+            "signatureLibraryRelease": {
+              "library": "IDRPred",
+              "version": "2.0.2"
+            },
+            "entry": null
+          },
+          "model-ac": "idrpred",
+          "source": "IDRPred",
+          "locations": [
+            {
+              "start": 1181,
+              "end": 1218,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 1181,
+                  "end": 1218,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": null
+            },
+            {
+              "start": 1188,
+              "end": 1199,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 1188,
+                  "end": 1199,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": "Polar"
             }
           ]
         },
@@ -6431,6 +7157,166 @@
       "matches": [
         {
           "signature": {
+            "accession": "idrpred",
+            "name": "disorder_prediction",
+            "description": "Consensus disorder prediction",
+            "type": "Region",
+            "signatureLibraryRelease": {
+              "library": "IDRPred",
+              "version": "2.0.2"
+            },
+            "entry": null
+          },
+          "model-ac": "idrpred",
+          "source": "IDRPred",
+          "locations": [
+            {
+              "start": 149,
+              "end": 186,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 149,
+                  "end": 186,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": null
+            },
+            {
+              "start": 157,
+              "end": 174,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 157,
+                  "end": 174,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": "Low complexity"
+            },
+            {
+              "start": 264,
+              "end": 283,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 264,
+                  "end": 283,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": null
+            },
+            {
+              "start": 293,
+              "end": 575,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 293,
+                  "end": 575,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": null
+            },
+            {
+              "start": 293,
+              "end": 316,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 293,
+                  "end": 316,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": "Low complexity"
+            },
+            {
+              "start": 333,
+              "end": 346,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 333,
+                  "end": 346,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": "Low complexity"
+            },
+            {
+              "start": 363,
+              "end": 379,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 363,
+                  "end": 379,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": "Low complexity"
+            },
+            {
+              "start": 453,
+              "end": 467,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 453,
+                  "end": 467,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": "Proline-rich"
+            },
+            {
+              "start": 454,
+              "end": 466,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 454,
+                  "end": 466,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": "Low complexity"
+            },
+            {
+              "start": 536,
+              "end": 566,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 536,
+                  "end": 566,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": "Low complexity"
+            },
+            {
+              "start": 556,
+              "end": 569,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 556,
+                  "end": 569,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": "Proline-rich"
+            }
+          ]
+        },
+        {
+          "signature": {
             "accession": "SM00726",
             "name": "UIM",
             "description": "Ubiquitin-interacting motif.",
@@ -6521,6 +7407,62 @@
       "sequence": "MVPGARGGGALARAAGRGLLALLLAVSAPLRLQAEELGDGCGHLVTYQDSGTMTSKNYPGTYPNHTVCEKTITVPKGKRLILRLGDLDIESQTCASDYLLFTSSSDQYGPYCGSMTVPKELLLNTSEVTVRFESGSHISGRGFLLTYASSDHPDLITCLERASHYLKTEYSKFCPAGCRDVAGDISGNMVDGYRDTSLLCKAAIHAGIIADELGGQISVLQRKGISRYEGILANGVLSRDGSLSDKRFLFTSNGCSRSLSFEPDGQIRASSSWQSVNESGDQVHWSPGQARLQDQGPSWASGDSSNNHKPREWLEIDLGEKKKITGIRTTGSTQSNFNFYVKSFVMNFKNNNSKWKTYKGIVNNEEKVFQGNSNFRDPVQNNFIPPIVARYVRVVPQTWHQRIALKVELIGCQITQGNDSLVWRKTSQSTSVSTKKEDETITRPIPSEETSTGINITTVAIPLVLLVVLVFAGMGIFAAFRKKKKKGSPYGSAEAQKTDCWKQIKYPFARHQSAEFTISYDNEKEMTQKLDLITSDMADYQQPLMIGTGTVTRKGSTFRPMDTDAEEAGVSTDAGGHYDCPQRAGRHEYALPLAPPEPEYATPIVERHVLRAHTFSAQSGYRVPGPQPGHKHSLSSGGFSPVAGVGAQDGDYQRPHSAQPADRGYDRPKAVSALATESGHPDSQKPPTHPGTSDSYSAPRDCLTPLNQTAMTALL",
       "md5": "C829A904D79573F38AE42A12AB84D19A",
       "matches": [
+        {
+          "signature": {
+            "accession": "idrpred",
+            "name": "disorder_prediction",
+            "description": "Consensus disorder prediction",
+            "type": "Region",
+            "signatureLibraryRelease": {
+              "library": "IDRPred",
+              "version": "2.0.2"
+            },
+            "entry": null
+          },
+          "model-ac": "idrpred",
+          "source": "IDRPred",
+          "locations": [
+            {
+              "start": 278,
+              "end": 312,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 278,
+                  "end": 312,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": null
+            },
+            {
+              "start": 295,
+              "end": 307,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 295,
+                  "end": 307,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": "Polar"
+            },
+            {
+              "start": 619,
+              "end": 702,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 619,
+                  "end": 702,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": null
+            }
+          ]
+        },
         {
           "signature": {
             "accession": "PS01285",
@@ -7248,6 +8190,140 @@
       "matches": [
         {
           "signature": {
+            "accession": "idrpred",
+            "name": "disorder_prediction",
+            "description": "Consensus disorder prediction",
+            "type": "Region",
+            "signatureLibraryRelease": {
+              "library": "IDRPred",
+              "version": "2.0.2"
+            },
+            "entry": null
+          },
+          "model-ac": "idrpred",
+          "source": "IDRPred",
+          "locations": [
+            {
+              "start": 331,
+              "end": 356,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 331,
+                  "end": 356,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": null
+            },
+            {
+              "start": 388,
+              "end": 413,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 388,
+                  "end": 413,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": null
+            },
+            {
+              "start": 479,
+              "end": 524,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 479,
+                  "end": 524,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": null
+            },
+            {
+              "start": 495,
+              "end": 511,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 495,
+                  "end": 511,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": "Low complexity"
+            },
+            {
+              "start": 499,
+              "end": 524,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 499,
+                  "end": 524,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": "Polar"
+            },
+            {
+              "start": 542,
+              "end": 625,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 542,
+                  "end": 625,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": null
+            },
+            {
+              "start": 543,
+              "end": 558,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 543,
+                  "end": 558,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": "Low complexity"
+            },
+            {
+              "start": 561,
+              "end": 571,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 561,
+                  "end": 571,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": "Polyampholyte"
+            },
+            {
+              "start": 603,
+              "end": 625,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 603,
+                  "end": 625,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": "Polar"
+            }
+          ]
+        },
+        {
+          "signature": {
             "accession": "PS00652",
             "name": "TNFR_NGFR_1",
             "description": "TNFR/NGFR family cysteine-rich region signature",
@@ -7555,7 +8631,38 @@
       ],
       "sequence": "MITEGAQAPRLLLPPLLLLLTLPATGSDPVLCFTQYEESSGKCKGLLGGGVSVEDCCLNTAFAYQKRSGGLCQPCRSPRWSLWSTWAPCSVTCSEGSQLRYRRCVGWNGQCSGKVAPGTLEWQLQACEDQQCCPEMGGWSGWGPWEPCSVTCSKGTRTRRRACNHPAPKCGGHCPGQAQESEACDTQQVCPTHGAWATWGPWTPCSASCHGGPHEPKETRSRKCSAPEPSQKPPGKPCPGLAYEQRRCTGLPPCPVAGGWGPWGPVSPCPVTCGLGQTMEQRTCNHPVPQHGGPFCAGDATRTHICNTAVPCPVDGEWDSWGEWSPCIRRNMKSISCQEIPGQQSRGRTCRGRKFDGHRCAGQQQDIRHCYSIQHCPLKGSWSEWSTWGLCMPPCGPNPTRARQRLCTPLLPKYPPTVSMVEGQGEKNVTFWGRPLPRCEELQGQKLVVEEKRPCLHVPACKDPEEEEL",
       "md5": "B4732C84566A025E076BFD87B5F746D0",
-      "matches": []
+      "matches": [
+        {
+          "signature": {
+            "accession": "idrpred",
+            "name": "disorder_prediction",
+            "description": "Consensus disorder prediction",
+            "type": "Region",
+            "signatureLibraryRelease": {
+              "library": "IDRPred",
+              "version": "2.0.2"
+            },
+            "entry": null
+          },
+          "model-ac": "idrpred",
+          "source": "IDRPred",
+          "locations": [
+            {
+              "start": 219,
+              "end": 238,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 219,
+                  "end": 238,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": null
+            }
+          ]
+        }
+      ]
     },
     {
       "xref": [
@@ -7662,6 +8769,36 @@
                   "dc-status": "CONTINUOUS"
                 }
               ]
+            }
+          ]
+        },
+        {
+          "signature": {
+            "accession": "idrpred",
+            "name": "disorder_prediction",
+            "description": "Consensus disorder prediction",
+            "type": "Region",
+            "signatureLibraryRelease": {
+              "library": "IDRPred",
+              "version": "2.0.2"
+            },
+            "entry": null
+          },
+          "model-ac": "idrpred",
+          "source": "IDRPred",
+          "locations": [
+            {
+              "start": 1,
+              "end": 21,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 1,
+                  "end": 21,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": null
             }
           ]
         },
@@ -8816,6 +9953,127 @@
                   "dc-status": "CONTINUOUS"
                 }
               ]
+            }
+          ]
+        },
+        {
+          "signature": {
+            "accession": "idrpred",
+            "name": "disorder_prediction",
+            "description": "Consensus disorder prediction",
+            "type": "Region",
+            "signatureLibraryRelease": {
+              "library": "IDRPred",
+              "version": "2.0.2"
+            },
+            "entry": null
+          },
+          "model-ac": "idrpred",
+          "source": "IDRPred",
+          "locations": [
+            {
+              "start": 892,
+              "end": 963,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 892,
+                  "end": 963,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": null
+            },
+            {
+              "start": 892,
+              "end": 920,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 892,
+                  "end": 920,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": "Low complexity"
+            },
+            {
+              "start": 900,
+              "end": 918,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 900,
+                  "end": 918,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": "Polar"
+            },
+            {
+              "start": 930,
+              "end": 960,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 930,
+                  "end": 960,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": "Low complexity"
+            },
+            {
+              "start": 932,
+              "end": 961,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 932,
+                  "end": 961,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": "Polar"
+            },
+            {
+              "start": 986,
+              "end": 1006,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 986,
+                  "end": 1006,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": null
+            },
+            {
+              "start": 993,
+              "end": 1006,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 993,
+                  "end": 1006,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": "Polar"
+            },
+            {
+              "start": 1030,
+              "end": 1055,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 1030,
+                  "end": 1055,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": null
             }
           ]
         },
@@ -14148,6 +15406,88 @@
         },
         {
           "signature": {
+            "accession": "idrpred",
+            "name": "disorder_prediction",
+            "description": "Consensus disorder prediction",
+            "type": "Region",
+            "signatureLibraryRelease": {
+              "library": "IDRPred",
+              "version": "2.0.2"
+            },
+            "entry": null
+          },
+          "model-ac": "idrpred",
+          "source": "IDRPred",
+          "locations": [
+            {
+              "start": 1345,
+              "end": 1369,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 1345,
+                  "end": 1369,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": null
+            },
+            {
+              "start": 1516,
+              "end": 1535,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 1516,
+                  "end": 1535,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": null
+            },
+            {
+              "start": 1525,
+              "end": 1535,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 1525,
+                  "end": 1535,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": "Low complexity"
+            },
+            {
+              "start": 1879,
+              "end": 1907,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 1879,
+                  "end": 1907,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": null
+            },
+            {
+              "start": 1889,
+              "end": 1906,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 1889,
+                  "end": 1906,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": "Low complexity"
+            }
+          ]
+        },
+        {
+          "signature": {
             "accession": "PF12796",
             "name": "Ank_2",
             "description": "Ankyrin repeats (3 copies)",
@@ -16091,7 +17431,90 @@
       ],
       "sequence": "MDSNTAPLGPSCPQPPPAPQPQARSRLNATASLEQERSERPRAPGPQAGPGPGVRDAAAPAEPQAQHTRSRERADGTGPTKGDMEIPFEEVLERAKAGDPKAQTEVGKHYLQLAGDTDEELNSCTAVDWLVLAAKQGRREAVKLLRRCLADRRGITSENEREVRQLSSETDLERAVRKAALVMYWKLNPKKKKQVAVAELLENVGQVNEHDGGAQPGPVPKSLQKQRRMLERLVSSESKNYIALDDFVEITKKYAKGVIPSSLFLQDDEDDDELAGKSPEDLPLRLKVVKYPLHAIMEIKEYLIDMASRAGMHWLSTIIPTHHINALIFFFIVSNLTIDFFAFFIPLVIFYLSFISMVICTLKVFQDSKAWENFRTLTDLLLRFEPNLDVEQAEVNFGWNHLEPYAHFLLSVFFVIFSFPIASKDCIPCSELAVITGFFTVTSYLSLSTHAEPYTRRALATEVTAGLLSLLPSMPLNWPYLKVLGQTFITVPVGHLVVLNVSVPCLLYVYLLYLFFRMAQLRNFKGTYCYLVPYLVCFMWCELSVVILLESTGLGLLRASIGYFLFLFALPILVAGLALVGVLQFARWFTSLELTKIAVTVAVCSVPLLLRWWTKASFSVVGMVKSLTRSSMVKLILVWLTAIVLFCWFYVYRSEGMKVYNSTLTWQQYGALCGPRAWKETNMARTQILCSHLEGHRVTWTGRFKYVRVTDIDNSAESAINMLPFFIGDWMRCLYGEAYPACSPGNTSTAEEELCRLKLLAKHPCHIKKFDRYKFEITVGMPFSSGADGSRSREEDDVTKDIVLRASSEFKSVLLSLRQGSLIEFSTILEGRLGSKWPVFELKAISCLNCMAQLSPTRRHVKIEHDWRSTVHGAVKFAFDFFFFPFLSAA",
       "md5": "ACFBDD2E67F66823037FCB0D7A4821D8",
-      "matches": []
+      "matches": [
+        {
+          "signature": {
+            "accession": "idrpred",
+            "name": "disorder_prediction",
+            "description": "Consensus disorder prediction",
+            "type": "Region",
+            "signatureLibraryRelease": {
+              "library": "IDRPred",
+              "version": "2.0.2"
+            },
+            "entry": null
+          },
+          "model-ac": "idrpred",
+          "source": "IDRPred",
+          "locations": [
+            {
+              "start": 1,
+              "end": 86,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 1,
+                  "end": 86,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": null
+            },
+            {
+              "start": 1,
+              "end": 23,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 1,
+                  "end": 23,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": "Low complexity"
+            },
+            {
+              "start": 10,
+              "end": 20,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 10,
+                  "end": 20,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": "Proline-rich"
+            },
+            {
+              "start": 22,
+              "end": 33,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 22,
+                  "end": 33,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": "Polar"
+            },
+            {
+              "start": 40,
+              "end": 53,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 40,
+                  "end": 53,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": "Low complexity"
+            }
+          ]
+        }
+      ]
     },
     {
       "xref": [
@@ -16103,6 +17526,88 @@
       "sequence": "MELTELLLVVMLLLTARLTLSSPAPPACDLRVLSKLLRDSHVLHSRLSQCPEVHPLPTPVLLPAVDFSLGEWKTQMEETKAQDILGAVTLLLEGVMAARGQLGPTCLSSLLGQLSGQVRLLLGALQSLLGTQLPPQGRTTAHKDPNAIFLSFQHLLRGKVRFLMLVGGSTLCVRRAPPTTAVPSRTSLVLTLNELPNRTSGLLETNFTASARTTGSGLLKWQQGFRAKIPGLLNQTSRSLDQIPGYLNRIHELLNGTRGLFPGPSRRTLGAPDISSGTSDTGSLPPNLQPGYSPSPTHPPTGQYTLFPLPPTLPTPVVQLHPLLPDPSAPTPTPTSPLLNTSYTHSQNLSQEG",
       "md5": "095BD0B9A87F787DFD7088079EB1D3F5",
       "matches": [
+        {
+          "signature": {
+            "accession": "idrpred",
+            "name": "disorder_prediction",
+            "description": "Consensus disorder prediction",
+            "type": "Region",
+            "signatureLibraryRelease": {
+              "library": "IDRPred",
+              "version": "2.0.2"
+            },
+            "entry": null
+          },
+          "model-ac": "idrpred",
+          "source": "IDRPred",
+          "locations": [
+            {
+              "start": 257,
+              "end": 353,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 257,
+                  "end": 353,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": null
+            },
+            {
+              "start": 275,
+              "end": 304,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 275,
+                  "end": 304,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": "Polar"
+            },
+            {
+              "start": 305,
+              "end": 342,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 305,
+                  "end": 342,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": "Low complexity"
+            },
+            {
+              "start": 324,
+              "end": 335,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 324,
+                  "end": 335,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": "Proline-rich"
+            },
+            {
+              "start": 336,
+              "end": 353,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 336,
+                  "end": 353,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": "Polar"
+            }
+          ]
+        },
         {
           "signature": {
             "accession": "PS00817",
@@ -16166,7 +17671,259 @@
       ],
       "sequence": "MSSQSHPDGLSGRDQPVELLNPARVNHMPSTVDVATALPLQVAPSAVPMDLRLDHQFSLPVAEPALREQQLQQELLALKQKQQIQRQILIAEFQRQHEQLSRQHEAQLHEHIKQQQEMLAMKHQQELLEHQRKLERHRQEQELEKQHREQKLQQLKNKEKGKESAVASTEVKMKLQEFVLNKKKALAHRNLNHCISSDPRYWYGKTQHSSLDQSSPPQSGVSTSYNHPVLGMYDAKDDFPLRKTASEPNLKLRSRLKQKVAERRSSPLLRRKDGPVVTALKKRPLDVTDSACSSAPGSGPSSPNNSSGSVSAENGIAPAVPSIPAETSLAHRLVAREGSAAPLPLYTSPSLPNITLGLPATGPSAGTAGQQDAERLTLPALQQRLSLFPGTHLTPYLSTSPLERDGGAAHSPLLQHMVLLEQPPAQAPLVTGLGALPLHAQSLVGADRVSPSIHKLRQHRPLGRTQSAPLPQNAQALQHLVIQQQHQQFLEKHKQQFQQQQLQMNKIIPKPSEPARQPESHPEETEEELREHQALLDEPYLDRLPGQKEAHAQAGVQVKQEPIESDEEEAEPPREVEPGQRQPSEQELLFRQQALLLEQQRIHQLRNYQASMEAAGIPVSFGGHRPLSRAQSSPASATFPVSVQEPPTKPRFTTGLVYDTLMLKHQCTCGSSSSHPEHAGRIQSIWSRLQETGLRGKCECIRGRKATLEELQTVHSEAHTLLYGTNPLNRQKLDSKKLLGSLASVFVRLPCGGVGVDSDTIWNEVHSAGAARLAVGCVVELVFKVATGELKNGFAVVRPPGHHAEESTPMGFCYFNSVAVAAKLLQQRLSVSKILIVDWDVHHGNGTQQAFYSDPSVLYMSLHRYDDGNFFPGSGAPDEVGTGPGVGFNVNMAFTGGLDPPMGDAEYLAAFRTVVMPIASEFAPDVVLVSSGFDAVEGHPTPLGGYNLSARCFGYLTKQLMGLAGGRIVLALEGGHDLTAICDASEACVSALLGNELDPLPEKVLQQRPNANAVRSMEKVMEIHSKYWRCLQRTTSTAGRSLIEAQTCENEEAETVTAMASLSVGVKPAEKRPDEEPMEEEPPL",
       "md5": "E11EF025EFA68736C0B4007057240A65",
-      "matches": []
+      "matches": [
+        {
+          "signature": {
+            "accession": "idrpred",
+            "name": "disorder_prediction",
+            "description": "Consensus disorder prediction",
+            "type": "Region",
+            "signatureLibraryRelease": {
+              "library": "IDRPred",
+              "version": "2.0.2"
+            },
+            "entry": null
+          },
+          "model-ac": "idrpred",
+          "source": "IDRPred",
+          "locations": [
+            {
+              "start": 133,
+              "end": 166,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 133,
+                  "end": 166,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": null
+            },
+            {
+              "start": 133,
+              "end": 163,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 133,
+                  "end": 163,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": "Polyampholyte"
+            },
+            {
+              "start": 149,
+              "end": 163,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 149,
+                  "end": 163,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": "Low complexity"
+            },
+            {
+              "start": 206,
+              "end": 226,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 206,
+                  "end": 226,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": null
+            },
+            {
+              "start": 206,
+              "end": 226,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 206,
+                  "end": 226,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": "Polar"
+            },
+            {
+              "start": 240,
+              "end": 315,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 240,
+                  "end": 315,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": null
+            },
+            {
+              "start": 259,
+              "end": 274,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 259,
+                  "end": 274,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": "Polyampholyte"
+            },
+            {
+              "start": 290,
+              "end": 312,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 290,
+                  "end": 312,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": "Low complexity"
+            },
+            {
+              "start": 290,
+              "end": 312,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 290,
+                  "end": 312,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": "Polar"
+            },
+            {
+              "start": 509,
+              "end": 531,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 509,
+                  "end": 531,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": null
+            },
+            {
+              "start": 516,
+              "end": 531,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 516,
+                  "end": 531,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": "Polyampholyte"
+            },
+            {
+              "start": 519,
+              "end": 531,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 519,
+                  "end": 531,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": "Low complexity"
+            },
+            {
+              "start": 548,
+              "end": 585,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 548,
+                  "end": 585,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": null
+            },
+            {
+              "start": 561,
+              "end": 578,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 561,
+                  "end": 578,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": "Low complexity"
+            },
+            {
+              "start": 626,
+              "end": 646,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 626,
+                  "end": 646,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": null
+            },
+            {
+              "start": 629,
+              "end": 641,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 629,
+                  "end": 641,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": "Polar"
+            },
+            {
+              "start": 1061,
+              "end": 1084,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 1061,
+                  "end": 1084,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": null
+            },
+            {
+              "start": 1070,
+              "end": 1084,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 1070,
+                  "end": 1084,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": "Low complexity"
+            }
+          ]
+        }
+      ]
     },
     {
       "xref": [
@@ -16178,6 +17935,49 @@
       "sequence": "MRVKEKYQHLWRWGWRWGTMLLGMLMICSATEKLWVTVYYGVPVWKEATTTLFCASDAKAYDTEVHNVWATHACVPTDPNPQEVVLVNVTENFNMWKNDMVEQMHEDIISLWDQSLKPCVKLTPLCVSLKCTDLKNDTNTNSSSGRMIMEKGEIKNCSFNISTSIRGKVQKEYAFFYKLDIIPIDNDTTSYTLTSCNTSVITQACPKVSFEPIPIHYCAPAGFAILKCNNKTFNGTGPCTNVSTVQCTHGIRPVVSTQLLLNGSLAEEEVVIRSANFTDNAKTIIVQLNQSVEINCTRPNNNTRKSIRIQRGPGRAFVTIGKIGNMRQAHCNISRAKWNNTLKQIDSKLREQFGNNKTIIFKQSSGGDPEIVTHSFNCGGEFFYCNSTQLFNSTWFNSTWSTKGSNNTEGSDTITLPCRIKQIINMWQEVGKAMYAPPISGQIRCSSNITGLLLTRDGGNSNNESEIFRPGGGDMRDNWRSELYKYKVVKIEPLGVAPTKAKRRVVQREKRAVGIGALFLGFLGAAGSTMGAASMTLTVQARQLLSGIVQQQNNLLRAIEAQQHLLQLTVWGIKQLQARILAVERYLKDQQLLGIWGCSGKLICTTAVPWNASWSNKSLEQIWNNMTWMEWDREINNYTSLIHSLIEESQNQQEKNEQELLELDKWASLWNWFNITNWLWYIKLFIMIVGGLVGLRIVFAVLSVVNRVRQGYSPLSFQTHLPIPRGPDRPEGIEEEGGERDRDRSIRLVNGSLALIWDDLRSLCLFSYHRLRDLLLIVTRIVELLGRRGWEALKYWWNLLQYWSQELKNSAVSLLNATAIAVAEGTDRVIEVVQGAYRAIRHIPRRIRQGLERILL",
       "md5": "AD6ADF8B04AF1A4FA637C778C1440187",
       "matches": [
+        {
+          "signature": {
+            "accession": "idrpred",
+            "name": "disorder_prediction",
+            "description": "Consensus disorder prediction",
+            "type": "Region",
+            "signatureLibraryRelease": {
+              "library": "IDRPred",
+              "version": "2.0.2"
+            },
+            "entry": null
+          },
+          "model-ac": "idrpred",
+          "source": "IDRPred",
+          "locations": [
+            {
+              "start": 721,
+              "end": 740,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 721,
+                  "end": 740,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": null
+            },
+            {
+              "start": 724,
+              "end": 740,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 724,
+                  "end": 740,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": "Low complexity"
+            }
+          ]
+        },
         {
           "signature": {
             "accession": "SSF56502",
@@ -16577,6 +18377,218 @@
       "sequence": "MAIKNTLTGSGLLVLLTLACGTTVQSSPPTPAPRMYPNMNERPLSAESRLTPGTYRSELHIDLKSPQKTASQSSLAPTGDNNSKVESIIAGSDTTPRSAEGTSESPPVPQLGTPPRPAPRRSKGEGERQPPTAAPRTSRSVDTGSGSDASTEQQAGGQKVVTPIPASKGIYPSLDELRRSQESNVDAGSGTSTNEGGGTSEGPQVPQSGIPPRTGRRRAKARNRKRHPTPASRESSSEDENQPPTTASRPSNGEGESQPPTAAPRTSRSVDTGSGSDASTEQQAGGQKVVTPIPASKGIYPNLDELRQTQEGEESAPQPADVTWFSMSVPMGVVDRRVSRALKEQFFQFLQHLSADYPKQVQTVYEFLGWVADKLPENEEEVQMFIDALNTTEAMVGKAARWIFKAIPERERETIYSSFYQMFRDKLPKKFFETAEGMNPDVGQYFSAEEPVAVTPEIPAKSEEDSEAAETPTPLRRQANVAAQVLHPLPAKGVTRREWIPWPKMQNAISKAHGPLTRVPEWTPVTGSCALGDGYTDIDVTKATTDVLFRITLLILQQIRRKKTERGKLEDDQALVALCSAAGAFVDAWQHQQQALILEDPGTPKAHAQLIERLRNAGKYFMKSYDETTGESDHQQWKKNKAEVSKLGKSALMKSCVKYIKASGDVATRPFDSGTAKYPSRSLYGGIANTLETPFADSEAVAKAVHDYAKEHKKPEKLVGLCGALQISGYFKKCFSDAGRLSSVSFFHQHVDGASVLVRTLARERPIGRHALSQAICDPNISAQYFEGAFRLFSSTVSQEWEKENLFAQLASWTGKEMVLAPSLEEQAAVPPAQPAYETVYGDEEDRIYRIHVSGRHSSPQEVLYVGGIPSTVKPQQVHVLGPTVSDESRRMIHPVRHRSRTAPSSEAASTAAESSDEDPLPAENATAFLGVTPQEEESDAYKHTLDFDAVSPRKNKNKENRISAPLKQSDTLIEESTSKTSEL",
       "md5": "1371FF7D11AED80AFB34C09CC829E975",
       "matches": [
+        {
+          "signature": {
+            "accession": "idrpred",
+            "name": "disorder_prediction",
+            "description": "Consensus disorder prediction",
+            "type": "Region",
+            "signatureLibraryRelease": {
+              "library": "IDRPred",
+              "version": "2.0.2"
+            },
+            "entry": null
+          },
+          "model-ac": "idrpred",
+          "source": "IDRPred",
+          "locations": [
+            {
+              "start": 24,
+              "end": 300,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 24,
+                  "end": 300,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": null
+            },
+            {
+              "start": 66,
+              "end": 85,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 66,
+                  "end": 85,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": "Polar"
+            },
+            {
+              "start": 92,
+              "end": 105,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 92,
+                  "end": 105,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": "Polar"
+            },
+            {
+              "start": 106,
+              "end": 117,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 106,
+                  "end": 117,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": "Proline-rich"
+            },
+            {
+              "start": 135,
+              "end": 156,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 135,
+                  "end": 156,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": "Polar"
+            },
+            {
+              "start": 182,
+              "end": 194,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 182,
+                  "end": 194,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": "Polar"
+            },
+            {
+              "start": 188,
+              "end": 202,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 188,
+                  "end": 202,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": "Low complexity"
+            },
+            {
+              "start": 214,
+              "end": 228,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 214,
+                  "end": 228,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": "Positive Polyelectrolyte"
+            },
+            {
+              "start": 216,
+              "end": 226,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 216,
+                  "end": 226,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": "Low complexity"
+            },
+            {
+              "start": 242,
+              "end": 285,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 242,
+                  "end": 285,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": "Polar"
+            },
+            {
+              "start": 882,
+              "end": 984,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 882,
+                  "end": 984,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": null
+            },
+            {
+              "start": 892,
+              "end": 901,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 892,
+                  "end": 901,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": "Positive Polyelectrolyte"
+            },
+            {
+              "start": 899,
+              "end": 920,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 899,
+                  "end": 920,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": "Low complexity"
+            },
+            {
+              "start": 902,
+              "end": 914,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 902,
+                  "end": 914,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": "Polar"
+            },
+            {
+              "start": 967,
+              "end": 984,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 967,
+                  "end": 984,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": "Polar"
+            }
+          ]
+        },
         {
           "signature": {
             "accession": "PS51257",
@@ -17203,6 +19215,62 @@
         },
         {
           "signature": {
+            "accession": "idrpred",
+            "name": "disorder_prediction",
+            "description": "Consensus disorder prediction",
+            "type": "Region",
+            "signatureLibraryRelease": {
+              "library": "IDRPred",
+              "version": "2.0.2"
+            },
+            "entry": null
+          },
+          "model-ac": "idrpred",
+          "source": "IDRPred",
+          "locations": [
+            {
+              "start": 1556,
+              "end": 1613,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 1556,
+                  "end": 1613,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": null
+            },
+            {
+              "start": 1596,
+              "end": 1613,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 1596,
+                  "end": 1613,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": "Low complexity"
+            },
+            {
+              "start": 1602,
+              "end": 1613,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 1602,
+                  "end": 1613,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": "Proline-rich"
+            }
+          ]
+        },
+        {
+          "signature": {
             "accession": "PS01209",
             "name": "LDLRA_1",
             "description": "LDL-receptor class A (LDLRA) domain signature",
@@ -17281,7 +19349,64 @@
       ],
       "sequence": "MINNVSSLFPTVNRNITAVYKKSSFSVSPQKITLNPVKISSPFSPSSSSISATTLFRAPNAHSASFHRQSTAESSLHQQLPNVRQRLIQHLAEHGIKPARSMAEHIPPAPNWPAPPPPVQNEQSRPLPDVAQRLVQHLAEHGIQPARNMAEHIPPAPNWPAPPLPVQNEQSRPLPDVAQRLVQHLAEHGIQPARSMAEHIPPAPNWPAPPPPVQNEQSRPLPDVAQRLMQHLAEHGIQPARNMAEHIPPAPNWPAPTPPVQNEQSRPLPDVAQRLMQHLAEHGIQPARNMAEHIPPAPNWPAPTPPVQNEQSRPLPDVAQRLMQHLAEHGINTSKRS",
       "md5": "8A0091D63FA2886A56D442734D9DF577",
-      "matches": []
+      "matches": [
+        {
+          "signature": {
+            "accession": "idrpred",
+            "name": "disorder_prediction",
+            "description": "Consensus disorder prediction",
+            "type": "Region",
+            "signatureLibraryRelease": {
+              "library": "IDRPred",
+              "version": "2.0.2"
+            },
+            "entry": null
+          },
+          "model-ac": "idrpred",
+          "source": "IDRPred",
+          "locations": [
+            {
+              "start": 291,
+              "end": 312,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 291,
+                  "end": 312,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": null
+            },
+            {
+              "start": 295,
+              "end": 306,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 295,
+                  "end": 306,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": "Low complexity"
+            },
+            {
+              "start": 295,
+              "end": 306,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 295,
+                  "end": 306,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": "Proline-rich"
+            }
+          ]
+        }
+      ]
     },
     {
       "xref": [
@@ -17529,6 +19654,88 @@
       "sequence": "MRRAALWLWLCALALRLQPALPQIVAVNVPPEDQDGSGDDSDNFSGSGTGALPDTLSRQTPSTWKDVWLLTATPTAPEPTSSNTETAFTSVLPAGEKPEEGEPVLHVEAEPGFTARDKEKEVTTRPRETVQLPITQRASTVRVTTAQAAVTSHPHGGMQPGLHETSAPTAPGQPDHQPPRVEGGGTSVIKEVVEDGTANQLPAGEGSGEQDFTFETSGENTAVAAVEPGLRNQPPVDEGATGASQSLLDRKEVLGGVIAGGLVGLIFAVCLVAFMLYRMKKKDEGSYSLEEPKQANGGAYQKPTKQEEFYA",
       "md5": "8DBACEB581459F7A4059F983F65F1730",
       "matches": [
+        {
+          "signature": {
+            "accession": "idrpred",
+            "name": "disorder_prediction",
+            "description": "Consensus disorder prediction",
+            "type": "Region",
+            "signatureLibraryRelease": {
+              "library": "IDRPred",
+              "version": "2.0.2"
+            },
+            "entry": null
+          },
+          "model-ac": "idrpred",
+          "source": "IDRPred",
+          "locations": [
+            {
+              "start": 29,
+              "end": 59,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 29,
+                  "end": 59,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": null
+            },
+            {
+              "start": 32,
+              "end": 42,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 32,
+                  "end": 42,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": "Negative Polyelectrolyte"
+            },
+            {
+              "start": 33,
+              "end": 50,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 33,
+                  "end": 50,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": "Low complexity"
+            },
+            {
+              "start": 152,
+              "end": 184,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 152,
+                  "end": 184,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": null
+            },
+            {
+              "start": 285,
+              "end": 311,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 285,
+                  "end": 311,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": null
+            }
+          ]
+        },
         {
           "signature": {
             "accession": "PS00964",
@@ -18509,6 +20716,114 @@
         },
         {
           "signature": {
+            "accession": "idrpred",
+            "name": "disorder_prediction",
+            "description": "Consensus disorder prediction",
+            "type": "Region",
+            "signatureLibraryRelease": {
+              "library": "IDRPred",
+              "version": "2.0.2"
+            },
+            "entry": null
+          },
+          "model-ac": "idrpred",
+          "source": "IDRPred",
+          "locations": [
+            {
+              "start": 1,
+              "end": 30,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 1,
+                  "end": 30,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": null
+            },
+            {
+              "start": 8,
+              "end": 30,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 8,
+                  "end": 30,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": "Polyampholyte"
+            },
+            {
+              "start": 10,
+              "end": 30,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 10,
+                  "end": 30,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": "Low complexity"
+            },
+            {
+              "start": 494,
+              "end": 520,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 494,
+                  "end": 520,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": null
+            },
+            {
+              "start": 494,
+              "end": 517,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 494,
+                  "end": 517,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": "Polar"
+            },
+            {
+              "start": 642,
+              "end": 688,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 642,
+                  "end": 688,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": null
+            },
+            {
+              "start": 652,
+              "end": 669,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 652,
+                  "end": 669,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": "Polar"
+            }
+          ]
+        },
+        {
+          "signature": {
             "accession": "TIGR00229",
             "name": "sensory_box",
             "description": "PAS domain S-box protein",
@@ -18585,6 +20900,114 @@
       "sequence": "MEPSGGGLGPGRGTRDKKKGRSPDELPATGGDGGKHKKFLERFTSMRIKKEKEKPNSAHRNSSASYGDDPTAQSLQDISDEQVLVLFEQMLVDMNLNEEKQQPLREKDIVIKREMVSQYLHTSKAGMNQKESSRSAMMYIQELRSGLRDMHLLSCLESLRVSLNNNPVSWVQTFGAEGLASLLDILKRLHDEKEETSGNYDSRNQHEIIRCLKAFMNNKFGIKTMLETEEGILLLVRAMDPAVPNMMIDAAKLLSALCILPQPEDMNERVLEAMTERAEMDEVERFQPLLDGLKSGTSIALKVGCLQLINALITPAEELDFRVHIRSELMRLGLHQVLQELREIENEDMKVQLCVFDEQGDEDFFDLKGRLDDIRMEMDDFGEVFQIILNTVKDSKAEPHFLSILQHLLLVRNDYEARPQYYKLIEECVSQIVLHKNGTDPDFKCRHLQIDIERLVDQMIDKTKVEKSEAKATELEKKLDSELTARHELQVEMKKMENDFEQKLQDLQGEKDALDSEKQQITAQKQDLEAEVSKLTGEVAKLSKELEDAKNEMASLSAVVVAPSVSSSAAVPPAPPLPGDSGTVIPPPPPPPPLPGGVVPPSPPLPPGTCIPPPPPLPGGACIPPPPQLPGSAAIPPPPPLPGVASIPPPPPLPGATAIPPPPPLPGATAIPPPPPLPGGTGIPPPPPPLPGSVGVPPPPPLPGGPGLPPPPPPFPGAPGIPPPPPGMGVPPPPPFGFGVPAAPVLPFGLTPKKVYKPEVQLRRPNWSKFVAEDLSQDCFWTKVKEDRFENNELFAKLTLAFSAQTKTSKAKKDQEGGEEKKSVQKKKVKELKVLDSKTAQNLSIFLGSFRMPYQEIKNVILEVNEAVLTESMIQNLIKQMPEPEQLKMLSELKEEYDDLAESEQFGVVMGTVPRLRPRLNAILFKLQFSEQVENIKPEIVSVTAACEELRKSENFSSLLELTLLVGNYMNAGSRNAGAFGFNISFLCKLRDTKSADQKMTLLHFLAELCENDHPEVLKFPDELAHVEKASRVSAENLQKSLDQMKKQIADVERDVQNFPAATDEKDKFVEKMTSFVKDAQEQYNKLRMMHSNMETLYKELGDYFVFDPKKLSVEEFFMDLHNFRNMFLQAVKENQKRRETEEKMRRAKLAKEKAEKERLEKQQKREQLIDMNAEGDETGVMDSLLEALQSGAAFRRKRGPRQVNRKAGCAVTSLLASELTKDDAMAPGPVKVPKKSEGVPTILEEAKELVGRAS",
       "md5": "06F8321FA38C545206EADDFAFC1DA1FF",
       "matches": [
+        {
+          "signature": {
+            "accession": "idrpred",
+            "name": "disorder_prediction",
+            "description": "Consensus disorder prediction",
+            "type": "Region",
+            "signatureLibraryRelease": {
+              "library": "IDRPred",
+              "version": "2.0.2"
+            },
+            "entry": null
+          },
+          "model-ac": "idrpred",
+          "source": "IDRPred",
+          "locations": [
+            {
+              "start": 1,
+              "end": 73,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 1,
+                  "end": 73,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": null
+            },
+            {
+              "start": 1,
+              "end": 12,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 1,
+                  "end": 12,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": "Glycine-rich"
+            },
+            {
+              "start": 1,
+              "end": 13,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 1,
+                  "end": 13,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": "Low complexity"
+            },
+            {
+              "start": 58,
+              "end": 73,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 58,
+                  "end": 73,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": "Polar"
+            },
+            {
+              "start": 567,
+              "end": 737,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 567,
+                  "end": 737,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": null
+            },
+            {
+              "start": 567,
+              "end": 737,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 567,
+                  "end": 737,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": "Low complexity"
+            },
+            {
+              "start": 585,
+              "end": 736,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 585,
+                  "end": 736,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": "Proline-rich"
+            }
+          ]
+        },
         {
           "signature": {
             "accession": "PF06345",
@@ -18936,6 +21359,166 @@
       "sequence": "MCNTNMSVPTDGAVTTSQIPASEQETLVRPKPLLLKLLKSVGAQKDTYTMKEVLFYLGQYIMTKRLYDEKQQHIVYCSNDLLGDLFGVPSFSVKEHRKIYTMIYRNLVVVNQQESSDSGTSVSENRCHLEGGSDQKDLVQELQEEKPSSSHLVSRPSTSSRRRAISETEENSDELSGERQRKRHKSDSISLSFDESLALCVIREICCERSSSSESTGTPSNPDLDAGVSEHSGDWLDQDSVSDQFSVEFEVESLDSEDYSLSEEGQELSDEDDEVYQVTVYQAGESDTDSFEEDPEISLADYWKCTSCNEMNPPLPSHCNRCWALRENWLPEDKGKDKGEISEKAKLENSTQAEEGFDVPDCKKTIVNDSRESCVEENDDKITQASQSQESEDYSQPSTSSSIIYSSQEDVKEFEREETQDKEESVESSLPLNAIEPCVICQGRPKNGCIVHGKTGHLMACFTCAKKLKKRNKPCPVCRQPIQMIVLTYFP",
       "md5": "D660115260CD44AC16A7F28C9627208C",
       "matches": [
+        {
+          "signature": {
+            "accession": "idrpred",
+            "name": "disorder_prediction",
+            "description": "Consensus disorder prediction",
+            "type": "Region",
+            "signatureLibraryRelease": {
+              "library": "IDRPred",
+              "version": "2.0.2"
+            },
+            "entry": null
+          },
+          "model-ac": "idrpred",
+          "source": "IDRPred",
+          "locations": [
+            {
+              "start": 141,
+              "end": 187,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 141,
+                  "end": 187,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": null
+            },
+            {
+              "start": 149,
+              "end": 159,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 149,
+                  "end": 159,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": "Polar"
+            },
+            {
+              "start": 211,
+              "end": 237,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 211,
+                  "end": 237,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": null
+            },
+            {
+              "start": 211,
+              "end": 221,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 211,
+                  "end": 221,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": "Polar"
+            },
+            {
+              "start": 253,
+              "end": 274,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 253,
+                  "end": 274,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": null
+            },
+            {
+              "start": 253,
+              "end": 264,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 253,
+                  "end": 264,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": "Low complexity"
+            },
+            {
+              "start": 253,
+              "end": 274,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 253,
+                  "end": 274,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": "Negative Polyelectrolyte"
+            },
+            {
+              "start": 371,
+              "end": 427,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 371,
+                  "end": 427,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": null
+            },
+            {
+              "start": 383,
+              "end": 408,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 383,
+                  "end": 408,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": "Polar"
+            },
+            {
+              "start": 394,
+              "end": 408,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 394,
+                  "end": 408,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": "Low complexity"
+            },
+            {
+              "start": 409,
+              "end": 425,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 409,
+                  "end": 425,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": "Polyampholyte"
+            }
+          ]
+        },
         {
           "signature": {
             "accession": "PIRSF006748",
@@ -20047,6 +22630,205 @@
       "matches": [
         {
           "signature": {
+            "accession": "idrpred",
+            "name": "disorder_prediction",
+            "description": "Consensus disorder prediction",
+            "type": "Region",
+            "signatureLibraryRelease": {
+              "library": "IDRPred",
+              "version": "2.0.2"
+            },
+            "entry": null
+          },
+          "model-ac": "idrpred",
+          "source": "IDRPred",
+          "locations": [
+            {
+              "start": 221,
+              "end": 261,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 221,
+                  "end": 261,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": null
+            },
+            {
+              "start": 237,
+              "end": 261,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 237,
+                  "end": 261,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": "Polar"
+            },
+            {
+              "start": 241,
+              "end": 255,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 241,
+                  "end": 255,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": "Low complexity"
+            },
+            {
+              "start": 349,
+              "end": 381,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 349,
+                  "end": 381,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": null
+            },
+            {
+              "start": 365,
+              "end": 378,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 365,
+                  "end": 378,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": "Low complexity"
+            },
+            {
+              "start": 614,
+              "end": 864,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 614,
+                  "end": 864,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": null
+            },
+            {
+              "start": 624,
+              "end": 638,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 624,
+                  "end": 638,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": "Polyampholyte"
+            },
+            {
+              "start": 684,
+              "end": 698,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 684,
+                  "end": 698,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": "Polar"
+            },
+            {
+              "start": 703,
+              "end": 724,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 703,
+                  "end": 724,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": "Low complexity"
+            },
+            {
+              "start": 709,
+              "end": 720,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 709,
+                  "end": 720,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": "Polar"
+            },
+            {
+              "start": 776,
+              "end": 798,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 776,
+                  "end": 798,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": "Low complexity"
+            },
+            {
+              "start": 778,
+              "end": 792,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 778,
+                  "end": 792,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": "Proline-rich"
+            },
+            {
+              "start": 794,
+              "end": 803,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 794,
+                  "end": 803,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": "Polar"
+            },
+            {
+              "start": 843,
+              "end": 855,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 843,
+                  "end": 855,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": "Low complexity"
+            }
+          ]
+        },
+        {
+          "signature": {
             "accession": "PS00018",
             "name": "EF_HAND_1",
             "description": "EF-hand calcium-binding domain",
@@ -20095,7 +22877,285 @@
       ],
       "sequence": "MANPFLMDEDLDGCDAAANPFLMQSEPEPSSDNPFMAATVASNPFAFGADDLELGAEPEAEATHDNDLDPAMSFFGTTIEAEDDTLSLKSGAEEEDEGKKPPQSQPQLQSHAHPHPPPPRPLVPPQSTQDLISTVSSQLDETSSELLGRIPATRSPSPVSMRDLHSPSPTPDSGLADLLDVSVDSGSSAHTQGIEADLISGVAGGVRLDNPFAVPTAVPNIQAAVPLPATPIKQPPRPPPPRPAPPRPAPPGQAAPQRPPPPLAAVNPPPAAPEADDLLDMFGTTACKPAKPPPPKSKEDILSLFEQPHVPLSQPASKPDLLHDDLDETIGEGEPPEQEEPDTEQSNEISSRDEPVFTSLLIRPDESTHDITSQPQAATGLERQVNNMAAPSGTASTQRATTPDIEITTVEDLPRSDDEDEPEAMQEPETETKPQIEPDTEPEIVSEHSPPTERLVTQAALVDGELIAAEPEPEEMDTGLDFPLASSGQLSANPFASPDEEEPNFAPMPAAVANIFAVNDPDSQMETPKAPSHTANIFASDPDEFDAFSAKFDSVKKDNISIMDGFGGSGAITPTGGDAWGGSAFGSTTISANACGDTNSADDGFGNDDDDFYAMQAPARADSVESVDKDFSVVIRPMAEETSGVAPQLAPPPPPARGVNQAQTTSLPGLTVNPFEDVSGFPAPGLPPTDGTAIKRTDSQDTPQTPLYDEDVSQPLEEFPRLHYIGPGWEMQLRQPNKKKITGQRFWKKIVVRLVVQNDVPVVQLLNQAGDKQPFQELPLQPSYSVSEIGAQQYDQFGKIFTMKLQYIFYKERPGVRPGQVTKAERITNKLTKFAQYAIAGDYEGVKEFGSDLKKLGLPVEHAPQSSQLFKIGSMNYEDMKQFSVCIEEALFKIPALRERALTYKMEEVQVTAVDEITVEQDFEGKILKQIARVRLFFLAFLTGMPTIELGVNDMWRQGKEVVGRHDIIPVATEEWIRLEAVEFHSVVNQKEYERTRTIKFQPPDANYIELLRFRVRPPKNRELPLQLKATWCVSGNKVELRADILVPGFTSRKLGQIPCEDVSVRFPIPECWIYLFRVEKHFRYGSVKSAHRRTGKIKGIERILGAVDTLQESLIEVTSGQAKYEHHHRAIVWRCPRLPKEGQGAYTTHQLVCRMALTSYDQIPSELAPYAFVEFTMPATQVSHTTVRSVSVQDSDGDEPPEKYVRYLARHEYKVGIETTHGESTNAYLAATRPIREEPPTTATKPTASPVAPSDSDTDSN",
       "md5": "503ED356C4705AE3A4FF3F3E0B846694",
-      "matches": []
+      "matches": [
+        {
+          "signature": {
+            "accession": "idrpred",
+            "name": "disorder_prediction",
+            "description": "Consensus disorder prediction",
+            "type": "Region",
+            "signatureLibraryRelease": {
+              "library": "IDRPred",
+              "version": "2.0.2"
+            },
+            "entry": null
+          },
+          "model-ac": "idrpred",
+          "source": "IDRPred",
+          "locations": [
+            {
+              "start": 17,
+              "end": 36,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 17,
+                  "end": 36,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": null
+            },
+            {
+              "start": 49,
+              "end": 189,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 49,
+                  "end": 189,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": null
+            },
+            {
+              "start": 50,
+              "end": 60,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 50,
+                  "end": 60,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": "Negative Polyelectrolyte"
+            },
+            {
+              "start": 101,
+              "end": 127,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 101,
+                  "end": 127,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": "Low complexity"
+            },
+            {
+              "start": 115,
+              "end": 124,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 115,
+                  "end": 124,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": "Proline-rich"
+            },
+            {
+              "start": 125,
+              "end": 145,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 125,
+                  "end": 145,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": "Polar"
+            },
+            {
+              "start": 172,
+              "end": 189,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 172,
+                  "end": 189,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": "Low complexity"
+            },
+            {
+              "start": 225,
+              "end": 452,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 225,
+                  "end": 452,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": null
+            },
+            {
+              "start": 228,
+              "end": 275,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 228,
+                  "end": 275,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": "Low complexity"
+            },
+            {
+              "start": 233,
+              "end": 272,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 233,
+                  "end": 272,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": "Proline-rich"
+            },
+            {
+              "start": 288,
+              "end": 298,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 288,
+                  "end": 298,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": "Low complexity"
+            },
+            {
+              "start": 325,
+              "end": 345,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 325,
+                  "end": 345,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": "Negative Polyelectrolyte"
+            },
+            {
+              "start": 328,
+              "end": 345,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 328,
+                  "end": 345,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": "Low complexity"
+            },
+            {
+              "start": 384,
+              "end": 401,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 384,
+                  "end": 401,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": "Polar"
+            },
+            {
+              "start": 417,
+              "end": 429,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 417,
+                  "end": 429,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": "Negative Polyelectrolyte"
+            },
+            {
+              "start": 474,
+              "end": 507,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 474,
+                  "end": 507,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": null
+            },
+            {
+              "start": 643,
+              "end": 709,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 643,
+                  "end": 709,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": null
+            },
+            {
+              "start": 646,
+              "end": 656,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 646,
+                  "end": 656,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": "Low complexity"
+            },
+            {
+              "start": 1226,
+              "end": 1262,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 1226,
+                  "end": 1262,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": null
+            },
+            {
+              "start": 1240,
+              "end": 1254,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 1240,
+                  "end": 1254,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": "Low complexity"
+            }
+          ]
+        }
+      ]
     },
     {
       "xref": [
@@ -20711,6 +23771,114 @@
       "matches": [
         {
           "signature": {
+            "accession": "idrpred",
+            "name": "disorder_prediction",
+            "description": "Consensus disorder prediction",
+            "type": "Region",
+            "signatureLibraryRelease": {
+              "library": "IDRPred",
+              "version": "2.0.2"
+            },
+            "entry": null
+          },
+          "model-ac": "idrpred",
+          "source": "IDRPred",
+          "locations": [
+            {
+              "start": 1,
+              "end": 48,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 1,
+                  "end": 48,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": null
+            },
+            {
+              "start": 15,
+              "end": 29,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 15,
+                  "end": 29,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": "Low complexity"
+            },
+            {
+              "start": 467,
+              "end": 589,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 467,
+                  "end": 589,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": null
+            },
+            {
+              "start": 468,
+              "end": 484,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 468,
+                  "end": 484,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": "Polar"
+            },
+            {
+              "start": 489,
+              "end": 501,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 489,
+                  "end": 501,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": "Polyampholyte"
+            },
+            {
+              "start": 505,
+              "end": 516,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 505,
+                  "end": 516,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": "Polar"
+            },
+            {
+              "start": 560,
+              "end": 588,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 560,
+                  "end": 588,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": "Low complexity"
+            }
+          ]
+        },
+        {
+          "signature": {
             "accession": "PS00518",
             "name": "ZF_RING_1",
             "description": "Zinc finger RING-type signature",
@@ -21005,6 +24173,62 @@
         },
         {
           "signature": {
+            "accession": "idrpred",
+            "name": "disorder_prediction",
+            "description": "Consensus disorder prediction",
+            "type": "Region",
+            "signatureLibraryRelease": {
+              "library": "IDRPred",
+              "version": "2.0.2"
+            },
+            "entry": null
+          },
+          "model-ac": "idrpred",
+          "source": "IDRPred",
+          "locations": [
+            {
+              "start": 1097,
+              "end": 1137,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 1097,
+                  "end": 1137,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": null
+            },
+            {
+              "start": 1104,
+              "end": 1115,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 1104,
+                  "end": 1115,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": "Polar"
+            },
+            {
+              "start": 1128,
+              "end": 1137,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 1128,
+                  "end": 1137,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": "Polar"
+            }
+          ]
+        },
+        {
+          "signature": {
             "accession": "PIRSF000619",
             "name": "TyrPK_EGF-R",
             "description": "Tyrosine-protein kinase, EGF receptor type",
@@ -21284,7 +24508,155 @@
       ],
       "sequence": "MPSTSFPVPSKFPLGPAAAVFGRGETLGPAPRAGGTMKSAEEEHYGYASSNVSPALPLPTAHSTLPAPCHNLQTSTPGIIPPADHPSGYGAALDGGPAGYFLSSGHTRPDGAPALESPRIEITSCLGLYHNNNQFFHDVEVEDVLPSSKRSPSTATLSLPSLEAYRDPSCLSPASSLSSRSCNSEASSYESNYSYPYASPQTSPWQSPCVSPKTTDPEEGFPRGLGACTLLGSPRHSPSTSPRASVTEESWLGARSSRPASPCNKRKYSLNGRQPPYSPHHSPTPSPHGSPRVSVTDDSWLGNTTQYTSSAIVAAINALTTDSSLDLGDGVPVKSRKTTLEQPPSVALKVEPVGEDLGSPPPPADFAPEDYSSFQHIRKGGFCDQYLAVPQHPYQWAKPKPLSPTSYMSPTLPALDWQLPSHSGPYELRIEVQPKSHHRAHYETEGSRGAVKASAGGHPIVQLHGYLENEPLMLQLFIGTADDRLLRPHAFYQVHRITGKTVSTTSHEAILSNTKVLEIPLLPENSMRAVIDCAGILKLRNSDIELRKGETDIGRKNTRVRLVFRVHVPQPSGRTLSLQVASNPIECSQRSAQELPLVEKQSTDSYPVVGGKKMVLSGHNFLQDSKVIFVEKAPDGHHVWEMEAKTDRDLCKPNSLVVEIPPFRNQRITSPVHVSFYVCNGKRKRSQYQRFTYLPANVPIIKTEPTDDYEPAPTCGPVSQGLSPLPRPYYSQQLAMPPDPSSCLVAGFPPCPQRSTLMPAAPGVSPKLHDLSPAAYTKGVASPGHCHLGLPQPAGEAPAVQDVPRPVATHPGSPGQPPPALLPQQVSAPPSSSCPPGLEHSLCPSSPSPPLPPATQEPTCLQPCSPACPPATGRPQHLPSTVRRDESPTAGPRLLPEVHEDGSPNLAPIPVTVKREPEELDQLYLDDVNEIIRNDLSSTSTHS",
       "md5": "1672ED34367FADFE84E51AAF0F2548E9",
-      "matches": []
+      "matches": [
+        {
+          "signature": {
+            "accession": "idrpred",
+            "name": "disorder_prediction",
+            "description": "Consensus disorder prediction",
+            "type": "Region",
+            "signatureLibraryRelease": {
+              "library": "IDRPred",
+              "version": "2.0.2"
+            },
+            "entry": null
+          },
+          "model-ac": "idrpred",
+          "source": "IDRPred",
+          "locations": [
+            {
+              "start": 22,
+              "end": 48,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 22,
+                  "end": 48,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": null
+            },
+            {
+              "start": 200,
+              "end": 298,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 200,
+                  "end": 298,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": null
+            },
+            {
+              "start": 200,
+              "end": 214,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 200,
+                  "end": 214,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": "Polar"
+            },
+            {
+              "start": 236,
+              "end": 248,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 236,
+                  "end": 248,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": "Polar"
+            },
+            {
+              "start": 275,
+              "end": 291,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 275,
+                  "end": 291,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": "Low complexity"
+            },
+            {
+              "start": 276,
+              "end": 288,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 276,
+                  "end": 288,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": "Proline-rich"
+            },
+            {
+              "start": 787,
+              "end": 912,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 787,
+                  "end": 912,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": null
+            },
+            {
+              "start": 811,
+              "end": 830,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 811,
+                  "end": 830,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": "Low complexity"
+            },
+            {
+              "start": 841,
+              "end": 853,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 841,
+                  "end": 853,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": "Low complexity"
+            },
+            {
+              "start": 846,
+              "end": 855,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 846,
+                  "end": 855,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": "Proline-rich"
+            }
+          ]
+        }
+      ]
     },
     {
       "xref": [
@@ -23331,6 +26703,49 @@
         },
         {
           "signature": {
+            "accession": "idrpred",
+            "name": "disorder_prediction",
+            "description": "Consensus disorder prediction",
+            "type": "Region",
+            "signatureLibraryRelease": {
+              "library": "IDRPred",
+              "version": "2.0.2"
+            },
+            "entry": null
+          },
+          "model-ac": "idrpred",
+          "source": "IDRPred",
+          "locations": [
+            {
+              "start": 1152,
+              "end": 1218,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 1152,
+                  "end": 1218,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": null
+            },
+            {
+              "start": 1189,
+              "end": 1199,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 1189,
+                  "end": 1199,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": "Polar"
+            }
+          ]
+        },
+        {
+          "signature": {
             "accession": "PR02059",
             "name": "JAGGEDFAMILY",
             "description": "Jagged/Serrate protein family",
@@ -24859,7 +28274,51 @@
       ],
       "sequence": "MEEQGTGIRVEALSAEFAAQAAAWAERLELPLHDEAADFAVQVGADGLQIQQLGPQAPGPVRVDFVEGQAAHRRQFGGGNGQMIAKAVGIAQGVRPQVLDATAGLGKDAFVLASLGCQMTLIERQPLIAALLEDGLARARADEEVGAIVGRMRLLTGNAIERMRAWEGEPPQVIYLDPMFPHRDKSALVKKEMRVFRPLVGDDLDAPALLEAALALASHRVVVKRPRKAPIIDGPKPSHSLEGKSSRYDIYPKKALKA",
       "md5": "A69A860FC02FA7D4775B8E1548733FE2",
-      "matches": []
+      "matches": [
+        {
+          "signature": {
+            "accession": "idrpred",
+            "name": "disorder_prediction",
+            "description": "Consensus disorder prediction",
+            "type": "Region",
+            "signatureLibraryRelease": {
+              "library": "IDRPred",
+              "version": "2.0.2"
+            },
+            "entry": null
+          },
+          "model-ac": "idrpred",
+          "source": "IDRPred",
+          "locations": [
+            {
+              "start": 232,
+              "end": 258,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 232,
+                  "end": 258,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": null
+            },
+            {
+              "start": 239,
+              "end": 252,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 239,
+                  "end": 252,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": "Polyampholyte"
+            }
+          ]
+        }
+      ]
     },
     {
       "xref": [
@@ -24926,6 +28385,49 @@
                   "dc-status": "CONTINUOUS"
                 }
               ]
+            }
+          ]
+        },
+        {
+          "signature": {
+            "accession": "idrpred",
+            "name": "disorder_prediction",
+            "description": "Consensus disorder prediction",
+            "type": "Region",
+            "signatureLibraryRelease": {
+              "library": "IDRPred",
+              "version": "2.0.2"
+            },
+            "entry": null
+          },
+          "model-ac": "idrpred",
+          "source": "IDRPred",
+          "locations": [
+            {
+              "start": 1,
+              "end": 48,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 1,
+                  "end": 48,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": null
+            },
+            {
+              "start": 21,
+              "end": 31,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 21,
+                  "end": 31,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": "Glycine-rich"
             }
           ]
         },
@@ -25329,6 +28831,75 @@
       "matches": [
         {
           "signature": {
+            "accession": "idrpred",
+            "name": "disorder_prediction",
+            "description": "Consensus disorder prediction",
+            "type": "Region",
+            "signatureLibraryRelease": {
+              "library": "IDRPred",
+              "version": "2.0.2"
+            },
+            "entry": null
+          },
+          "model-ac": "idrpred",
+          "source": "IDRPred",
+          "locations": [
+            {
+              "start": 1,
+              "end": 56,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 1,
+                  "end": 56,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": null
+            },
+            {
+              "start": 1,
+              "end": 18,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 1,
+                  "end": 18,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": "Polar"
+            },
+            {
+              "start": 23,
+              "end": 50,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 23,
+                  "end": 50,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": "Low complexity"
+            },
+            {
+              "start": 30,
+              "end": 44,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 30,
+                  "end": 44,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": "Polar"
+            }
+          ]
+        },
+        {
+          "signature": {
             "accession": "PS00678",
             "name": "WD_REPEATS_1",
             "description": "Trp-Asp (WD) repeats signature",
@@ -25558,6 +29129,62 @@
       "sequence": "MAAAAQLSLTQLSSGNPVYEKYYRQVDTGNTGRVLASDAAAFLKKSGLPDLILGKIWDLADTDGKGILNKQEFFVALRLVACAQNGLEVSLSSLNLAVPPPRFHDTSSPLLISGTSAAELPWAVKPEDKAKYDAIFDSLSPVNGFLSGDKVKPVLLNSKLPVDILGRVWELSDIDHDGMLDRDEFAVAMFLVYCALEKEPVPMSLPPALVPPSKRKTWVVSPAEKAKYDEIFLKTDKDMDGFVSGLEVREIFLKTGLPSTLLAHIWSLCDTKDCGKLSKDQFALAFHLISQKLIKGIDPPHVLTPEMIPPSDRASLQKNIIGSSPVADFSAIKELDTLNNEIVDLQREKNNVEQDLKEKEDTIKQRTSEVQDLQDEVQRENTNLQKLQAQKQQVQELLDELDEQKAQLEEQLKEVRKKCAEEAQLISSLKAELTSQESQISTYEEELAKAREELSRLQQETAELEESVESGKAQLEPLQQHLQDSQQEISSMQMKLMEMKDLENHNSQLNWCSSPHSILVNGATDYCSLSTSSSETANLNEHVEGQSNLESEPIHQESPARSSPELLPSGVTDENEVTTAVTEKVCSELDNNRHSKEEDPFNVDSSSLTGPVADTNLDFFQSDPFVGSDPFKDDPFGKIDPFGGDPFKGSDPFASDCFFRQSTDPFATSSTDPFSAANNSSITSVETLKHNDPFAPGGTVVAASDSATDPFASVFGNESFGGGFADFSTLSKVNNEDPFRSATSSSVSNVVITKNVFEETSVKSEDEPPALPPKIGTPTRPCPLPPGKRSINKLDSPDPFKLNDPFQPFPGNDSPKEKDPEIFCDPFTSATTTTNKEADPSNFANFSAYPSEEDMIEWAKRESEREEEQRLARLNQQEQEDLELAIALSKSEISEA",
       "md5": "DE8E35BDD5CA4FB55F9ACFC9425F05E9",
       "matches": [
+        {
+          "signature": {
+            "accession": "idrpred",
+            "name": "disorder_prediction",
+            "description": "Consensus disorder prediction",
+            "type": "Region",
+            "signatureLibraryRelease": {
+              "library": "IDRPred",
+              "version": "2.0.2"
+            },
+            "entry": null
+          },
+          "model-ac": "idrpred",
+          "source": "IDRPred",
+          "locations": [
+            {
+              "start": 542,
+              "end": 606,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 542,
+                  "end": 606,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": null
+            },
+            {
+              "start": 585,
+              "end": 599,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 585,
+                  "end": 599,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": "Polyampholyte"
+            },
+            {
+              "start": 760,
+              "end": 848,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 760,
+                  "end": 848,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": null
+            }
+          ]
+        },
         {
           "signature": {
             "accession": "PS00018",
@@ -26660,6 +30287,36 @@
         },
         {
           "signature": {
+            "accession": "idrpred",
+            "name": "disorder_prediction",
+            "description": "Consensus disorder prediction",
+            "type": "Region",
+            "signatureLibraryRelease": {
+              "library": "IDRPred",
+              "version": "2.0.2"
+            },
+            "entry": null
+          },
+          "model-ac": "idrpred",
+          "source": "IDRPred",
+          "locations": [
+            {
+              "start": 192,
+              "end": 212,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 192,
+                  "end": 212,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": null
+            }
+          ]
+        },
+        {
+          "signature": {
             "accession": "TIGR00231",
             "name": "small_GTP",
             "description": "small GTP-binding protein domain",
@@ -26881,6 +30538,114 @@
       "matches": [
         {
           "signature": {
+            "accession": "idrpred",
+            "name": "disorder_prediction",
+            "description": "Consensus disorder prediction",
+            "type": "Region",
+            "signatureLibraryRelease": {
+              "library": "IDRPred",
+              "version": "2.0.2"
+            },
+            "entry": null
+          },
+          "model-ac": "idrpred",
+          "source": "IDRPred",
+          "locations": [
+            {
+              "start": 50,
+              "end": 96,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 50,
+                  "end": 96,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": null
+            },
+            {
+              "start": 63,
+              "end": 89,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 63,
+                  "end": 89,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": "Low complexity"
+            },
+            {
+              "start": 69,
+              "end": 90,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 69,
+                  "end": 90,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": "Proline-rich"
+            },
+            {
+              "start": 282,
+              "end": 325,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 282,
+                  "end": 325,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": null
+            },
+            {
+              "start": 282,
+              "end": 299,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 282,
+                  "end": 299,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": "Polyampholyte"
+            },
+            {
+              "start": 351,
+              "end": 393,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 351,
+                  "end": 393,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": null
+            },
+            {
+              "start": 365,
+              "end": 384,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 365,
+                  "end": 384,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": "Positive Polyelectrolyte"
+            }
+          ]
+        },
+        {
+          "signature": {
             "accession": "PTHR11447",
             "name": null,
             "description": "CELLULAR TUMOR ANTIGEN P53",
@@ -27062,6 +30827,218 @@
       "sequence": "MDLSALRVEEVQNVINAMQKILECPICLELIKEPVSTKCDHIFCKFCMLKLLNQKKGPSQCPLCKNDITKRSLQESTRFSQLVEELLKIICAFQLDTGLEYANSYNFAKKENNSPEHLKDEVSIIQSMGYRNRAKRLLQSEPENPSLQETSLSVQLSNLGTVRTLRTKQRIQPQKTSVYIELGSDSSEDTVNKATYCSVGDQELLQITPQGTRDEISLDSAKKAACEFSETDVTNTEHHQPSNNDLNTTEKRAAERHPEKYQGSSVSNLHVEPCGTNTHASSLQHENSSLLLTKDRMNVEKAEFCNKSKQPGLARSQHNRWAGSKETCNDRRTPSTEKKVDLNADPLCERKEWNKQKLPCSENPRDTEDVPWITLNSSIQKVNEWFSRSDELLGSDDSHDGESESNAKVADVLDVLNEVDEYSGSSEKIDLLASDPHEALICKSERVHSKSVESNIEDKIFGKTYRKKASLPNLSHVTENLIIGAFVTEPQIIQERPLTNKLKRKRRPTSGLHPEDFIKKADLAVQKTPEMINQGTNQTEQNGQVMNITNSGHENKTKGDSIQNEKNPNPIESLEKESAFKTKAEPISSSISNMELELNIHNSKAPKKNRLRRKSSTRHIHALELVVSRNLSPPNCTELQIDSCSSSEEIKKKKYNQMPVRHSRNLQLMEGKEPATGAKKSNKPNEQTSKRHDSDTFPELKLTNAPGSFTKCSNTSELKEFVNPSLPREEKEEKLETVKVSNNAEDPKDLMLSGERVLQTERSVESSSISLVPGTDYGTQESISLLEVSTLGKAKTEPNKCVSQCAAFENPKGLIHGCSKDNRNDTEGFKYPLGHEVNHSRETSIEMEESELDAQYLQNTFKVSKRQSFAPFSNPGNAEEECATFSAHSGSLKKQSPKVTFECEQKEENQGKNESNIKPVQTVNITAGFPVVGQKDKPVDNAKCSIKGGSRFCLSSQFRGNETGLITPNKHGLLQNPYRIPPLFPIKSFVKTKCKKNLLEENFEEHSMSPEREMGNENIPSTVSTISRNNIRENVFKEASSSNINEVGSSTNEVGSSINEIGSSDENIQAELGRNRGPKLNAMLRLGVLQPEVYKQSLPGSNCKHPEIKKQEYEEVVQTVNTDFSPYLISDNLEQPMGSSHASQVCSETPDDLLDDGEIKEDTSFAENDIKESSAVFSKSVQKGELSRSPSPFTHTHLAQGYRRGAKKLESSEENLSSEDEELPCFQHLLFGKVNNIPSQSTRHSTVATECLSKNTEENLLSLKNSLNDCSNQVILAKASQEHHLSEETKCSASLFSSQCSELEDLTANTNTQDPFLIGSSKQMRHQSESQGVGLSDKELVSDDEERGTGLEENNQEEQSMDSNLGEAASGCESETSVSEDCSGLSSQSDILTTQQRDTMQHNLIKLQQEMAELEAVLEQHGSQPSNSYPSIISDSSALEDLRNPEQSTSEKAVLTSQKSSEYPISQNPEGLSADKFEVSADSSTSKNKEPGVERSSPSKCPSLDDRWYMHSCSGSLQNRNYPSQEELIKVVDVEEQQLEESGPHDLTETSYLPRQDLEGTPYLESGISLFSDDPESDPSEDRAPESARVGNIPSSTSALKVPQLKVAESAQSPAAAHTTDTAGYNAMEESVSREKPELTASTERVNKRMSMVVSGLTPEEFMLVYKFARKHHITLTNLITEETTHVVMKTDAEFVCERTLKYFLGIAGGKWVVSYFWVTQSIKERKMLNEHDFEVRGDVVNGRNHQGPKRARESQDRKIFRGLEICCYGPFTNMPTDQLEWMVQLCGASVVKELSSFTLGTGVHPIVVVQPDAWTEDNGFHAIGQMCEAPVVTREWVLDSVALYQCQELDTYLIPQIPHSHY",
       "md5": "E40F752DEDF675E2F7C99142EBB2607A",
       "matches": [
+        {
+          "signature": {
+            "accession": "idrpred",
+            "name": "disorder_prediction",
+            "description": "Consensus disorder prediction",
+            "type": "Region",
+            "signatureLibraryRelease": {
+              "library": "IDRPred",
+              "version": "2.0.2"
+            },
+            "entry": null
+          },
+          "model-ac": "idrpred",
+          "source": "IDRPred",
+          "locations": [
+            {
+              "start": 230,
+              "end": 270,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 230,
+                  "end": 270,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": null
+            },
+            {
+              "start": 248,
+              "end": 260,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 248,
+                  "end": 260,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": "Polyampholyte"
+            },
+            {
+              "start": 306,
+              "end": 338,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 306,
+                  "end": 338,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": null
+            },
+            {
+              "start": 327,
+              "end": 338,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 327,
+                  "end": 338,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": "Polyampholyte"
+            },
+            {
+              "start": 534,
+              "end": 570,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 534,
+                  "end": 570,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": null
+            },
+            {
+              "start": 534,
+              "end": 544,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 534,
+                  "end": 544,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": "Low complexity"
+            },
+            {
+              "start": 534,
+              "end": 552,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 534,
+                  "end": 552,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": "Polar"
+            },
+            {
+              "start": 654,
+              "end": 709,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 654,
+                  "end": 709,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": null
+            },
+            {
+              "start": 1181,
+              "end": 1216,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 1181,
+                  "end": 1216,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": null
+            },
+            {
+              "start": 1322,
+              "end": 1387,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 1322,
+                  "end": 1387,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": null
+            },
+            {
+              "start": 1373,
+              "end": 1387,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 1373,
+                  "end": 1387,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": "Polar"
+            },
+            {
+              "start": 1440,
+              "end": 1505,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 1440,
+                  "end": 1505,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": null
+            },
+            {
+              "start": 1445,
+              "end": 1470,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 1445,
+                  "end": 1470,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": "Polar"
+            },
+            {
+              "start": 1565,
+              "end": 1596,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 1565,
+                  "end": 1596,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": null
+            },
+            {
+              "start": 1572,
+              "end": 1587,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 1572,
+                  "end": 1587,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": "Low complexity"
+            }
+          ]
+        },
         {
           "signature": {
             "accession": "PS00518",
@@ -27330,6 +31307,49 @@
       "matches": [
         {
           "signature": {
+            "accession": "idrpred",
+            "name": "disorder_prediction",
+            "description": "Consensus disorder prediction",
+            "type": "Region",
+            "signatureLibraryRelease": {
+              "library": "IDRPred",
+              "version": "2.0.2"
+            },
+            "entry": null
+          },
+          "model-ac": "idrpred",
+          "source": "IDRPred",
+          "locations": [
+            {
+              "start": 718,
+              "end": 742,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 718,
+                  "end": 742,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": null
+            },
+            {
+              "start": 724,
+              "end": 742,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 724,
+                  "end": 742,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": "Low complexity"
+            }
+          ]
+        },
+        {
+          "signature": {
             "accession": "SSF56502",
             "name": null,
             "description": "gp120 core",
@@ -27394,7 +31414,51 @@
       ],
       "sequence": "MAAVKKEGGALSEAMSLEGDEWELSKENVQPLRQGRIMSTLQGALAQESACNNTLQQQKRAFEYEIRFYTGNDPLDVWDRYISWTEQNYPQGGKESNMSTLLERAVEALQGEKRYYSDPRFLNLWLKLGRLCNEPLDMYSYLHNQGIGVSLAQFYISWAEEYEARENFRKADAIFQEGIQQKAEPLERLQSQHRQFQARVSRQTLLALEKEEEEEVFESSVPQRSTLAELKSKGKKTARAPIIRVGGALKAPSQNRGLQNPFPQQMQNNSRITVFDENADEASTAELSKPTVQPWIAPPMPRAKENELQAGPWNTGRSLEHRPRGNTASLIAVPAVLPSFTPYVEETARQPVMTPCKIEPSINHILSTRKPGKEEGDPLQRVQSHQQASEEKKEKMMYCKEKIYAGVGEFSFEEIRAEVFRKKLKEQREAELLTSAEKRAEMQKQIEEMEKKLKEIQTTQQERTGDQQEETMPTKETTKLQIASESQKIPGMTLSSSVCQVNCCARETSLAENIWQEQPHSKGPSVPFSIFDEFLLSEKKNKSPPADPPRVLAQRRPLAVLKTSESITSNEDVSPDVCDEFTGIEPLSEDAIITGFRNVTICPNPEDTCDFARAARFVSTPFHEIMSLKDLPSDPERLLPEEDLDVKTSEDQQTACGTIYSQTLSIKKLSPIIEDSREATHSSGFSGSSASVASTSSIKCLQIPEKLELTNETSENPTQSPWCSQYRRQLLKSLPELSASAELCIEDRPMPKLEIEKEIELGNEDYCIKREYLICEDYKLFWVAPRNSAELTVIKVSSQPVPWDFYINLKLKERLNEDFDHFCSCYQYQDGCIVWHQYINCFTLQDLLQHSEYITHEITVLIIYNLLTIVEMLHKAEIVHGDLSPRCLILRNRIHDPYDCNKNNQALKIVDFSYSVDLRVQLDVFTLSGFRTVQILEGQKILANCSSPYQVDLFGIADLAHLLLFKEHLQVFWDGSFWKLSQNISELKDGELWNKFFVRILNANDEATVSVLGELAAEMNGVFDTTFQSHLNKALWKVGKLTSPGALLFQ",
       "md5": "FAD4F25221136AE6A866CC45AC3E1F1F",
-      "matches": []
+      "matches": [
+        {
+          "signature": {
+            "accession": "idrpred",
+            "name": "disorder_prediction",
+            "description": "Consensus disorder prediction",
+            "type": "Region",
+            "signatureLibraryRelease": {
+              "library": "IDRPred",
+              "version": "2.0.2"
+            },
+            "entry": null
+          },
+          "model-ac": "idrpred",
+          "source": "IDRPred",
+          "locations": [
+            {
+              "start": 368,
+              "end": 393,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 368,
+                  "end": 393,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": null
+            },
+            {
+              "start": 456,
+              "end": 480,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 456,
+                  "end": 480,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": null
+            }
+          ]
+        }
+      ]
     },
     {
       "xref": [
@@ -27522,6 +31586,36 @@
                   ]
                 }
               ]
+            }
+          ]
+        },
+        {
+          "signature": {
+            "accession": "idrpred",
+            "name": "disorder_prediction",
+            "description": "Consensus disorder prediction",
+            "type": "Region",
+            "signatureLibraryRelease": {
+              "library": "IDRPred",
+              "version": "2.0.2"
+            },
+            "entry": null
+          },
+          "model-ac": "idrpred",
+          "source": "IDRPred",
+          "locations": [
+            {
+              "start": 1117,
+              "end": 1150,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 1117,
+                  "end": 1150,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": null
             }
           ]
         },
@@ -28198,7 +32292,116 @@
       ],
       "sequence": "MPPKTPRKTAATAAAAAAEPPAPPPPPPPEEDPEQDSGPEDLPLVRLEFEETEEPDFTALCQKLKIPDHVRERAWLTWEKVSSVDGVLGGYIQKKKELWGICIFIAAVDLDEMSFTFTELQKNIEISVHKFFNLLKEIDTSTKVDNAMSRLLKKYDVLFALFSKLERTCELIYLTQPSSSISTEINSALVLKVSWITFLLAKGEVLQMEDDLVISFQLMLCVLDYFIKLSPPMLLKEPYKTAVIPINGSPRTPRRGQNRSARIAKQLENDTRIIEVLCKEHECNIDEVKNVYFKNFIPFMNSLGLVTSNGLPEVENLSKRYEEIYLKNKDLDARLFLDHDKTLQTDSIDSFETQRTPRKSNLDEEVNVIPPHTPVRTVMNTIQQLMMILNSASDQPSENLISYFNNCTVNPKESILKRVKDIGYIFKEKFAKAVGQGCVEIGSQRYKLGVRLYYRVMESMLKSEEERLSIQNFSKLLNDNIFHMSLLACALEVVMATYSRSTSQNLDSGTDLSFPWILNVLNLKAFDFYKVIESFIKAEGNLTREMIKHLERCEHRIMESLAWLSDSPLFDLIKQSKDREGPTDHLESACPLNLPLQNNHTAADMYLSPVRSPKKKGSTTRVNSTANAETQATSAFQTQKPLKSTSLSLFYKKVYRLAYLRLNTLCERLLSEHPELEHIIWTLFQHTLQNEYELMRDRHLDQIMMCSMYGICKVKNIDLKFKIIVTAYKDLPHAVQETFKRVLIKEEEYDSIIVFYNSVFMQRLKTNILQYASTRPPTLSPIPHIPRSPYKFPSSPLRIPGGNIYISPLKSPYKISEGLPTPTKMTPRSRILVSIGESFGTSEKFQKINQMVCNSDRVLKRSAEGSNPPKPLKKLRFDIEGSDEADGSKHLPGESKFQQKLAEMTSTRTRMQKQKMNDSMDTSNKEEK",
       "md5": "DD07F145658E8063A5DBFAAA0CA3590B",
-      "matches": []
+      "matches": [
+        {
+          "signature": {
+            "accession": "idrpred",
+            "name": "disorder_prediction",
+            "description": "Consensus disorder prediction",
+            "type": "Region",
+            "signatureLibraryRelease": {
+              "library": "IDRPred",
+              "version": "2.0.2"
+            },
+            "entry": null
+          },
+          "model-ac": "idrpred",
+          "source": "IDRPred",
+          "locations": [
+            {
+              "start": 1,
+              "end": 42,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 1,
+                  "end": 42,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": null
+            },
+            {
+              "start": 1,
+              "end": 31,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 1,
+                  "end": 31,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": "Low complexity"
+            },
+            {
+              "start": 29,
+              "end": 39,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 29,
+                  "end": 39,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": "Negative Polyelectrolyte"
+            },
+            {
+              "start": 610,
+              "end": 632,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 610,
+                  "end": 632,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": null
+            },
+            {
+              "start": 619,
+              "end": 632,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 619,
+                  "end": 632,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": "Polar"
+            },
+            {
+              "start": 860,
+              "end": 928,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 860,
+                  "end": 928,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": null
+            },
+            {
+              "start": 915,
+              "end": 928,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 915,
+                  "end": 928,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": "Polyampholyte"
+            }
+          ]
+        }
+      ]
     },
     {
       "xref": [
@@ -28221,6 +32424,36 @@
       "sequence": "MAMRDLVNGGAACAVPGSSSSSNPLGALTNALLGSSSKTQERLKEIPNANRSGPRPQFYSEDQQIRSLPGSELDQPLLQPGAQGSEFFRGFRSVDQNGLGAAWDEVQQGGPMPPMGPMFEPVQPTFEGPPQRVLSNFLHSFVESSRGGIPFRPAPVPVLGLSQSDKQCIRDRSSIMARHFFADRGEEFINSQVNALLSSLDIDDGIQARGHVPGRFRELDDYWNESQAVVKPNLHPADNWAAEFNQHGMDHGGPDSWVQSFEQQHGVNGWATEFEQGQSQLMSSQMRSMDMQNIAAMEQTRKLAHTLSQDGNPKFQNSRFLQFVSKMSRGELIIDENQVKQASAPGEWATEYEQQYLGPPSWADQFANEKLSHGPEQWADEFASGRGQQETAEDQWVNEFSKLNVDDWIDEFAEGPVGDSSADAWANAYDEFLNEKNAGKQTSGVYVFSDMNPYVGHPEPMKEGQELFRKGLLSEAALALEAEVMKNPENAEGWRLLGVTHAENDDDQQAIAAMMRAQEADPTNLEVLLALGVSHTNELEQATALKYLYGWLRNHPKYGAIAPPELADSLYHADIARLFNEASQLNPEDADVHIVLGVLYNLSREFDRAITSFQTALQLKPNDYSLWNKLGATQANSVQSADAISAYQQALDLKPNYVRAWANMGISYANQGMYKESIPYYVRALAMNPKADNAWQYLRLSLSCASRQDMIEACESRNLDLLQKEFPL",
       "md5": "37E2478E1C4FF80C9FF25A2D1BB42446",
       "matches": [
+        {
+          "signature": {
+            "accession": "idrpred",
+            "name": "disorder_prediction",
+            "description": "Consensus disorder prediction",
+            "type": "Region",
+            "signatureLibraryRelease": {
+              "library": "IDRPred",
+              "version": "2.0.2"
+            },
+            "entry": null
+          },
+          "model-ac": "idrpred",
+          "source": "IDRPred",
+          "locations": [
+            {
+              "start": 1,
+              "end": 58,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 1,
+                  "end": 58,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": null
+            }
+          ]
+        },
         {
           "signature": {
             "accession": "PF00515",
@@ -29540,6 +33773,101 @@
       "matches": [
         {
           "signature": {
+            "accession": "idrpred",
+            "name": "disorder_prediction",
+            "description": "Consensus disorder prediction",
+            "type": "Region",
+            "signatureLibraryRelease": {
+              "library": "IDRPred",
+              "version": "2.0.2"
+            },
+            "entry": null
+          },
+          "model-ac": "idrpred",
+          "source": "IDRPred",
+          "locations": [
+            {
+              "start": 194,
+              "end": 284,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 194,
+                  "end": 284,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": null
+            },
+            {
+              "start": 194,
+              "end": 207,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 194,
+                  "end": 207,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": "Negative Polyelectrolyte"
+            },
+            {
+              "start": 194,
+              "end": 208,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 194,
+                  "end": 208,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": "Low complexity"
+            },
+            {
+              "start": 222,
+              "end": 284,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 222,
+                  "end": 284,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": "Low complexity"
+            },
+            {
+              "start": 228,
+              "end": 264,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 228,
+                  "end": 264,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": "Negative Polyelectrolyte"
+            },
+            {
+              "start": 268,
+              "end": 281,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 268,
+                  "end": 281,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": "Polar"
+            }
+          ]
+        },
+        {
+          "signature": {
             "accession": "PS00280",
             "name": "BPTI_KUNITZ_1",
             "description": "Pancreatic trypsin inhibitor (Kunitz) family signature",
@@ -29669,6 +33997,101 @@
       "matches": [
         {
           "signature": {
+            "accession": "idrpred",
+            "name": "disorder_prediction",
+            "description": "Consensus disorder prediction",
+            "type": "Region",
+            "signatureLibraryRelease": {
+              "library": "IDRPred",
+              "version": "2.0.2"
+            },
+            "entry": null
+          },
+          "model-ac": "idrpred",
+          "source": "IDRPred",
+          "locations": [
+            {
+              "start": 194,
+              "end": 284,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 194,
+                  "end": 284,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": null
+            },
+            {
+              "start": 194,
+              "end": 207,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 194,
+                  "end": 207,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": "Negative Polyelectrolyte"
+            },
+            {
+              "start": 194,
+              "end": 208,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 194,
+                  "end": 208,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": "Low complexity"
+            },
+            {
+              "start": 222,
+              "end": 284,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 222,
+                  "end": 284,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": "Low complexity"
+            },
+            {
+              "start": 228,
+              "end": 264,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 228,
+                  "end": 264,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": "Negative Polyelectrolyte"
+            },
+            {
+              "start": 268,
+              "end": 281,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 268,
+                  "end": 281,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": "Polar"
+            }
+          ]
+        },
+        {
+          "signature": {
             "accession": "PS00280",
             "name": "BPTI_KUNITZ_1",
             "description": "Pancreatic trypsin inhibitor (Kunitz) family signature",
@@ -29795,7 +34218,77 @@
       ],
       "sequence": "MAELADAPDLGSGARKGVRVRLPPPAPHKNGGKNESRGSGQGSLFKALTVEIQGDSVKEKIDEMYKQLQKTVQIQGFRKGKAPLWIVRAKYKDYVEEEVGKKIADETLQKALEEANLKPVADVFLEKVEVDEKEGKVKYVVSFEVAPEFELKDVENLEVEVPKIEFKEDYVKEELERLREANAVWEPKDENEPAQEGDMLVVEYEVEEIGGEGEKVKQETSVILGQGMLRPEVEEALKGKKVGEEVELKELPLYDQEGKEVGKVNIKIKIKEIKKKVLPELNDEFAKELGYASLKDLEEKIREDIKQKLEKLKEQVIEERVADKLVEIHDIPVPQTLLRRELSFLVDRRLRELQALGIDTRYVDIKKIVEEVQPIAEANIKLRFILDKYAQEKGIEPTGEDIEAQYKELAEQYGTTVDEIKKYFKENNLEQVVYEDARRKKALKEIISKVKIKEVEQKQEEEKKEEKEEVKNESQGNT",
       "md5": "59B6C9A3F4550F6B38D96475CC8593E9",
-      "matches": []
+      "matches": [
+        {
+          "signature": {
+            "accession": "idrpred",
+            "name": "disorder_prediction",
+            "description": "Consensus disorder prediction",
+            "type": "Region",
+            "signatureLibraryRelease": {
+              "library": "IDRPred",
+              "version": "2.0.2"
+            },
+            "entry": null
+          },
+          "model-ac": "idrpred",
+          "source": "IDRPred",
+          "locations": [
+            {
+              "start": 1,
+              "end": 41,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 1,
+                  "end": 41,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": null
+            },
+            {
+              "start": 455,
+              "end": 478,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 455,
+                  "end": 478,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": null
+            },
+            {
+              "start": 455,
+              "end": 472,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 455,
+                  "end": 472,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": "Polyampholyte"
+            },
+            {
+              "start": 455,
+              "end": 478,
+              "representative": false,
+              "location-fragments": [
+                {
+                  "start": 455,
+                  "end": 478,
+                  "dc-status": "CONTINUOUS"
+                }
+              ],
+              "sequence-feature": "Low complexity"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

@@ -63,6 +63,24 @@ def _write_default(match: Match) -> dict:
     }
 
 
+def _write_idrpred(match: Match) -> dict:
+    return {
+        "signature": _signature(match.signature),
+        "model-ac": match.model_accession,
+        "source": match.source,
+        "locations": [
+            {
+                "start": loc.start,
+                "end": loc.end,
+                "representative": loc.representative,
+                "location-fragments": _fragments(loc.fragments),
+                "sequence-feature": loc.sequence_feature,
+            }
+            for loc in match.locations
+        ],
+    }
+
+
 def _write_panther(match: Match) -> dict:
     return {
         "signature": _signature(match.signature),
@@ -207,6 +225,7 @@ _WRITERS = {
     "cath-gene3d": _write_default,
     "cdd": _write_cdd,
     "hamap": _write_pftools,
+    "idrpred": _write_idrpred,
     "ncbifam": _write_default,
     "panther": _write_panther,
     "pfam": _write_default,

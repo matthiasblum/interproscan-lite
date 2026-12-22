@@ -60,6 +60,7 @@ class Location:
     alignment: str | None = None  # HAMAP, PROSITE
     pvalue: float | None = None  # PRINTS
     motif_number: int | None = None  # PRINTS
+    sequence_feature: str | None = None
     fragments: list[Fragment] = field(default_factory=list)
     sites: list[Site] = field(default_factory=list)
     representative: bool = False

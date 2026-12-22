@@ -59,6 +59,9 @@ def download(
     if applications is None:
         applications = list(APPLICATIONS.values())
 
+    # Nothing to download for applications without data files
+    applications = [app for app in applications if app.data_files]
+
     versions = _get_interpro_versions()
     if interpro == "latest":
         interpro = versions[-1]
